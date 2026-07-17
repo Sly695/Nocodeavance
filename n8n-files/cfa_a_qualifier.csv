@@ -1,0 +1,31 @@
+id_source;raison_sociale;siret;adresse;code_postal;ville;email_generique;telephone
+FC-0001;Centre de Formation d’Apprentissage et de Perfectionnement (CFAP);53436313000020;55 rue de Négreneys;31200;Toulouse;secretariat@cfap.fr;05 61 14 26 56
+FC-0002;CAP APPRENTIS;94180469200015;16 avenue Jean Jaurès;94600;Choisy-le-Roi;capapprentis@gmail.com;07 66 75 03 09
+FC-0003;Centre de Formation des Apprentis du Bâtiment et des Travaux Publics;77557305000019;4 rue Vlaminck;28000;Chartres;contact@cfabtp.com;02 37 88 48 50
+FC-0004;CFA Cnam;13002526500017;61 rue du Landy;93210;Saint-Denis;contact@cnam.fr;01 58 80 83 61
+FC-0005;CFA IFDA - Institut de la Formation du Développement et de l’Apprentissage de Toulouse;84265379300015;71 boulevard de Strasbourg;31000;Toulouse;contact@ifda.fr;05 31 61 63 63
+FC-0006;Centre de Formation de l'Électricité de Caen;22691669784807;194 rue Pasteur;14000;Caen;contact@centredeformationdel.test;04 91 24 97 78
+FC-0007;Pôle Formation de l'Esthétique - Bordeaux;04828148932529;112 avenue Pierre Curie;33000;Bordeaux;contact@pôleformationdel'est.test;04 87 77 10 86
+FC-0008;Académie du Transport de Marseille;30391171822783;238 boulevard Anatole France;13000;Marseille;contact@academiedutransportd.test;04 75 43 77 87
+FC-0009;CFA de l'Informatique;78713315098392;80 place Léon Blum;76600;Le Havre;contact@cfadel'informatique.test;04 77 10 19 90
+FC-0010;CFA des Métiers du Commerce de Nantes;83473829973764;221 boulevard Jean Jaurès;44000;Nantes;contact@cfadesmetiersducomme.test;04 76 22 22 94
+FC-0011;CFA de la Coiffure - Metz;10651333872623;120 allée Victor Hugo;57000;Metz;contact@cfadelacoiffuremetz.test;04 78 69 41 19
+FC-0012;Maison de la Formation de l'Agriculture de Montpellier;13267736026062;167 impasse de la République;34000;Montpellier;contact@maisondelaformationd.test;04 78 68 46 64
+FC-0013;Centre Pédagogique du Transport de Rennes;98050097882082;76 avenue Victor Hugo;35000;Rennes;contact@centrepedagogiquedut.test;04 72 33 18 86
+FC-0014;Institut de Formation du Commerce de Besançon;99091699854358;242 impasse du Général de Gaulle;25000;Besançon;contact@institutdeformationd.test;04 77 43 60 26
+FC-0015;Pôle Formation de la Logistique de Le Mans;91183842513544;3 place des Carmes;72000;Le Mans;contact@pôleformationdelalog.test;04 75 66 79 48
+FC-0016;Campus des Énergies Renouvelables;12411824493535;210 impasse Anatole France;69000;Lyon;contact@campusdesenergiesren.test;04 91 91 43 74
+FC-0017;Maison de la Formation de l'Hôtellerie-Restauration de Nice;00524278680116;163 place Émile Zola;06000;Nice;contact@maisondelaformationd.test;04 98 98 29 79
+FC-0018;CFA des Métiers de la Coiffure - Rennes;50533158692321;33 rue Anatole France;35000;Rennes;contact@cfadesmetiersdelacoi.test;04 95 32 62 13
+FC-0019;École Supérieure de l'Esthétique;42160733754336;222 chemin du Général de Gaulle;45000;Orléans;contact@ecolesuperieuredel'e.test;04 70 94 34 61
+FC-0020;Académie de l'Hôtellerie-Restauration - Nantes;68501429401961;90 chemin Lamartine;44000;Nantes;contact@academiedel'hôteller.test;04 81 50 65 87
+FC-0021;Centre Pédagogique de la Métallerie;60883561595141;49 boulevard Victor Hugo;63000;Clermont-Ferrand;contact@centrepedagogiquedel.test;04 86 49 95 62
+FC-0022;Académie de la Mécanique Automobile;62994680443690;33 avenue Jean Moulin;13100;Aix-en-Provence;contact@academiedelamecaniqu.test;04 89 93 51 69
+FC-0023;Maison de la Formation de la Logistique;14895134332007;122 allée des Écoles;83000;Toulon;contact@maisondelaformationd.test;04 77 70 88 19
+FC-0024;Maison de la Formation de l'Industrie;63201632870831;179 place Jules Ferry;76600;Le Havre;contact@maisondelaformationd.test;04 99 25 68 27
+FC-0025;Maison de la Formation des Énergies Renouvelables - Le Mans;68727743487343;157 allée Lamartine;72000;Le Mans;contact@maisondelaformationd.test;04 84 19 46 40
+FC-0026;Pôle Formation de l'Esthétique;3623166587603;21 avenue de la Liberté;72000;Le Mans;contact@cfa-test-26.test;04 72 00 00 26
+FC-0027;CFA de la Mécanique Automobile;546 688 937 34675;98 place de la République;13000;Marseille;contact@cfa-test-27.test;04 72 00 00 27
+FC-0028;CFA des Métiers de la Mécanique Automobile;27298069901622;174 allée Henri Barbusse;80000;Amiens;contact@cfa-test-28.test;04 72 00 00 28
+FC-0029;CFA DES MÉTIERS DE LA MÉCANIQUE AUTOMOBILE;27298069901622;174 allée Henri Barbusse;80000;Amiens;contact@cfa-test-29.test;04 72 00 00 29
+FC-0030;École Supérieure d'Apprentissage des Métiers de Bouche & Cie;72046537556460;;75000;Paris;contact@esa-mb.test;01 42 00 00 30

@@ -1,0 +1,651 @@
+{
+  "name": "Workflow prospection CFA",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "aafb7180-6c1d-4b35-86bc-4947e7c5e5f9",
+      "name": "Boucle par CFA",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        -880,
+        -64
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.insee.fr/api-sirene/3.11/siret/{{ $json.siret }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "861e4fe0-e148-4546-a2fc-851f077ac3a7",
+      "name": "API Sirene (INSEE)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -656,
+        -48
+      ],
+      "alwaysOutputData": false,
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "CPTH3gBdo5WlFwa5",
+          "name": "INSEE Auth"
+        }
+      },
+      "onError": "continueRegularOutput",
+      "notes": "Récupère SIRET, statut actif, code NAF, effectif. Créer une credential 'Header Auth' avec Authorization: Bearer <token_insee>"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "id": "cond-score",
+              "leftValue": "={{ $json.fields.Score }}",
+              "rightValue": 7,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "22a714cc-1097-423b-a296-40ea9a4fc93a",
+      "name": "Score élevé ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        592,
+        -64
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const ville = ($json.etablissement?.adresseEtablissement?.libelleCommuneEtablissement || \"\").toUpperCase();\nconst cp = $json.etablissement?.adresseEtablissement?.codePostalEtablissement || \"\";\n\nlet score = 5;\n\nconst villes10 = [\n  \"LYON\",\n  \"PARIS\",\n  \"MARSEILLE\",\n  \"TOULOUSE\",\n  \"BORDEAUX\",\n  \"NANTES\",\n  \"LILLE\",\n  \"MONTPELLIER\",\n  \"STRASBOURG\",\n  \"GRENOBLE\"\n];\n\nconst villes8 = [\n  \"SAINT-ETIENNE\",\n  \"DIJON\",\n  \"ANGERS\",\n  \"RENNES\",\n  \"ROUEN\",\n  \"REIMS\",\n  \"TOURS\",\n  \"CAEN\",\n  \"CLERMONT-FERRAND\",\n  \"NANCY\",\n  \"METZ\"\n];\n\nconst villes6 = [\n  \"ALBI\",\n  \"TARBES\",\n  \"LIMOGES\",\n  \"PAU\",\n  \"BESANCON\",\n  \"PERPIGNAN\"\n];\n\nif (villes10.includes(ville)) {\n  score = 10;\n} else if (villes8.includes(ville)) {\n  score = 8;\n} else if (villes6.includes(ville)) {\n  score = 6;\n}\n\n// Bonus bassin lyonnais\nif (cp.startsWith(\"69\") && score < 10) {\n  score += 1;\n}\n\n// Maximum 10\nscore = Math.min(score, 10);\n\nreturn {\n  ...$json,\n  pertinence_geo_cfa: score,\n  ville_analysee: ville,\n  justification_geo: `Score ${score}/10 pour ${ville}`\n};"
+      },
+      "id": "1a9e92d7-bd94-4a1f-88ee-879d11b2687f",
+      "name": "Score du CFA (basé sur sa ville)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -96,
+        -64
+      ],
+      "notes": "Score = effectif (0-10) + NAF formation (0-5) + plateforme cible détectée (0-10). Max = 25"
+    },
+    {
+      "parameters": {
+        "fileSelector": "/home/node/.n8n-files/cfa_a_qualifier.csv",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        -1312,
+        -64
+      ],
+      "id": "08dbbb0e-9ed8-46aa-9b4f-26e5d149f98c",
+      "name": "Lecture du fichier csv sur le disk"
+    },
+    {
+      "parameters": {
+        "options": {
+          "delimiter": ";",
+          "encoding": "utf-8",
+          "headerRow": true
+        }
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.1,
+      "position": [
+        -1104,
+        -64
+      ],
+      "id": "56d23718-34fe-4186-96e3-9cffb89779f7",
+      "name": "Extraction des données"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "b137aa3b-8895-49b0-ba7e-b4a63e59a64a",
+              "leftValue": "={{ $json.error }}",
+              "rightValue": "400",
+              "operator": {
+                "type": "object",
+                "operation": "notExists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -384,
+        -48
+      ],
+      "id": "6e62e992-662b-4b46-b7b8-2f957d67cc93",
+      "name": "Si le CFA existe"
+    },
+    {
+      "parameters": {
+        "operation": "upsert",
+        "base": {
+          "__rl": true,
+          "value": "appo3NU7tnjTMXXtB",
+          "mode": "list",
+          "cachedResultName": "Prospect",
+          "cachedResultUrl": "https://airtable.com/appo3NU7tnjTMXXtB"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblGE8SR8vUySEZ5T",
+          "mode": "list",
+          "cachedResultName": "Prospect",
+          "cachedResultUrl": "https://airtable.com/appo3NU7tnjTMXXtB/tblGE8SR8vUySEZ5T"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Score": "={{ $json.pertinence_geo_cfa }}",
+            "Siren": "={{ $json.etablissement.siren }}",
+            "Siret": "={{ $json.etablissement.siret }}",
+            "Nom": "={{ $json.etablissement.uniteLegale.denominationUniteLegale }}",
+            "Adresse": "={{ $json.etablissement.adresseEtablissement.numeroVoieEtablissement }} {{ $json.etablissement.adresseEtablissement.typeVoieEtablissement }} {{ $json.etablissement.adresseEtablissement.libelleVoieEtablissement }} {{ $json.etablissement.adresseEtablissement.codePostalEtablissement }} {{ $json.etablissement.adresseEtablissement.libelleCommuneEtablissement }}"
+          },
+          "matchingColumns": [
+            "Siret"
+          ],
+          "schema": [
+            {
+              "id": "id",
+              "displayName": "id",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": true,
+              "removed": true
+            },
+            {
+              "id": "Nom",
+              "displayName": "Nom",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Score",
+              "displayName": "Score",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Siret",
+              "displayName": "Siret",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Siren",
+              "displayName": "Siren",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Adresse",
+              "displayName": "Adresse",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "typecast": true
+        }
+      },
+      "id": "5029265a-0eb3-4dfa-a6ef-47d4b989faac",
+      "name": "Maj Airtable",
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        416,
+        -64
+      ],
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "9ARxNRaoCBjHmONA",
+          "name": "Airtable Access Token"
+        }
+      },
+      "notes": "Déduplication automatique par SIRET. Remplacer VOTRE_BASE_AIRTABLE_ID par l'ID réel (commence par 'app')"
+    },
+    {
+      "parameters": {
+        "fromEmail": "n.garnier1@myskolae.fr",
+        "toEmail": "noe.garnier.ng@gmail.com",
+        "subject": "Ce CFA pourrait vous intéresser",
+        "text": "Nouveau CFA",
+        "html": "={{ $json.html_email }}",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.mailjet",
+      "typeVersion": 1,
+      "position": [
+        -160,
+        -224
+      ],
+      "id": "da896319-bef0-4051-aa37-f704323cf799",
+      "name": "Send an email",
+      "credentials": {
+        "mailjetEmailApi": {
+          "id": "gN77FryIuy49PBff",
+          "name": "Mailjet Email account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * 1"
+            }
+          ]
+        }
+      },
+      "id": "df6b9e02-9f66-45e1-86d0-8583d6aeda70",
+      "name": "Déclencheur (lundi 9h)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -1536,
+        -64
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "640bf51f-1d2d-48fc-b1bc-d26de2f51b17",
+              "leftValue": "={{ $json.id }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": "={{ false }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        -656,
+        -224
+      ],
+      "id": "c02e0fbe-9f12-4fa2-b9b2-1c4a0f53df7c",
+      "name": "Filter succes"
+    },
+    {
+      "parameters": {
+        "jsCode": "const cfas = $input.all();\n\nlet html = `\n<h1>Les CFA qui pourraient vous intéresser</h1>\n`;\n\ncfas.forEach((item, index) => {\n  const cfa = item.json.fields;\n\n  html += `\n  <hr>\n  <h2>${String(cfa.Nom)}</h2>\n\n  <p>\n  📍 Adresse : ${String(cfa.Adresse)}\n  </p>\n\n  <p>\n  Score de pertinence : <strong>${String(cfa.Score)}/10</strong>\n  </p>\n\n  <p>\n  SIRET/SIREN : ${String(cfa.Siret)}/${String(cfa.Siren)}\n  </p>\n  `;\n});\n\nreturn {\n  html_email: html,\n  nombre_cfa: cfas.length\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -384,
+        -224
+      ],
+      "id": "b3172665-c3e7-41f3-9508-bbf7cb438fa3",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.5-flash",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.5-flash"
+        },
+        "messages": {
+          "values": [
+            {
+              "content": "=Trouve le site officiel de cet organisme de formation.\n\nNom : {{ $json.etablissement.uniteLegale.denominationUniteLegale }}\nSIREN : {{ $json.etablissement.siren }}\nSIRET : {{ $json.etablissement.siret }}\n\nRetourne uniquement : \n{\n  \"site_web\": \"https://...\"\"\n}"
+            }
+          ]
+        },
+        "jsonOutput": true,
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        96,
+        -224
+      ],
+      "id": "697b1dad-7d09-4a9c-933f-53868b30d3d4",
+      "name": "Trouver le site web",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "jpU4mpTCSMEFoxf2",
+          "name": "Gemini Api account"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const text = $json.content.parts[0].text;\n\nconst match = text.match(/\"site_web\"\\s*:\\s*\"([^\"]+)\"/);\n\nreturn {\n  url: match ? match[1] : null\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        448,
+        -336
+      ],
+      "id": "8f078bd3-a706-4a07-abb7-ec2f4d4225a2",
+      "name": "Extrait l'url"
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.url }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        624,
+        -336
+      ],
+      "id": "6e3dab41-40a5-45fe-abbb-524cbf45a46d",
+      "name": "Requête le site",
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const html = ($json.body || \"\").toLowerCase();\n\nconst outils = {\n  NetYParéo: html.includes(\"netyparéo\") || html.includes(\"netypareo\"),\n  EDSQUARE: html.includes(\"edsquare\"),\n  MyApiSchool: html.includes(\"myapischool\")\n};\n\nreturn {\n  ...$json,\n  outils_detectes: outils,\n  utilise_un_outil_ecole: Object.values(outils).some(Boolean)\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        864,
+        -352
+      ],
+      "id": "f04ba46e-0afe-4dfa-aaa0-e5c4c63fc96e",
+      "name": "Cherche les mentions"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Boucle par CFA": {
+      "main": [
+        [
+          {
+            "node": "Filter succes",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "API Sirene (INSEE)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "API Sirene (INSEE)": {
+      "main": [
+        [
+          {
+            "node": "Si le CFA existe",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Score élevé ?": {
+      "main": [
+        [
+          {
+            "node": "Boucle par CFA",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Boucle par CFA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score du CFA (basé sur sa ville)": {
+      "main": [
+        [
+          {
+            "node": "Maj Airtable",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Trouver le site web",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lecture du fichier csv sur le disk": {
+      "main": [
+        [
+          {
+            "node": "Extraction des données",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extraction des données": {
+      "main": [
+        [
+          {
+            "node": "Boucle par CFA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Si le CFA existe": {
+      "main": [
+        [
+          {
+            "node": "Score du CFA (basé sur sa ville)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Boucle par CFA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Maj Airtable": {
+      "main": [
+        [
+          {
+            "node": "Score élevé ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send an email": {
+      "main": [
+        []
+      ]
+    },
+    "Déclencheur (lundi 9h)": {
+      "main": [
+        [
+          {
+            "node": "Lecture du fichier csv sur le disk",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter succes": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Send an email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trouver le site web": {
+      "main": [
+        [
+          {
+            "node": "Extrait l'url",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extrait l'url": {
+      "main": [
+        [
+          {
+            "node": "Requête le site",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Requête le site": {
+      "main": [
+        [
+          {
+            "node": "Cherche les mentions",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "c757aef3-b11e-41bf-8ce2-7dd048c3fe97",
+  "meta": {
+    "instanceId": "bfd9f64033d2ae159f959def495c435b0da11674d671b5ad9844807ada26f5e3",
+    "templateCredsSetupCompleted": true
+  },
+  "nodeGroups": [],
+  "id": "5ExHxqxNgQas0ffJ",
+  "tags": []
+}

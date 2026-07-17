@@ -1,10 +1,24 @@
-version: "3.8"
-
 services:
+  n8n-import:
+    image: n8nio/n8n
+    container_name: n8n-import
+    restart: "no"
+    entrypoint:
+      - n8n
+      - import:workflow
+      - --separate
+      - --input=/home/node/.n8n-files
+    volumes:
+      - ~/.n8n:/home/node/.n8n
+      - ./n8n-files:/home/node/.n8n-files
+
   n8n:
     image: n8nio/n8n
     container_name: n8n
     restart: unless-stopped
+    depends_on:
+      n8n-import:
+        condition: service_completed_successfully
     ports:
       - "5678:5678"
     volumes:
