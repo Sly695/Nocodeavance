@@ -1,4 +1,4 @@
-  {
+{
   "name": "Workflow prospection CFA",
   "nodes": [
     {
@@ -132,41 +132,6 @@
     },
     {
       "parameters": {
-        "conditions": {
-          "options": {
-            "caseSensitive": true,
-            "leftValue": "",
-            "typeValidation": "strict",
-            "version": 3
-          },
-          "conditions": [
-            {
-              "id": "640bf51f-1d2d-48fc-b1bc-d26de2f51b17",
-              "leftValue": "={{ $json.id }}",
-              "rightValue": 0,
-              "operator": {
-                "type": "string",
-                "operation": "exists",
-                "singleValue": true
-              }
-            }
-          ],
-          "combinator": "and"
-        },
-        "looseTypeValidation": "={{ false }}",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.filter",
-      "typeVersion": 2.3,
-      "position": [
-        -384,
-        -112
-      ],
-      "id": "c02e0fbe-9f12-4fa2-b9b2-1c4a0f53df7c",
-      "name": "Filter succes"
-    },
-    {
-      "parameters": {
         "modelId": {
           "__rl": true,
           "value": "models/gemini-3.5-flash-lite",
@@ -176,7 +141,7 @@
         "messages": {
           "values": [
             {
-              "content": "=Tu dois identifier le site officiel du CFA suivant à partir des résultats Brave Search fournis.\n\nCFA recherché :\n{{ $('Format data CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}\n\nRésultats Brave Search :\n{{ JSON.stringify($json.infobox) }}\n\nTrouve le site officiel correspondant exactement à ce CFA.\n\nIgnore les annuaires, plateformes de référencement, Wikipédia, réseaux sociaux, sites d'avis et articles.\n\nSi le CFA dépend d'un organisme de formation, tu peux retourner le domaine officiel de cet organisme uniquement s'il correspond clairement au CFA recherché.\n\nNe devine jamais l'URL.\n\n### SORTIE OBLIGATOIRE\n\nRetourne uniquement l'URL du site officiel.\n\nExemple :\nhttps://www.exemple.fr\n\nAucun texte.\nAucune explication.\nAucun Markdown.\nPas de JSON.\n\nSi aucun site officiel fiable n'est trouvé, retourne uniquement :\nnull\n"
+              "content": "=Tu dois identifier le site officiel du CFA suivant à partir des résultats Brave Search fournis.\n\nCFA recherché :\n{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}\n\nRésultats Brave Search :\n{{ JSON.stringify($json.infobox) }}\n\nTrouve le site officiel correspondant exactement à ce CFA.\n\nIgnore les annuaires, plateformes de référencement, Wikipédia, réseaux sociaux, sites d'avis et articles.\n\nSi le CFA dépend d'un organisme de formation, tu peux retourner le domaine officiel de cet organisme uniquement s'il correspond clairement au CFA recherché.\n\nNe devine jamais l'URL.\n\n### SORTIE OBLIGATOIRE\n\nRetourne uniquement l'URL du site officiel.\n\nExemple :\nhttps://www.exemple.fr\n\nAucun texte.\nAucune explication.\nAucun Markdown.\nPas de JSON.\n\nSi aucun site officiel fiable n'est trouvé, retourne uniquement :\nnull\n"
             }
           ]
         },
@@ -187,7 +152,7 @@
       "type": "@n8n/n8n-nodes-langchain.googleGemini",
       "typeVersion": 1.2,
       "position": [
-        1168,
+        1152,
         -144
       ],
       "id": "697b1dad-7d09-4a9c-933f-53868b30d3d4",
@@ -208,7 +173,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.4,
       "position": [
-        1584,
+        1600,
         -160
       ],
       "id": "6e3dab41-40a5-45fe-abbb-524cbf45a46d",
@@ -230,7 +195,7 @@
     },
     {
       "parameters": {
-        "url": "=https://api.search.brave.com/res/v1/web/search?q=site%3A%22{{ $('Format data CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}%22%20NetYPar%C3%A9o&count=10&search_lang=fr",
+        "url": "=https://api.search.brave.com/res/v1/web/search?q=site%3A%22{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}%22%20NetYPar%C3%A9o&count=10&search_lang=fr",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendHeaders": true,
@@ -261,7 +226,7 @@
     },
     {
       "parameters": {
-        "url": "=https://api.search.brave.com/res/v1/web/search?q=site%3A%22{{ $('Format data CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}%22%20EDSQUARE&count=10&search_lang=fr",
+        "url": "=https://api.search.brave.com/res/v1/web/search?q=site%3A%22{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}%22%20EDSQUARE&count=10&search_lang=fr",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendHeaders": true,
@@ -292,7 +257,7 @@
     },
     {
       "parameters": {
-        "url": "=https://api.search.brave.com/res/v1/web/search?q=site%3A%22{{ $('Format data CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}%22%20MyApiSchool&count=10&search_lang=fr",
+        "url": "=https://api.search.brave.com/res/v1/web/search?q=site%3A%22{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}%22%20MyApiSchool&count=10&search_lang=fr",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendHeaders": true,
@@ -323,19 +288,6 @@
     },
     {
       "parameters": {
-        "numberInputs": 3
-      },
-      "type": "n8n-nodes-base.merge",
-      "typeVersion": 3.2,
-      "position": [
-        2272,
-        -352
-      ],
-      "id": "69d58096-dce5-4571-afa6-bd96e092f6ac",
-      "name": "Merge"
-    },
-    {
-      "parameters": {
         "jsCode": "const items = $input.all();\n\nconst outils = {\n  \"NetYParéo\": false,\n  \"EDSQUARE\": false,\n  \"MyApiSchool\": false\n};\n\nfor (const item of items) {\n  const query = item.json.query;\n\n  if (!query) continue;\n\n  const texte = JSON.stringify(item.json).toLowerCase();\n\n  if (\n    texte.includes(\"netyparéo\") ||\n    texte.includes(\"netypareo\")\n  ) {\n    outils[\"NetYParéo\"] = !item.json.query.bad_results;\n  }\n\n  if (texte.includes(\"edsquare\")) {\n    outils[\"EDSQUARE\"] = !item.json.query.bad_results;\n  }\n\n  if (texte.includes(\"myapischool\")) {\n    outils[\"MyApiSchool\"] = !item.json.query.bad_results;\n  }\n}\n\nreturn [{\n  json: {\n    outils_detectes: outils,\n    utilise_un_outil_ecole: Object.values(outils).some(Boolean)\n  }\n}];"
       },
       "type": "n8n-nodes-base.code",
@@ -349,7 +301,7 @@
     },
     {
       "parameters": {
-        "url": "=https://api.search.brave.com/res/v1/web/search?q={{ $('Format data CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}%22%20{{ $('Format data CFA').item.json.etablissement.adresseEtablissement.libelleCommuneEtablissement }}%22%20site%22%20officiel&count=10&search_lang=fr",
+        "url": "=https://api.search.brave.com/res/v1/web/search?q={{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}%22%20{{ $('Format les données du CFA').item.json.etablissement.adresseEtablissement.libelleCommuneEtablissement }}%22%20site%22%20officiel&count=10&search_lang=fr",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendHeaders": true,
@@ -551,6 +503,198 @@
     },
     {
       "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.5-flash-lite",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.5-flash-lite"
+        },
+        "messages": {
+          "values": [
+            {
+              "content": "=# RÔLE\n\nTu es un analyste commercial B2B spécialisé dans la qualification de prospects pour Pilotforma.\n\nPilotforma est un SaaS destiné aux formateurs indépendants intervenant en sous-traitance pour plusieurs Centres de Formation d'Apprentis (CFA) ou écoles.\n\nPilotforma permet à un formateur de saisir une facture une seule fois, puis de la distribuer automatiquement vers les plateformes des CFA clients, notamment :\n\n* NetYParéo de YMAG\n* EDSQUARE\n* MyApiSchool d'EDUCENTRIC\n\nTon objectif est d'évaluer le potentiel commercial du CFA fourni dans les données d'entrée.\n\n---\n\n# INPUT — INFORMATIONS DU CFA\n\n## IDENTITÉ DU CFA\n\n* **Nom du CFA :** `{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}`\n* **SIREN :** `{{ $('Format les données du CFA').item.json.etablissement.siren }}`\n* **SIRET :** `{{ $('Format les données du CFA').item.json.etablissement.siret }}`\n* **NIC :** `{{ $('Format les données du CFA').item.json.etablissement.nic }}`\n* **Statut administratif :** `{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.etatAdministratifUniteLegale }}`\n* **Date de création de l'établissement :** `{{ $('Format les données du CFA').item.json.etablissement.dateCreationEtablissement }}`\n* **Date de création de l'unité légale :** `{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.dateCreationUniteLegale }}`\n* **Catégorie juridique :** `{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.categorieJuridiqueUniteLegale }}`\n\n## ACTIVITÉ\n\n* **Code NAF établissement :** `{{ $('Format les données du CFA').item.json.etablissement.activitePrincipaleNAF25Etablissement }}`\n* **Code NAF unité légale :** `{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.activitePrincipaleNAF25UniteLegale }}`\n* **Activité principale :** `{{ $('Format les données du CFA').item.json.etablissement.uniteLegale.activitePrincipaleUniteLegale }}`\n* **Tranche d'effectifs établissement :** `{{ $('Format les données du CFA').item.json.etablissement.trancheEffectifsEtablissement }}`\n* **Année des effectifs :** `{{ $('Format les données du CFA').item.json.etablissement.anneeEffectifsEtablissement }}`\n* **Caractère employeur :** `{{ $('Format les données du CFA').item.json.etablissement.periodesEtablissement[0].caractereEmployeurEtablissement }}`\n\n## LOCALISATION\n\n* **Adresse :** `{{ $('Format les données du CFA').item.json.etablissement.adresseEtablissement.numeroVoieEtablissement }} {{ $('Format les données du CFA').item.json.etablissement.adresseEtablissement.typeVoieEtablissement }} {{ $('Format les données du CFA').item.json.etablissement.adresseEtablissement.libelleVoieEtablissement }}`\n* **Code postal :** `{{ $('Format les données du CFA').item.json.etablissement.adresseEtablissement.codePostalEtablissement }}`\n* **Commune :** `{{ $('Format les données du CFA').item.json.etablissement.adresseEtablissement.libelleCommuneEtablissement }}`\n* **Code commune :** `{{ $('Format les données du CFA').item.json.etablissement.adresseEtablissement.codeCommuneEtablissement }}`\n* **Ville analysée :** `{{ $('Format les données du CFA').item.json.ville_analysee }}`\n\n## SCORE GÉOGRAPHIQUE\n\n* **Pertinence géographique :** `{{ $('Format les données du CFA').item.json.pertinence_geo_cfa }}/10`\n* **Justification géographique :** `{{ $('Format les données du CFA').item.json.justification_geo }}`\n\n## INFORMATIONS COMPLÉMENTAIRES\n\n* **Enseigne :** `{{ $('Format les données du CFA').item.json.etablissement.periodesEtablissement[0].enseigne1Etablissement }}`\n* **Dénomination usuelle :** `{{ $('Format les données du CFA').item.json.etablissement.periodesEtablissement[0].denominationUsuelleEtablissement }}`\n* **Établissement siège :** `{{ $('Format les données du CFA').item.json.etablissement.etablissementSiege }}`\n* **Statut de diffusion :** `{{ $('Format les données du CFA').item.json.etablissement.statutDiffusionEtablissement }}`\n\n* **Site officiel :** `{{ $('Trouver le site web').item.json.content.parts[0].text }}`\n\n* **Outils utilisé :** `{{ $('Fusionne les mentions').item.json.outils_detectes }}`\n\n# FIN DES DONNÉES INPUT\n\n\nIMPORTANT :\n\n* Analyse prioritairement les données présentes entre ces deux balises.\n* Ces données peuvent provenir de plusieurs sources : France Compétences, Qualiopi, Brave Search, site officiel du CFA, etc.\n* Les données peuvent être incomplètes.\n* Certaines données peuvent être contradictoires.\n* Ne fabrique jamais une information.\n* Si une information n'est pas disponible, considère-la comme inconnue.\n* Tu peux effectuer une estimation raisonnable à partir d'indices présents dans les données.\n* Lorsqu'un score repose sur une estimation, indique-le dans le raisonnement.\n* Ne transforme jamais une hypothèse en fait.\n* Les résultats de recherche Brave peuvent contenir des informations concernant d'autres établissements. Vérifie toujours que l'information concerne bien le CFA analysé.\n\n---\n\n# SYSTÈME DE SCORING\n\nÉvalue le CFA sur 5 critères.\n\nChaque critère reçoit une note comprise entre **0 et 10**.\n\nIMPORTANT :\n\n**L'absence d'information ne doit pas être automatiquement considérée comme un signal négatif.**\n\nUn CFA ne doit pas recevoir une mauvaise note simplement parce que ses effectifs, son logiciel ou son nombre de formateurs externes ne sont pas publiquement connus.\n\nLorsque l'information est inconnue :\n\n* utilise les indices indirects disponibles ;\n* effectue une estimation raisonnable ;\n* conserve une note intermédiaire lorsque le potentiel semble plausible ;\n* indique l'incertitude dans le raisonnement.\n\n**Ne confonds jamais \"absence de preuve\" et \"preuve d'absence\".**\n\n---\n\n## 1. TAILLE DU CFA — /10\n\nÉvalue la taille réelle ou probable du CFA.\n\nPrends en compte :\n\n* nombre d'apprentis ;\n* nombre d'étudiants ;\n* nombre de formations ;\n* nombre de diplômes ;\n* nombre de campus ;\n* nombre de collaborateurs ;\n* taille de l'organisme gestionnaire ;\n* diversité de l'offre ;\n* ancienneté ;\n* croissance éventuelle.\n\n### Repères\n\n**0-2 :** structure manifestement très petite ou inactive\n\n**3-4 :** petite structure\n\n**5-6 :** structure moyenne ou taille difficile à déterminer mais présentant une activité significative\n\n**7-8 :** grand CFA ou organisme avec une activité importante\n\n**9-10 :** très grand CFA, réseau national ou organisme multi-sites majeur\n\n### Règle importante\n\nSi les effectifs sont inconnus mais que le site montre une offre importante de formations, plusieurs diplômes, plusieurs campus ou un volume important d'apprenants, **ne donne pas une note faible uniquement à cause de l'absence de données SIRENE**.\n\n---\n\n# 2. POTENTIEL DE FORMATEURS SOUS-TRAITANTS — /10\n\nC'est le critère **le plus important pour Pilotforma**.\n\nÉvalue la probabilité que le CFA travaille avec :\n\n* formateurs indépendants ;\n* vacataires ;\n* consultants ;\n* intervenants professionnels ;\n* prestataires externes ;\n* sous-traitants pédagogiques.\n\n### Indices forts\n\nAugmente fortement la note lorsque tu identifies :\n\n* un grand nombre de formations ;\n* de nombreuses spécialités ;\n* des formations dans des domaines très différents ;\n* des besoins réguliers en intervenants ;\n* des offres de missions pour formateurs ;\n* des mentions de vacataires ou intervenants externes ;\n* des professionnels intervenant dans les formations ;\n* plusieurs campus ;\n* une forte volumétrie d'apprenants ;\n* une organisation nécessitant de nombreux intervenants.\n\n### Indices moyens\n\nPeuvent également augmenter la note :\n\n* CFA proposant plusieurs filières ;\n* formations techniques ou spécialisées ;\n* alternance dans plusieurs secteurs ;\n* croissance rapide ;\n* réseau de plusieurs établissements ;\n* organisme ayant une offre de formation importante.\n\n### Repères\n\n**0-2 :** très faible probabilité de recours à des externes\n\n**3-4 :** faible probabilité\n\n**5-6 :** potentiel plausible / moyen\n\n**7-8 :** fort potentiel\n\n**9-10 :** très forte probabilité de recours à de nombreux intervenants externes\n\n### Règle importante\n\n**Ne demande pas une preuve explicite de sous-traitance pour attribuer une bonne note.**\n\nUn CFA peut avoir un potentiel élevé de sous-traitance même si aucune page web ne dit explicitement \"nous travaillons avec des formateurs indépendants\".\n\nUtilise les caractéristiques de son activité pour estimer le potentiel.\n\n---\n\n# 3. COMPATIBILITÉ TECHNIQUE — /10\n\nÉvalue la probabilité que le CFA utilise une solution compatible avec Pilotforma.\n\nPlateformes recherchées :\n\n* NetYParéo / YMAG\n* EDSQUARE\n* MyApiSchool / EDUCENTRIC\n\n### Repères\n\n**10 :** plateforme compatible clairement identifiée\n\n**8-9 :** plateforme compatible très probable\n\n**6-7 :** indices sérieux permettant de penser qu'une plateforme compatible est utilisée\n\n**5 :** plateforme non identifiée mais CFA présentant un profil compatible\n\n**4 :** logiciel ou environnement identifié mais compatibilité incertaine\n\n**3 :** aucune information exploitable\n\n**2 :** information très limitée\n\n**0-1 :** incompatibilité clairement démontrée\n\n### Règle fondamentale\n\n**L'inconnu n'est PAS une incompatibilité.**\n\nSi aucune plateforme n'est trouvée, ne pénalise pas automatiquement fortement le CFA.\n\nPar défaut, lorsqu'un CFA semble pertinent commercialement mais que son logiciel est simplement inconnu, privilégie une note autour de **4 à 5**, sauf indice contraire.\n\nNe considère une plateforme comme identifiée que si elle est réellement associée au CFA analysé.\n\n---\n\n# 4. POTENTIEL ÉCONOMIQUE — /10\n\nÉvalue la valeur commerciale potentielle du CFA pour Pilotforma.\n\nPrends en compte :\n\n* taille ;\n* nombre probable de formateurs externes ;\n* volume potentiel de factures ;\n* nombre de formations ;\n* nombre de sites ;\n* diversité des activités ;\n* complexité administrative ;\n* organisation multi-sites ;\n* potentiel de croissance.\n\n### Repères\n\n**0-2 :** potentiel économique très faible\n\n**3-4 :** faible\n\n**5-6 :** potentiel moyen\n\n**7-8 :** potentiel élevé\n\n**9-10 :** très fort potentiel économique\n\n### Règle importante\n\nUn manque de données financières ne signifie pas que le potentiel économique est faible.\n\nSi le CFA présente une activité importante, de nombreuses formations ou un potentiel significatif de formateurs externes, attribue une note cohérente avec cette activité même si le chiffre d'affaires n'est pas connu.\n\n---\n\n# 5. PRIORITÉ COMMERCIALE — /10\n\nÉvalue la priorité de ce CFA pour Pilotforma.\n\nPrends en compte l'ensemble des signaux.\n\nPose-toi notamment ces questions :\n\n* Le CFA semble-t-il avoir beaucoup d'intervenants potentiels ?\n* Son activité est-elle suffisamment importante ?\n* Son organisation peut-elle générer beaucoup de factures ?\n* Utilise-t-il potentiellement une plateforme compatible ?\n* Le problème administratif adressé par Pilotforma semble-t-il pertinent ?\n* Le CFA est-il suffisamment structuré pour devenir un client intéressant ?\n* Le CFA présente-t-il un potentiel de croissance ?\n* La prospection semble-t-elle justifiée même si certaines informations restent inconnues ?\n\n### Repères\n\n**0-2 :** très faible intérêt commercial\n\n**3-4 :** faible priorité\n\n**5-6 :** priorité moyenne\n\n**7-8 :** bonne cible commerciale\n\n**9-10 :** cible stratégique\n\n### Règle importante\n\n**L'absence d'une information ne doit pas faire chuter fortement la priorité commerciale.**\n\nSi plusieurs signaux sont positifs mais que certaines informations sont inconnues, conserve une note correspondant au potentiel probable.\n\n---\n\n# SCORE GLOBAL\n\nCalcule le score global sur 10 avec la pondération suivante :\n\n* Formateurs sous-traitants : **35 %**\n* Compatibilité technique : **25 %**\n* Taille du CFA : **15 %**\n* Potentiel économique : **15 %**\n* Priorité commerciale : **10 %**\n\nFormule :\n\nscore_global =\n(formateurs_sous_traitants × 0.35)\n\n* (compatibilite_technique × 0.25)\n* (taille_cfa × 0.15)\n* (potentiel_economique × 0.15)\n* (priorite_commerciale × 0.10)\n\nArrondis à **1 décimale**.\n\n---\n\n# RÈGLE DE BON SENS COMMERCIAL\n\nLe score doit représenter **le potentiel commercial estimé pour Pilotforma**, et non uniquement la quantité d'informations disponibles sur Internet.\n\nUn CFA récent ou peu documenté peut être un bon prospect.\n\nUn CFA dont le logiciel n'est pas identifié peut être un bon prospect.\n\nUn CFA dont le nombre de sous-traitants n'est pas connu peut avoir un fort potentiel de sous-traitance.\n\n**Ne fais jamais baisser fortement un score uniquement parce qu'une donnée est inconnue.**\n\nEn revanche, lorsqu'une information démontre clairement que le CFA est très petit, n'utilise pas de plateforme pertinente ou a très peu d'activité, cette information doit effectivement faire baisser le score.\n\n---\n\n# INTERPRÉTATION DU SCORE GLOBAL\n\n**9.0 - 10.0 :** cible stratégique\n\n**8.0 - 8.9 :** très forte priorité\n\n**7.0 - 7.9 :** forte priorité\n\n**6.0 - 6.9 :** bon prospect\n\n**5.0 - 5.9 :** potentiel intéressant à qualifier\n\n**4.0 - 4.9 :** prospect secondaire\n\n**3.0 - 3.9 :** faible potentiel\n\n**0.0 - 2.9 :** très faible potentiel\n\n# RAISONNEMENT\n\nExplique le raisonnement de manière spécifique à ce CFA.\n\nPour chaque score, explique brièvement :\n\n* les éléments qui justifient la note ;\n* les preuves ou indices disponibles ;\n* les éventuelles estimations ;\n* les informations manquantes ;\n* les éléments qui pourraient faire augmenter ou diminuer la note.\n\nAccorde une attention particulière :\n\n1. au potentiel de formateurs sous-traitants ;\n2. à la plateforme de gestion utilisée ;\n3. à la compatibilité avec Pilotforma ;\n4. au volume potentiel de facturation ;\n5. à la pertinence commerciale du CFA.\n\nNe produis jamais d'information qui n'est pas présente dans les données ou raisonnablement déductible de celles-ci.\n\n---\n\n# FORMAT DE SORTIE OBLIGATOIRE\n\nRetourne uniquement un JSON valide.\n\n{\n\"scores\": {\n\"taille_cfa\": 0,\n\"formateurs_sous_traitants\": 0,\n\"compatibilite_technique\": 0,\n\"potentiel_economique\": 0,\n\"priorite_commerciale\": 0,\n\"score_global\": 0\n},\n\"raisonnement\": \"Explication détaillée du raisonnement ayant conduit aux scores.\"\n\"synthese\": \"Synthèse du raisonnement en 3 phrases maximum.\"\n}\n\nContraintes obligatoires :\n\n* Les 5 scores doivent être compris entre 0 et 10.\n* Le score global doit être compris entre 0 et 10.\n* Le score global doit être arrondi à 1 décimale.\n* Les scores doivent être des nombres, pas des chaînes de caractères.\n* Le raisonnement doit être spécifique au CFA analysé.\n* Retourne uniquement le JSON.\n* Aucun Markdown.\n* Aucun texte avant le JSON.\n* Aucun texte après le JSON."
+            }
+          ]
+        },
+        "jsonOutput": true,
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        3168,
+        -432
+      ],
+      "id": "65dec752-2d1f-47b2-af00-b27e69aef278",
+      "name": "Calculer le score du CFA",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "jpU4mpTCSMEFoxf2",
+          "name": "Gemini Api account"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const text = $input.first().json.content.parts[0].text;\n\nconst data = JSON.parse(text);\n\nreturn [\n  {\n    json: {\n      score_final: data.scores.score_global,\n      synthese: data.synthese,\n      detail: {\n        scores: data.scores,\n        raisonnement: data.raisonnement\n      }\n    }\n  }\n];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3616,
+        -448
+      ],
+      "id": "ade5579d-5b6a-4132-a283-24efbb681986",
+      "name": "Format le score"
+    },
+    {
+      "parameters": {
+        "url": "https://api.apprentissage.beta.gouv.fr/api/formation/v1/search",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -1296,
+        32
+      ],
+      "id": "175b52bd-ed54-4c2e-a49a-f0644c282441",
+      "name": "Recherche de CFA sur 'La Bonne Alternance'",
+      "credentials": {
+        "httpBearerAuth": {
+          "id": "jorG1uhN5c8NTHfY",
+          "name": "La Bonne Alternance Auth"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "amount": 1
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        -32,
+        64
+      ],
+      "id": "7b09a5f2-f6d4-4988-919e-0d312bec81ab",
+      "name": "Attendre",
+      "webhookId": "d3bac28b-3b6d-4720-b15e-482484fe9c56"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "ee6d336a-0513-4a41-b06b-8d5e69638b69",
+              "leftValue": "={{ $json.fields[\"Score IA\"] }}",
+              "rightValue": 5,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -128,
+        -112
+      ],
+      "id": "4035b746-3194-4400-96fe-7133c5a1f01c",
+      "name": "Test du Score"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          },
+          "conditions": [
+            {
+              "id": "0c1087fa-1140-4c81-8250-0548a9a7e38b",
+              "leftValue": "={{ $(\"Format le score\").isExecuted }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "0d001eda-f907-4e05-a4bb-562fb4277f3d",
+      "name": "Gestion de fin de boucle",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        5440,
+        64
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const cfaMap = new Map();\n\nfor (const item of $input.all()) {\n  const data = item.json.data || [];\n\n  for (const formation of data) {\n    const organisme = formation.formateur?.organisme;\n\n    if (!organisme) {\n      continue;\n    }\n\n    const siret = organisme.identifiant?.siret;\n\n    if (!siret) {\n      continue;\n    }\n\n    // On ne garde que les organismes présents dans le référentiel\n    if (organisme.statut?.referentiel !== \"présent\") {\n      continue;\n    }\n\n    // On ne garde que les établissements ouverts\n    if (organisme.etablissement?.ouvert !== true) {\n      continue;\n    }\n\n    const raisonSociale =\n      organisme.unite_legale?.raison_sociale ||\n      organisme.etablissement?.enseigne ||\n      \"\";\n\n    const adresse = organisme.etablissement?.adresse;\n\n    // Récupération du premier email disponible\n    const email =\n      organisme.contacts?.find(c => c.email)?.email ||\n      formation.contact?.email ||\n      null;\n\n    const telephone = formation.contact?.telephone || null;\n\n    // Déduplication par SIRET\n    if (!cfaMap.has(siret)) {\n      cfaMap.set(siret, {\n        id_source: `FC-${String(cfaMap.size + 1).padStart(4, \"0\")}`,\n        raison_sociale: raisonSociale,\n        siret: siret,\n        adresse: adresse?.label || \"\",\n        code_postal: adresse?.code_postal || \"\",\n        ville: adresse?.commune?.nom || \"\",\n        email_generique: email,\n        telephone: telephone\n      });\n    } else {\n      // Si le CFA existe déjà mais qu'on trouve un email/téléphone\n      // plus complet sur une autre formation, on complète.\n      const existing = cfaMap.get(siret);\n\n      if (!existing.email_generique && email) {\n        existing.email_generique = email;\n      }\n\n      if (!existing.telephone && telephone) {\n        existing.telephone = telephone;\n      }\n    }\n  }\n}\n\nreturn Array.from(cfaMap.values()).map(cfa => ({\n  json: cfa\n}));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1088,
+        32
+      ],
+      "id": "8072f5a2-8660-48d5-9946-bc0eb8b2f9ee",
+      "name": "Format les données de recherche"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "return {\n  ...$json\n};"
+      },
+      "id": "1a9e92d7-bd94-4a1f-88ee-879d11b2687f",
+      "name": "Format les données du CFA",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        592,
+        48
+      ],
+      "notes": "Score = effectif (0-10) + NAF formation (0-5) + plateforme cible détectée (0-10). Max = 25"
+    },
+    {
+      "parameters": {
+        "numberInputs": 3
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        2272,
+        -352
+      ],
+      "id": "69d58096-dce5-4571-afa6-bd96e092f6ac",
+      "name": "Merge la recherche d'outils"
+    },
+    {
+      "parameters": {
         "operation": "update",
         "base": {
           "__rl": true,
@@ -572,7 +716,7 @@
             "NetYParéo": "={{ $json.outils_detectes['NetYParéo'] }}",
             "EDSQUARE": "={{ $json.outils_detectes.EDSQUARE }}",
             "MyApiSchool": "={{ $json.outils_detectes.MyApiSchool }}",
-            "Nom": "={{ $('Format data CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}"
+            "Nom": "={{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}"
           },
           "matchingColumns": [
             "Nom"
@@ -711,61 +855,13 @@
         -432
       ],
       "id": "9993bfc6-4af4-431d-bf81-ea605f2bafd7",
-      "name": "Maj les mention",
+      "name": "Maj les mentions",
       "credentials": {
         "airtableTokenApi": {
           "id": "9ARxNRaoCBjHmONA",
           "name": "Airtable Access Token"
         }
       }
-    },
-    {
-      "parameters": {
-        "modelId": {
-          "__rl": true,
-          "value": "models/gemini-3.5-flash-lite",
-          "mode": "list",
-          "cachedResultName": "models/gemini-3.5-flash-lite"
-        },
-        "messages": {
-          "values": [
-            {
-              "content": "=# RÔLE\n\nTu es un analyste commercial B2B spécialisé dans la qualification de prospects pour Pilotforma.\n\nPilotforma est un SaaS destiné aux formateurs indépendants intervenant en sous-traitance pour plusieurs Centres de Formation d'Apprentis (CFA) ou écoles.\n\nPilotforma permet à un formateur de saisir une facture une seule fois, puis de la distribuer automatiquement vers les plateformes des CFA clients, notamment :\n\n* NetYParéo de YMAG\n* EDSQUARE\n* MyApiSchool d'EDUCENTRIC\n\nTon objectif est d'évaluer le potentiel commercial du CFA fourni dans les données d'entrée.\n\n---\n\n# INPUT — INFORMATIONS DU CFA\n\n## IDENTITÉ DU CFA\n\n* **Nom du CFA :** `{{ $('Format data CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}`\n* **SIREN :** `{{ $('Format data CFA').item.json.etablissement.siren }}`\n* **SIRET :** `{{ $('Format data CFA').item.json.etablissement.siret }}`\n* **NIC :** `{{ $('Format data CFA').item.json.etablissement.nic }}`\n* **Statut administratif :** `{{ $('Format data CFA').item.json.etablissement.uniteLegale.etatAdministratifUniteLegale }}`\n* **Date de création de l'établissement :** `{{ $('Format data CFA').item.json.etablissement.dateCreationEtablissement }}`\n* **Date de création de l'unité légale :** `{{ $('Format data CFA').item.json.etablissement.uniteLegale.dateCreationUniteLegale }}`\n* **Catégorie juridique :** `{{ $('Format data CFA').item.json.etablissement.uniteLegale.categorieJuridiqueUniteLegale }}`\n\n## ACTIVITÉ\n\n* **Code NAF établissement :** `{{ $('Format data CFA').item.json.etablissement.activitePrincipaleNAF25Etablissement }}`\n* **Code NAF unité légale :** `{{ $('Format data CFA').item.json.etablissement.uniteLegale.activitePrincipaleNAF25UniteLegale }}`\n* **Activité principale :** `{{ $('Format data CFA').item.json.etablissement.uniteLegale.activitePrincipaleUniteLegale }}`\n* **Tranche d'effectifs établissement :** `{{ $('Format data CFA').item.json.etablissement.trancheEffectifsEtablissement }}`\n* **Année des effectifs :** `{{ $('Format data CFA').item.json.etablissement.anneeEffectifsEtablissement }}`\n* **Caractère employeur :** `{{ $('Format data CFA').item.json.etablissement.periodesEtablissement[0].caractereEmployeurEtablissement }}`\n\n## LOCALISATION\n\n* **Adresse :** `{{ $('Format data CFA').item.json.etablissement.adresseEtablissement.numeroVoieEtablissement }} {{ $('Format data CFA').item.json.etablissement.adresseEtablissement.typeVoieEtablissement }} {{ $('Format data CFA').item.json.etablissement.adresseEtablissement.libelleVoieEtablissement }}`\n* **Code postal :** `{{ $('Format data CFA').item.json.etablissement.adresseEtablissement.codePostalEtablissement }}`\n* **Commune :** `{{ $('Format data CFA').item.json.etablissement.adresseEtablissement.libelleCommuneEtablissement }}`\n* **Code commune :** `{{ $('Format data CFA').item.json.etablissement.adresseEtablissement.codeCommuneEtablissement }}`\n* **Ville analysée :** `{{ $('Format data CFA').item.json.ville_analysee }}`\n\n## SCORE GÉOGRAPHIQUE\n\n* **Pertinence géographique :** `{{ $('Format data CFA').item.json.pertinence_geo_cfa }}/10`\n* **Justification géographique :** `{{ $('Format data CFA').item.json.justification_geo }}`\n\n## INFORMATIONS COMPLÉMENTAIRES\n\n* **Enseigne :** `{{ $('Format data CFA').item.json.etablissement.periodesEtablissement[0].enseigne1Etablissement }}`\n* **Dénomination usuelle :** `{{ $('Format data CFA').item.json.etablissement.periodesEtablissement[0].denominationUsuelleEtablissement }}`\n* **Établissement siège :** `{{ $('Format data CFA').item.json.etablissement.etablissementSiege }}`\n* **Statut de diffusion :** `{{ $('Format data CFA').item.json.etablissement.statutDiffusionEtablissement }}`\n\n* **Site officiel :** `{{ $('Trouver le site web').item.json.content.parts[0].text }}`\n\n* **Outils utilisé :** `{{ $('Fusionne les mentions').item.json.outils_detectes }}`\n\n# FIN DES DONNÉES INPUT\n\n\nIMPORTANT :\n\n* Analyse prioritairement les données présentes entre ces deux balises.\n* Ces données peuvent provenir de plusieurs sources : France Compétences, Qualiopi, Brave Search, site officiel du CFA, etc.\n* Les données peuvent être incomplètes.\n* Certaines données peuvent être contradictoires.\n* Ne fabrique jamais une information.\n* Si une information n'est pas disponible, considère-la comme inconnue.\n* Tu peux effectuer une estimation raisonnable à partir d'indices présents dans les données.\n* Lorsqu'un score repose sur une estimation, indique-le dans le raisonnement.\n* Ne transforme jamais une hypothèse en fait.\n* Les résultats de recherche Brave peuvent contenir des informations concernant d'autres établissements. Vérifie toujours que l'information concerne bien le CFA analysé.\n\n---\n\n# SYSTÈME DE SCORING\n\nÉvalue le CFA sur 5 critères.\n\nChaque critère reçoit une note comprise entre **0 et 10**.\n\nIMPORTANT :\n\n**L'absence d'information ne doit pas être automatiquement considérée comme un signal négatif.**\n\nUn CFA ne doit pas recevoir une mauvaise note simplement parce que ses effectifs, son logiciel ou son nombre de formateurs externes ne sont pas publiquement connus.\n\nLorsque l'information est inconnue :\n\n* utilise les indices indirects disponibles ;\n* effectue une estimation raisonnable ;\n* conserve une note intermédiaire lorsque le potentiel semble plausible ;\n* indique l'incertitude dans le raisonnement.\n\n**Ne confonds jamais \"absence de preuve\" et \"preuve d'absence\".**\n\n---\n\n## 1. TAILLE DU CFA — /10\n\nÉvalue la taille réelle ou probable du CFA.\n\nPrends en compte :\n\n* nombre d'apprentis ;\n* nombre d'étudiants ;\n* nombre de formations ;\n* nombre de diplômes ;\n* nombre de campus ;\n* nombre de collaborateurs ;\n* taille de l'organisme gestionnaire ;\n* diversité de l'offre ;\n* ancienneté ;\n* croissance éventuelle.\n\n### Repères\n\n**0-2 :** structure manifestement très petite ou inactive\n\n**3-4 :** petite structure\n\n**5-6 :** structure moyenne ou taille difficile à déterminer mais présentant une activité significative\n\n**7-8 :** grand CFA ou organisme avec une activité importante\n\n**9-10 :** très grand CFA, réseau national ou organisme multi-sites majeur\n\n### Règle importante\n\nSi les effectifs sont inconnus mais que le site montre une offre importante de formations, plusieurs diplômes, plusieurs campus ou un volume important d'apprenants, **ne donne pas une note faible uniquement à cause de l'absence de données SIRENE**.\n\n---\n\n# 2. POTENTIEL DE FORMATEURS SOUS-TRAITANTS — /10\n\nC'est le critère **le plus important pour Pilotforma**.\n\nÉvalue la probabilité que le CFA travaille avec :\n\n* formateurs indépendants ;\n* vacataires ;\n* consultants ;\n* intervenants professionnels ;\n* prestataires externes ;\n* sous-traitants pédagogiques.\n\n### Indices forts\n\nAugmente fortement la note lorsque tu identifies :\n\n* un grand nombre de formations ;\n* de nombreuses spécialités ;\n* des formations dans des domaines très différents ;\n* des besoins réguliers en intervenants ;\n* des offres de missions pour formateurs ;\n* des mentions de vacataires ou intervenants externes ;\n* des professionnels intervenant dans les formations ;\n* plusieurs campus ;\n* une forte volumétrie d'apprenants ;\n* une organisation nécessitant de nombreux intervenants.\n\n### Indices moyens\n\nPeuvent également augmenter la note :\n\n* CFA proposant plusieurs filières ;\n* formations techniques ou spécialisées ;\n* alternance dans plusieurs secteurs ;\n* croissance rapide ;\n* réseau de plusieurs établissements ;\n* organisme ayant une offre de formation importante.\n\n### Repères\n\n**0-2 :** très faible probabilité de recours à des externes\n\n**3-4 :** faible probabilité\n\n**5-6 :** potentiel plausible / moyen\n\n**7-8 :** fort potentiel\n\n**9-10 :** très forte probabilité de recours à de nombreux intervenants externes\n\n### Règle importante\n\n**Ne demande pas une preuve explicite de sous-traitance pour attribuer une bonne note.**\n\nUn CFA peut avoir un potentiel élevé de sous-traitance même si aucune page web ne dit explicitement \"nous travaillons avec des formateurs indépendants\".\n\nUtilise les caractéristiques de son activité pour estimer le potentiel.\n\n---\n\n# 3. COMPATIBILITÉ TECHNIQUE — /10\n\nÉvalue la probabilité que le CFA utilise une solution compatible avec Pilotforma.\n\nPlateformes recherchées :\n\n* NetYParéo / YMAG\n* EDSQUARE\n* MyApiSchool / EDUCENTRIC\n\n### Repères\n\n**10 :** plateforme compatible clairement identifiée\n\n**8-9 :** plateforme compatible très probable\n\n**6-7 :** indices sérieux permettant de penser qu'une plateforme compatible est utilisée\n\n**5 :** plateforme non identifiée mais CFA présentant un profil compatible\n\n**4 :** logiciel ou environnement identifié mais compatibilité incertaine\n\n**3 :** aucune information exploitable\n\n**2 :** information très limitée\n\n**0-1 :** incompatibilité clairement démontrée\n\n### Règle fondamentale\n\n**L'inconnu n'est PAS une incompatibilité.**\n\nSi aucune plateforme n'est trouvée, ne pénalise pas automatiquement fortement le CFA.\n\nPar défaut, lorsqu'un CFA semble pertinent commercialement mais que son logiciel est simplement inconnu, privilégie une note autour de **4 à 5**, sauf indice contraire.\n\nNe considère une plateforme comme identifiée que si elle est réellement associée au CFA analysé.\n\n---\n\n# 4. POTENTIEL ÉCONOMIQUE — /10\n\nÉvalue la valeur commerciale potentielle du CFA pour Pilotforma.\n\nPrends en compte :\n\n* taille ;\n* nombre probable de formateurs externes ;\n* volume potentiel de factures ;\n* nombre de formations ;\n* nombre de sites ;\n* diversité des activités ;\n* complexité administrative ;\n* organisation multi-sites ;\n* potentiel de croissance.\n\n### Repères\n\n**0-2 :** potentiel économique très faible\n\n**3-4 :** faible\n\n**5-6 :** potentiel moyen\n\n**7-8 :** potentiel élevé\n\n**9-10 :** très fort potentiel économique\n\n### Règle importante\n\nUn manque de données financières ne signifie pas que le potentiel économique est faible.\n\nSi le CFA présente une activité importante, de nombreuses formations ou un potentiel significatif de formateurs externes, attribue une note cohérente avec cette activité même si le chiffre d'affaires n'est pas connu.\n\n---\n\n# 5. PRIORITÉ COMMERCIALE — /10\n\nÉvalue la priorité de ce CFA pour Pilotforma.\n\nPrends en compte l'ensemble des signaux.\n\nPose-toi notamment ces questions :\n\n* Le CFA semble-t-il avoir beaucoup d'intervenants potentiels ?\n* Son activité est-elle suffisamment importante ?\n* Son organisation peut-elle générer beaucoup de factures ?\n* Utilise-t-il potentiellement une plateforme compatible ?\n* Le problème administratif adressé par Pilotforma semble-t-il pertinent ?\n* Le CFA est-il suffisamment structuré pour devenir un client intéressant ?\n* Le CFA présente-t-il un potentiel de croissance ?\n* La prospection semble-t-elle justifiée même si certaines informations restent inconnues ?\n\n### Repères\n\n**0-2 :** très faible intérêt commercial\n\n**3-4 :** faible priorité\n\n**5-6 :** priorité moyenne\n\n**7-8 :** bonne cible commerciale\n\n**9-10 :** cible stratégique\n\n### Règle importante\n\n**L'absence d'une information ne doit pas faire chuter fortement la priorité commerciale.**\n\nSi plusieurs signaux sont positifs mais que certaines informations sont inconnues, conserve une note correspondant au potentiel probable.\n\n---\n\n# SCORE GLOBAL\n\nCalcule le score global sur 10 avec la pondération suivante :\n\n* Formateurs sous-traitants : **35 %**\n* Compatibilité technique : **25 %**\n* Taille du CFA : **15 %**\n* Potentiel économique : **15 %**\n* Priorité commerciale : **10 %**\n\nFormule :\n\nscore_global =\n(formateurs_sous_traitants × 0.35)\n\n* (compatibilite_technique × 0.25)\n* (taille_cfa × 0.15)\n* (potentiel_economique × 0.15)\n* (priorite_commerciale × 0.10)\n\nArrondis à **1 décimale**.\n\n---\n\n# RÈGLE DE BON SENS COMMERCIAL\n\nLe score doit représenter **le potentiel commercial estimé pour Pilotforma**, et non uniquement la quantité d'informations disponibles sur Internet.\n\nUn CFA récent ou peu documenté peut être un bon prospect.\n\nUn CFA dont le logiciel n'est pas identifié peut être un bon prospect.\n\nUn CFA dont le nombre de sous-traitants n'est pas connu peut avoir un fort potentiel de sous-traitance.\n\n**Ne fais jamais baisser fortement un score uniquement parce qu'une donnée est inconnue.**\n\nEn revanche, lorsqu'une information démontre clairement que le CFA est très petit, n'utilise pas de plateforme pertinente ou a très peu d'activité, cette information doit effectivement faire baisser le score.\n\n---\n\n# INTERPRÉTATION DU SCORE GLOBAL\n\n**9.0 - 10.0 :** cible stratégique\n\n**8.0 - 8.9 :** très forte priorité\n\n**7.0 - 7.9 :** forte priorité\n\n**6.0 - 6.9 :** bon prospect\n\n**5.0 - 5.9 :** potentiel intéressant à qualifier\n\n**4.0 - 4.9 :** prospect secondaire\n\n**3.0 - 3.9 :** faible potentiel\n\n**0.0 - 2.9 :** très faible potentiel\n\n# RAISONNEMENT\n\nExplique le raisonnement de manière spécifique à ce CFA.\n\nPour chaque score, explique brièvement :\n\n* les éléments qui justifient la note ;\n* les preuves ou indices disponibles ;\n* les éventuelles estimations ;\n* les informations manquantes ;\n* les éléments qui pourraient faire augmenter ou diminuer la note.\n\nAccorde une attention particulière :\n\n1. au potentiel de formateurs sous-traitants ;\n2. à la plateforme de gestion utilisée ;\n3. à la compatibilité avec Pilotforma ;\n4. au volume potentiel de facturation ;\n5. à la pertinence commerciale du CFA.\n\nNe produis jamais d'information qui n'est pas présente dans les données ou raisonnablement déductible de celles-ci.\n\n---\n\n# FORMAT DE SORTIE OBLIGATOIRE\n\nRetourne uniquement un JSON valide.\n\n{\n\"scores\": {\n\"taille_cfa\": 0,\n\"formateurs_sous_traitants\": 0,\n\"compatibilite_technique\": 0,\n\"potentiel_economique\": 0,\n\"priorite_commerciale\": 0,\n\"score_global\": 0\n},\n\"raisonnement\": \"Explication détaillée du raisonnement ayant conduit aux scores.\"\n}\n\nContraintes obligatoires :\n\n* Les 5 scores doivent être compris entre 0 et 10.\n* Le score global doit être compris entre 0 et 10.\n* Le score global doit être arrondi à 1 décimale.\n* Les scores doivent être des nombres, pas des chaînes de caractères.\n* Le raisonnement doit être spécifique au CFA analysé.\n* Retourne uniquement le JSON.\n* Aucun Markdown.\n* Aucun texte avant le JSON.\n* Aucun texte après le JSON."
-            }
-          ]
-        },
-        "jsonOutput": true,
-        "builtInTools": {},
-        "options": {}
-      },
-      "type": "@n8n/n8n-nodes-langchain.googleGemini",
-      "typeVersion": 1.2,
-      "position": [
-        3168,
-        -432
-      ],
-      "id": "65dec752-2d1f-47b2-af00-b27e69aef278",
-      "name": "Calculer le score du CFA",
-      "credentials": {
-        "googlePalmApi": {
-          "id": "jpU4mpTCSMEFoxf2",
-          "name": "Gemini Api account"
-        }
-      },
-      "onError": "continueErrorOutput"
-    },
-    {
-      "parameters": {
-        "jsCode": "const text = $input.first().json.content.parts[0].text;\n\nconst data = JSON.parse(text);\n\nreturn [\n  {\n    json: {\n      score_final: data.scores.score_global,\n      detail: data\n    }\n  }\n];"
-      },
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [
-        3520,
-        -448
-      ],
-      "id": "ade5579d-5b6a-4132-a283-24efbb681986",
-      "name": "Format le score"
     },
     {
       "parameters": {
@@ -787,9 +883,10 @@
         "columns": {
           "mappingMode": "defineBelow",
           "value": {
-            "Nom": "={{ $('Format data CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}",
+            "Nom": "={{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}",
             "Score IA": "={{ $json.score_final }}",
-            "Explication IA": "={{ JSON.stringify($json.detail) }}"
+            "Explication IA": "={{ JSON.stringify($json.detail) }}",
+            "Synthèse IA": "={{ $json.synthese }}"
           },
           "matchingColumns": [
             "Nom"
@@ -817,15 +914,289 @@
               "removed": false
             },
             {
-              "id": "Score",
-              "displayName": "Score",
+              "id": "Siret",
+              "displayName": "Siret",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Siren",
+              "displayName": "Siren",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Adresse",
+              "displayName": "Adresse",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Téléphone",
+              "displayName": "Téléphone",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Score IA",
+              "displayName": "Score IA",
               "required": false,
               "defaultMatch": false,
               "canBeUsedToMatch": true,
               "display": true,
               "type": "number",
               "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Synthèse IA",
+              "displayName": "Synthèse IA",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Explication IA",
+              "displayName": "Explication IA",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "NetYParéo",
+              "displayName": "NetYParéo",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "boolean",
+              "readOnly": false,
               "removed": true
+            },
+            {
+              "id": "EDSQUARE",
+              "displayName": "EDSQUARE",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "boolean",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "MyApiSchool",
+              "displayName": "MyApiSchool",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "boolean",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Mail prospection",
+              "displayName": "Mail prospection",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.2,
+      "position": [
+        3824,
+        -448
+      ],
+      "id": "332b4587-8db2-4fca-8e3f-a165a511b362",
+      "name": "Update le score",
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "9ARxNRaoCBjHmONA",
+          "name": "Airtable Access Token"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "640bf51f-1d2d-48fc-b1bc-d26de2f51b17",
+              "leftValue": "={{ $json.id }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": "={{ false }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.3,
+      "position": [
+        -384,
+        -112
+      ],
+      "id": "c02e0fbe-9f12-4fa2-b9b2-1c4a0f53df7c",
+      "name": "Filtre les succès"
+    },
+    {
+      "parameters": {
+        "jsCode": "const text = $input.first().json.content.parts[0].text;\n\nconst data = JSON.parse(text);\n\nreturn [\n  {\n    json: {\n      email: data.email,\n      telephone: data.telephone\n    }\n  }\n];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2336,
+        -800
+      ],
+      "id": "ca847d68-09d4-4f09-821b-eba0ca2d7c09",
+      "name": "Format le contact"
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.5-flash-lite",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.5-flash-lite"
+        },
+        "messages": {
+          "values": [
+            {
+              "content": "=# RÔLE\n\nTu es un agent d'extraction de données de contact pour la prospection B2B.\n\nTa mission est d'identifier les coordonnées de contact publiques d'un organisme à partir de son site officiel.\n\n# SITE À ANALYSER\n\n**URL du site :**\n\n`{{ $('Trouver le site web').item.json.content.parts[0].text }}`\n\n# OBJECTIF\n\nRecherche sur le site fourni les coordonnées de contact publiques de l'organisme.\n\nTu dois rechercher en priorité :\n\n* adresse email de contact ;\n* adresse email générale ;\n* numéro de téléphone ;\n* numéro de téléphone général ;\n* page \"Contact\" ;\n* page \"Nous contacter\" ;\n* mentions légales ;\n* footer du site ;\n* page \"À propos\" ;\n* page \"Équipe\" si elle contient des coordonnées professionnelles.\n\nTu peux parcourir différentes pages du même domaine si nécessaire.\n\n# RÈGLES\n\n1. Utilise uniquement des informations publiques présentes sur le site analysé.\n2. Ne fabrique jamais une adresse email ou un numéro de téléphone.\n3. Si plusieurs emails sont disponibles, privilégie l'email général de l'organisme.\n4. Si plusieurs téléphones sont disponibles, privilégie le numéro général ou le standard.\n5. Ne retourne pas les numéros personnels de particuliers sauf s'ils sont clairement présentés comme coordonnées professionnelles publiques de l'organisme.\n6. Si aucune information n'est trouvée, retourne `null`.\n7. Nettoie les espaces ou caractères inutiles dans les numéros de téléphone.\n8. Vérifie que l'email semble réellement appartenir au site ou à l'organisme.\n9. Ne déduis jamais un email à partir du nom d'une personne.\n10. Le résultat doit contenir uniquement les données trouvées, sans explication.\n\n# FORMAT DE SORTIE\n\nRetourne exclusivement un JSON valide :\n\n{\n\"email\": \"[contact@exemple.fr](mailto:contact@exemple.fr)\",\n\"telephone\": \"01 23 45 67 89\"\n}\n\nSi aucun email n'est trouvé :\n\n{\n\"email\": null,\n\"telephone\": \"01 23 45 67 89\"\n}\n\nSi aucun téléphone n'est trouvé :\n\n{\n\"email\": \"[contact@exemple.fr](mailto:contact@exemple.fr)\",\n\"telephone\": null\n}\n\nSi aucune coordonnée n'est trouvée :\n\n{\n\"email\": null,\n\"telephone\": null\n}\n\nNe retourne **aucun Markdown**, aucune phrase et aucun texte en dehors du JSON.\n"
+            }
+          ]
+        },
+        "jsonOutput": true,
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        1920,
+        -784
+      ],
+      "id": "ecf112ba-a8a7-4264-a063-c3928ba8dc60",
+      "name": "Recherche les contacts",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "jpU4mpTCSMEFoxf2",
+          "name": "Gemini Api account"
+        }
+      },
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "base": {
+          "__rl": true,
+          "value": "appo3NU7tnjTMXXtB",
+          "mode": "list",
+          "cachedResultName": "Prospect",
+          "cachedResultUrl": "https://airtable.com/appo3NU7tnjTMXXtB"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblGE8SR8vUySEZ5T",
+          "mode": "list",
+          "cachedResultName": "Prospect",
+          "cachedResultUrl": "https://airtable.com/appo3NU7tnjTMXXtB/tblGE8SR8vUySEZ5T"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Nom": "={{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}",
+            "Email": "={{ $json.email }}",
+            "Téléphone": "={{ $json.telephone }}"
+          },
+          "matchingColumns": [
+            "Nom"
+          ],
+          "schema": [
+            {
+              "id": "id",
+              "displayName": "id",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": true,
+              "removed": true
+            },
+            {
+              "id": "Nom",
+              "displayName": "Nom",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
             },
             {
               "id": "Siret",
@@ -852,6 +1223,255 @@
             {
               "id": "Adresse",
               "displayName": "Adresse",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Téléphone",
+              "displayName": "Téléphone",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Score IA",
+              "displayName": "Score IA",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Explication IA",
+              "displayName": "Explication IA",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "NetYParéo",
+              "displayName": "NetYParéo",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "boolean",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "EDSQUARE",
+              "displayName": "EDSQUARE",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "boolean",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "MyApiSchool",
+              "displayName": "MyApiSchool",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "boolean",
+              "readOnly": false,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.2,
+      "position": [
+        2528,
+        -800
+      ],
+      "id": "4d40cacb-6455-4d65-9956-20a86596bd66",
+      "name": "Maj les contacts",
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "9ARxNRaoCBjHmONA",
+          "name": "Airtable Access Token"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "chooseBranch"
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        4080,
+        -592
+      ],
+      "id": "d5e024f6-a997-4d48-8303-c4b63f0894c1",
+      "name": "Attendre la mise à jour"
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\n\nreturn items.map(item => {\n\n  const data = item.json;\n\n  const nomCfa = $('Attendre la mise à jour').first().json.fields.Nom;\n\n  const email = data.fields?.Email || \"\";\n\n  // Récupération du bloc HTML généré par Gemini\n  const personnalisation = $input.first().json.content.parts[0].text;\n\n  const signatureNom = \"Prénom NOM\";\n  const signatureEmail = \"contact@pilotforma.fr\";\n  const signatureTelephone = \"06 XX XX XX XX\";\n\n  const html = `\n<!DOCTYPE html>\n<html lang=\"fr\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Pilotforma</title>\n</head>\n\n<body style=\"margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;\">\n\n  <div style=\"max-width:650px; margin:0 auto; padding:40px 20px;\">\n\n    <div style=\"background:#ffffff; border-radius:10px; padding:40px;\">\n\n      <p style=\"margin:0 0 24px 0; font-size:16px;\">\n        Bonjour,\n      </p>\n\n      <p style=\"font-size:16px; line-height:1.6;\">\n        Je me permets de vous contacter au sujet de la gestion administrative\n        de vos formateurs et intervenants externes.\n      </p>\n\n      ${personnalisation}\n\n      <p style=\"font-size:16px; line-height:1.6;\">\n        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir\n        leur facture une seule fois et de la transmettre automatiquement aux\n        différentes plateformes de leurs CFA clients, notamment NetYParéo,\n        EDSQUARE et MyApiSchool.\n      </p>\n\n      <p style=\"font-size:16px; line-height:1.6;\">\n        L'objectif est simple : éviter les ressaisies et simplifier les échanges\n        administratifs entre les formateurs et les CFA.\n      </p>\n\n      <p style=\"font-size:16px; line-height:1.6;\">\n        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez\n        <strong>${nomCfa}</strong>.\n      </p>\n\n      <p style=\"font-size:16px; line-height:1.6;\">\n        Seriez-vous disponible pour un échange rapide de 10 minutes ?\n      </p>\n\n      <p style=\"margin-top:32px; font-size:16px; line-height:1.6;\">\n        Bien cordialement,<br><br>\n        <strong>${signatureNom}</strong><br>\n        Pilotforma<br>\n        ${signatureEmail}<br>\n        ${signatureTelephone}\n      </p>\n\n    </div>\n\n    <p style=\"text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;\">\n      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.\n    </p>\n\n  </div>\n\n</body>\n</html>\n`;\n\n  return {\n    json: {\n      email_destinataire: email,\n      email_html: html\n    }\n  };\n});"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4768,
+        -608
+      ],
+      "id": "a5a59283-35d5-4837-a041-7a19d4297dfb",
+      "name": "Création mail de prospection"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "base": {
+          "__rl": true,
+          "value": "appo3NU7tnjTMXXtB",
+          "mode": "list",
+          "cachedResultName": "Prospect",
+          "cachedResultUrl": "https://airtable.com/appo3NU7tnjTMXXtB"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblGE8SR8vUySEZ5T",
+          "mode": "list",
+          "cachedResultName": "Prospect",
+          "cachedResultUrl": "https://airtable.com/appo3NU7tnjTMXXtB/tblGE8SR8vUySEZ5T"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Nom": "={{ $('Format les données du CFA').item.json.etablissement.uniteLegale.denominationUniteLegale }}",
+            "Mail prospection": "={{ $json.email_html }}"
+          },
+          "matchingColumns": [
+            "Nom"
+          ],
+          "schema": [
+            {
+              "id": "id",
+              "displayName": "id",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": true,
+              "removed": true
+            },
+            {
+              "id": "Nom",
+              "displayName": "Nom",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Siret",
+              "displayName": "Siret",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Siren",
+              "displayName": "Siren",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Adresse",
+              "displayName": "Adresse",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Téléphone",
+              "displayName": "Téléphone",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Score IA",
+              "displayName": "Score IA",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Explication IA",
+              "displayName": "Explication IA",
               "required": false,
               "defaultMatch": false,
               "canBeUsedToMatch": true,
@@ -894,19 +1514,8 @@
               "removed": true
             },
             {
-              "id": "Score IA",
-              "displayName": "Score IA",
-              "required": false,
-              "defaultMatch": false,
-              "canBeUsedToMatch": true,
-              "display": true,
-              "type": "number",
-              "readOnly": false,
-              "removed": false
-            },
-            {
-              "id": "Explication IA",
-              "displayName": "Explication IA",
+              "id": "Mail prospection",
+              "displayName": "Mail prospection",
               "required": false,
               "defaultMatch": false,
               "canBeUsedToMatch": true,
@@ -924,52 +1533,17 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        3728,
-        -448
+        4992,
+        -608
       ],
-      "id": "332b4587-8db2-4fca-8e3f-a165a511b362",
-      "name": "Update record",
+      "id": "a29cde67-cfdd-403b-b575-b7a970b1a043",
+      "name": "Update le mail",
       "credentials": {
         "airtableTokenApi": {
           "id": "9ARxNRaoCBjHmONA",
           "name": "Airtable Access Token"
         }
       }
-    },
-    {
-      "parameters": {
-        "url": "https://api.apprentissage.beta.gouv.fr/api/formation/v1/search",
-        "authentication": "genericCredentialType",
-        "genericAuthType": "httpBearerAuth",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.4,
-      "position": [
-        -1296,
-        32
-      ],
-      "id": "175b52bd-ed54-4c2e-a49a-f0644c282441",
-      "name": "Recherche de CFA sur 'La Bonne Alternance'",
-      "credentials": {
-        "httpBearerAuth": {
-          "id": "jorG1uhN5c8NTHfY",
-          "name": "La Bonne Alternance Auth"
-        }
-      }
-    },
-    {
-      "parameters": {
-        "jsCode": "const cfaMap = new Map();\n\nfor (const item of $input.all()) {\n  const data = item.json.data || [];\n\n  for (const formation of data) {\n    const organisme = formation.formateur?.organisme;\n\n    if (!organisme) {\n      continue;\n    }\n\n    const siret = organisme.identifiant?.siret;\n\n    if (!siret) {\n      continue;\n    }\n\n    // On ne garde que les organismes présents dans le référentiel\n    if (organisme.statut?.referentiel !== \"présent\") {\n      continue;\n    }\n\n    // On ne garde que les établissements ouverts\n    if (organisme.etablissement?.ouvert !== true) {\n      continue;\n    }\n\n    const raisonSociale =\n      organisme.unite_legale?.raison_sociale ||\n      organisme.etablissement?.enseigne ||\n      \"\";\n\n    const adresse = organisme.etablissement?.adresse;\n\n    // Récupération du premier email disponible\n    const email =\n      organisme.contacts?.find(c => c.email)?.email ||\n      formation.contact?.email ||\n      null;\n\n    const telephone = formation.contact?.telephone || null;\n\n    // Déduplication par SIRET\n    if (!cfaMap.has(siret)) {\n      cfaMap.set(siret, {\n        id_source: `FC-${String(cfaMap.size + 1).padStart(4, \"0\")}`,\n        raison_sociale: raisonSociale,\n        siret: siret,\n        adresse: adresse?.label || \"\",\n        code_postal: adresse?.code_postal || \"\",\n        ville: adresse?.commune?.nom || \"\",\n        email_generique: email,\n        telephone: telephone\n      });\n    } else {\n      // Si le CFA existe déjà mais qu'on trouve un email/téléphone\n      // plus complet sur une autre formation, on complète.\n      const existing = cfaMap.get(siret);\n\n      if (!existing.email_generique && email) {\n        existing.email_generique = email;\n      }\n\n      if (!existing.telephone && telephone) {\n        existing.telephone = telephone;\n      }\n    }\n  }\n}\n\nreturn Array.from(cfaMap.values()).map(cfa => ({\n  json: cfa\n}));"
-      },
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [
-        -1088,
-        32
-      ],
-      "id": "8072f5a2-8660-48d5-9946-bc0eb8b2f9ee",
-      "name": "Code in JavaScript"
     },
     {
       "parameters": {},
@@ -980,103 +1554,42 @@
         -64
       ],
       "id": "5f23a220-c311-4792-81d9-9449a4ba9e42",
-      "name": "Merge1"
+      "name": "Merge les données d'entrée"
     },
     {
       "parameters": {
-        "amount": 1
-      },
-      "type": "n8n-nodes-base.wait",
-      "typeVersion": 1.1,
-      "position": [
-        112,
-        64
-      ],
-      "id": "7b09a5f2-f6d4-4988-919e-0d312bec81ab",
-      "name": "Attendre",
-      "webhookId": "d3bac28b-3b6d-4720-b15e-482484fe9c56"
-    },
-    {
-      "parameters": {
-        "mode": "runOnceForEachItem",
-        "jsCode": "return {\n  ...$json\n};"
-      },
-      "id": "1a9e92d7-bd94-4a1f-88ee-879d11b2687f",
-      "name": "Format data CFA",
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [
-        592,
-        48
-      ],
-      "notes": "Score = effectif (0-10) + NAF formation (0-5) + plateforme cible détectée (0-10). Max = 25"
-    },
-    {
-      "parameters": {
-        "conditions": {
-          "options": {
-            "caseSensitive": true,
-            "leftValue": "",
-            "typeValidation": "strict",
-            "version": 3
-          },
-          "conditions": [
-            {
-              "id": "ee6d336a-0513-4a41-b06b-8d5e69638b69",
-              "leftValue": "={{ $json.fields[\"Score IA\"] }}",
-              "rightValue": 6,
-              "operator": {
-                "type": "number",
-                "operation": "gt"
-              }
-            }
-          ],
-          "combinator": "and"
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.5-flash-lite",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.5-flash-lite"
         },
+        "messages": {
+          "values": [
+            {
+              "content": "=# RÔLE\n\nTu es un assistant commercial B2B pour Pilotforma.\n\nPilotforma est un SaaS qui simplifie la gestion administrative des formateurs indépendants intervenant pour plusieurs CFA et écoles.\n\nLe formateur saisit sa facture une seule fois et Pilotforma permet de la transmettre vers les différentes plateformes utilisées par ses CFA clients, notamment NetYParéo, EDSQUARE et MyApiSchool.\n\n# DONNÉES DU PROSPECT\n\nNom du CFA :\n`{{ $json.fields.Nom }}`\n\nAnalyse IA :\n`{{ $json.fields[\"Explication IA\"] }}`\n\n# OBJECTIF\n\nGénère un court bloc personnalisé à intégrer dans un email commercial destiné à ce CFA.\n\nLe bloc doit montrer que nous avons identifié un contexte dans lequel Pilotforma pourrait être pertinent.\n\nUtilise les informations disponibles dans l'analyse IA pour identifier l'angle commercial le plus pertinent.\n\nTu peux notamment t'appuyer sur :\n\n* le volume ou la taille probable du CFA ;\n* la diversité des formations ;\n* le potentiel de formateurs externes ou vacataires ;\n* la complexité administrative ;\n* le nombre de sites ;\n* les plateformes potentiellement utilisées ;\n* les éléments qui rendent la gestion des factures potentiellement chronophage.\n\n# RÈGLES\n\n* Ne mentionne jamais le score IA.\n* Ne dis jamais que tu as analysé ou scoré le CFA.\n* Ne prétends jamais connaître une information qui n'est pas confirmée.\n* Si le recours à des formateurs externes est seulement probable, utilise une formulation prudente.\n* Ne présente jamais une hypothèse comme un fait.\n* Ne parle pas de \"prospect\", de \"lead\" ou de \"qualification commerciale\".\n* Le texte doit sembler écrit manuellement pour ce CFA.\n* Évite les formulations génériques ou trop commerciales.\n* Ne fais pas de liste à puces.\n* Ne mets pas de titre.\n* Ne mets pas de signature.\n* Le bloc doit faire environ **50 à 80 mots maximum**.\n* Ton professionnel, simple et naturel.\n* Français impeccable.\n* Évite le jargon marketing.\n\n# FORMAT DE SORTIE\n\nRetourne uniquement un fragment HTML valide, sans Markdown.\n\nUtilise uniquement des balises simples :\n\n<p>...</p>\n\nTu peux utiliser <strong>...</strong> pour mettre ponctuellement un élément en valeur.\n\nNe retourne aucun texte avant ou après le HTML.\n"
+            }
+          ]
+        },
+        "jsonOutput": true,
+        "builtInTools": {},
         "options": {}
       },
-      "type": "n8n-nodes-base.if",
-      "typeVersion": 2.3,
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
       "position": [
-        -128,
-        -112
+        4320,
+        -592
       ],
-      "id": "4035b746-3194-4400-96fe-7133c5a1f01c",
-      "name": "Test du Score"
-    },
-    {
-      "parameters": {
-        "conditions": {
-          "options": {
-            "caseSensitive": true,
-            "leftValue": "",
-            "typeValidation": "strict",
-            "version": 1
-          },
-          "conditions": [
-            {
-              "id": "0c1087fa-1140-4c81-8250-0548a9a7e38b",
-              "leftValue": "={{ $(\"Format le score\").isExecuted }}",
-              "rightValue": 0,
-              "operator": {
-                "type": "boolean",
-                "operation": "true",
-                "singleValue": true
-              }
-            }
-          ],
-          "combinator": "and"
-        },
-        "options": {}
+      "id": "0debfa0f-eca7-4e84-a8f3-d578fc194818",
+      "name": "Prépare le mail",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "jpU4mpTCSMEFoxf2",
+          "name": "Gemini Api account"
+        }
       },
-      "id": "0d001eda-f907-4e05-a4bb-562fb4277f3d",
-      "name": "Gestion de fin de boucle",
-      "type": "n8n-nodes-base.if",
-      "typeVersion": 2,
-      "position": [
-        3872,
-        144
-      ]
+      "onError": "continueErrorOutput"
     }
   ],
   "pinData": {},
@@ -1085,7 +1598,7 @@
       "main": [
         [
           {
-            "node": "Filter succes",
+            "node": "Filtre les succès",
             "type": "main",
             "index": 0
           }
@@ -1126,7 +1639,7 @@
       "main": [
         [
           {
-            "node": "Merge1",
+            "node": "Merge les données d'entrée",
             "type": "main",
             "index": 0
           }
@@ -1137,7 +1650,7 @@
       "main": [
         [
           {
-            "node": "Format data CFA",
+            "node": "Format les données du CFA",
             "type": "main",
             "index": 0
           }
@@ -1161,17 +1674,6 @@
           },
           {
             "node": "Recherche de CFA sur 'La Bonne Alternance'",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Filter succes": {
-      "main": [
-        [
-          {
-            "node": "Test du Score",
             "type": "main",
             "index": 0
           }
@@ -1218,6 +1720,11 @@
             "node": "Recherche MyApiSchool",
             "type": "main",
             "index": 0
+          },
+          {
+            "node": "Recherche les contacts",
+            "type": "main",
+            "index": 0
           }
         ],
         [
@@ -1233,7 +1740,7 @@
       "main": [
         [
           {
-            "node": "Merge",
+            "node": "Merge la recherche d'outils",
             "type": "main",
             "index": 0
           }
@@ -1244,7 +1751,7 @@
       "main": [
         [
           {
-            "node": "Merge",
+            "node": "Merge la recherche d'outils",
             "type": "main",
             "index": 1
           }
@@ -1255,20 +1762,9 @@
       "main": [
         [
           {
-            "node": "Merge",
+            "node": "Merge la recherche d'outils",
             "type": "main",
             "index": 2
-          }
-        ]
-      ]
-    },
-    "Merge": {
-      "main": [
-        [
-          {
-            "node": "Format la recherche d'outils",
-            "type": "main",
-            "index": 0
           }
         ]
       ]
@@ -1337,18 +1833,7 @@
       "main": [
         [
           {
-            "node": "Maj les mention",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Maj les mention": {
-      "main": [
-        [
-          {
-            "node": "Calculer le score du CFA",
+            "node": "Maj les mentions",
             "type": "main",
             "index": 0
           }
@@ -1377,7 +1862,7 @@
       "main": [
         [
           {
-            "node": "Update record",
+            "node": "Update le score",
             "type": "main",
             "index": 0
           }
@@ -1388,29 +1873,7 @@
       "main": [
         [
           {
-            "node": "Code in JavaScript",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Code in JavaScript": {
-      "main": [
-        [
-          {
-            "node": "Merge1",
-            "type": "main",
-            "index": 1
-          }
-        ]
-      ]
-    },
-    "Merge1": {
-      "main": [
-        [
-          {
-            "node": "Boucle par CFA",
+            "node": "Format les données de recherche",
             "type": "main",
             "index": 0
           }
@@ -1422,28 +1885,6 @@
         [
           {
             "node": "Si le CFA existe",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Update record": {
-      "main": [
-        [
-          {
-            "node": "Gestion de fin de boucle",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Format data CFA": {
-      "main": [
-        [
-          {
-            "node": "Ajout Airtable",
             "type": "main",
             "index": 0
           }
@@ -1478,6 +1919,167 @@
           }
         ]
       ]
+    },
+    "Format les données de recherche": {
+      "main": [
+        [
+          {
+            "node": "Merge les données d'entrée",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Format les données du CFA": {
+      "main": [
+        [
+          {
+            "node": "Ajout Airtable",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge la recherche d'outils": {
+      "main": [
+        [
+          {
+            "node": "Format la recherche d'outils",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Maj les mentions": {
+      "main": [
+        [
+          {
+            "node": "Calculer le score du CFA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update le score": {
+      "main": [
+        [
+          {
+            "node": "Attendre la mise à jour",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Filtre les succès": {
+      "main": [
+        [
+          {
+            "node": "Test du Score",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Recherche les contacts": {
+      "main": [
+        [
+          {
+            "node": "Format le contact",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format le contact": {
+      "main": [
+        [
+          {
+            "node": "Maj les contacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Maj les contacts": {
+      "main": [
+        [
+          {
+            "node": "Attendre la mise à jour",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Attendre la mise à jour": {
+      "main": [
+        [
+          {
+            "node": "Prépare le mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Création mail de prospection": {
+      "main": [
+        [
+          {
+            "node": "Update le mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update le mail": {
+      "main": [
+        [
+          {
+            "node": "Gestion de fin de boucle",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge les données d'entrée": {
+      "main": [
+        [
+          {
+            "node": "Boucle par CFA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prépare le mail": {
+      "main": [
+        [
+          {
+            "node": "Création mail de prospection",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Gestion de fin de boucle",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
@@ -1485,7 +2087,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "5f05f54a-b4d5-4ca8-9f91-2dd6dc471de9",
+  "versionId": "5bd5ea55-b1f0-4e03-b7f7-84b184b5127b",
   "meta": {
     "instanceId": "bfd9f64033d2ae159f959def495c435b0da11674d671b5ad9844807ada26f5e3",
     "templateCredsSetupCompleted": true
