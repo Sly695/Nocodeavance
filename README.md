@@ -1,12 +1,27 @@
 # Nocodeavance
 
-## Docker
+## Installation
+
+### Démarrage du conteneur
 
 ````bash
 docker compose up -d
 ````
 
-App : http://localhost:5678
+Puis ouvrez l'application dans le navigateur :
+
+- App : http://localhost:5678
+
+### Configuration des API dans n8n
+
+Avant de lancer le workflow, configurez les credentials suivantes dans n8n depuis le menu `Credentials` (http://localhost:5678/projects/Zc8zKoZDTwYUMIt1/credentials) :
+
+- `INSEE Auth` (Bearer Token) : https://portail-api.insee.fr
+- `Brave Auth` : https://api-dashboard.search.brave.com/app/dashboard
+- `Gemini Api account` : https://aistudio.google.com
+- `Airtable Access Token` : https://airtable.com
+- `Mailjet Email account` : https://app.mailjet.com/dashboard
+- `La Bonne Alternance Auth` : https://api.apprentissage.beta.gouv.fr/fr/documentation-technique
 
 ## Workflow n8n : prospection des CFA
 
