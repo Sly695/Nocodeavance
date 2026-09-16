@@ -32,7 +32,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        -336,
+        -128,
         64
       ],
       "alwaysOutputData": false,
@@ -104,7 +104,7 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.3,
       "position": [
-        304,
+        512,
         64
       ],
       "id": "6e62e992-662b-4b46-b7b8-2f957d67cc93",
@@ -152,7 +152,7 @@
       "type": "@n8n/n8n-nodes-langchain.googleGemini",
       "typeVersion": 1.2,
       "position": [
-        1152,
+        1360,
         -144
       ],
       "id": "697b1dad-7d09-4a9c-933f-53868b30d3d4",
@@ -173,7 +173,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.4,
       "position": [
-        1600,
+        1808,
         -160
       ],
       "id": "6e3dab41-40a5-45fe-abbb-524cbf45a46d",
@@ -187,7 +187,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        1920,
+        2128,
         -640
       ],
       "id": "f04ba46e-0afe-4dfa-aaa0-e5c4c63fc96e",
@@ -212,7 +212,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.4,
       "position": [
-        1920,
+        2128,
         -480
       ],
       "id": "1ab039c3-fe05-455f-8aba-938a445e7b24",
@@ -243,7 +243,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.4,
       "position": [
-        1920,
+        2128,
         -336
       ],
       "id": "b6328caf-f634-481e-aa30-5ea151052cd7",
@@ -274,7 +274,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.4,
       "position": [
-        1920,
+        2128,
         -176
       ],
       "id": "70eef76f-2ead-4c49-881d-8473fc7a940e",
@@ -293,7 +293,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        2496,
+        2704,
         -336
       ],
       "id": "d4ece9f0-7ab8-48ac-ae5e-45f8a82c0d4d",
@@ -318,7 +318,7 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.4,
       "position": [
-        944,
+        1152,
         -144
       ],
       "id": "161d6a0b-c344-4d03-8b3f-97a7c22e4500",
@@ -437,7 +437,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.1,
       "position": [
-        768,
+        976,
         48
       ],
       "credentials": {
@@ -450,12 +450,12 @@
     },
     {
       "parameters": {
-        "jsCode": "const cfas = $input.all();\n\nlet html = `\n<h1>Les CFA qui pourraient vous intéresser</h1>\n`;\n\ncfas.forEach((item, index) => {\n  const cfa = item.json.fields;\n\n  html += `\n  <hr>\n  <h2>${String(cfa.Nom)}</h2>\n\n  <p>\n  📍 Adresse : ${String(cfa.Adresse)}\n  </p>\n\n  <p>\n  Score de pertinence : <strong>${String(cfa.Score)}/10</strong>\n  </p>\n\n  <p>\n  SIRET/SIREN : ${String(cfa.Siret)}/${String(cfa.Siren)}\n  </p>\n  `;\n});\n\nreturn {\n  html_email: html,\n  nombre_cfa: cfas.length\n};"
+        "jsCode": "const cfas = $input.all();\n\nlet html = `\n<h1>Les CFA qui pourraient vous intéresser</h1>\n`;\n\ncfas.forEach((item, index) => {\n  const cfa = item.json.fields;\n\n  html += `\n  <hr>\n  <h2>${String(cfa.Nom)}</h2>\n\n  <p>\n  📍 Adresse : ${String(cfa.Adresse)}\n  </p>\n\n  <p>\n  Score de pertinence : <strong>${String($input.first().json.fields[\"Score IA\"])}/10</strong>\n  </p>\n\n  <p>\n  SIRET/SIREN : ${String(cfa.Siret)}/${String(cfa.Siren)}\n  </p>\n  `;\n});\n\nreturn {\n  html_email: html,\n  nombre_cfa: cfas.length\n};"
       },
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        112,
+        320,
         -128
       ],
       "id": "b3172665-c3e7-41f3-9508-bbf7cb438fa3",
@@ -465,7 +465,7 @@
       "parameters": {
         "fromEmail": "n.garnier1@myskolae.fr",
         "toEmail": "noe.garnier.ng@gmail.com",
-        "subject": "Ce CFA pourrait vous intéresser",
+        "subject": "Ces CFA pourraient vous intéresser",
         "text": "Nouveau CFA",
         "html": "={{ $json.html_email }}",
         "additionalFields": {}
@@ -473,7 +473,7 @@
       "type": "n8n-nodes-base.mailjet",
       "typeVersion": 1,
       "position": [
-        320,
+        528,
         -128
       ],
       "id": "da896319-bef0-4051-aa37-f704323cf799",
@@ -495,7 +495,7 @@
       "type": "n8n-nodes-base.merge",
       "typeVersion": 3.2,
       "position": [
-        2688,
+        2896,
         -432
       ],
       "id": "4553066b-9551-4237-a1a6-497b3481e1d3",
@@ -523,7 +523,7 @@
       "type": "@n8n/n8n-nodes-langchain.googleGemini",
       "typeVersion": 1.2,
       "position": [
-        3168,
+        3376,
         -432
       ],
       "id": "65dec752-2d1f-47b2-af00-b27e69aef278",
@@ -543,7 +543,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        3616,
+        3824,
         -448
       ],
       "id": "ade5579d-5b6a-4132-a283-24efbb681986",
@@ -578,7 +578,7 @@
       "type": "n8n-nodes-base.wait",
       "typeVersion": 1.1,
       "position": [
-        -32,
+        176,
         64
       ],
       "id": "7b09a5f2-f6d4-4988-919e-0d312bec81ab",
@@ -598,7 +598,7 @@
             {
               "id": "ee6d336a-0513-4a41-b06b-8d5e69638b69",
               "leftValue": "={{ $json.fields[\"Score IA\"] }}",
-              "rightValue": 5,
+              "rightValue": 1,
               "operator": {
                 "type": "number",
                 "operation": "gt"
@@ -612,7 +612,7 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.3,
       "position": [
-        -128,
+        80,
         -112
       ],
       "id": "4035b746-3194-4400-96fe-7133c5a1f01c",
@@ -648,7 +648,7 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2,
       "position": [
-        5440,
+        5648,
         64
       ]
     },
@@ -675,7 +675,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        592,
+        800,
         48
       ],
       "notes": "Score = effectif (0-10) + NAF formation (0-5) + plateforme cible détectée (0-10). Max = 25"
@@ -687,7 +687,7 @@
       "type": "n8n-nodes-base.merge",
       "typeVersion": 3.2,
       "position": [
-        2272,
+        2480,
         -352
       ],
       "id": "69d58096-dce5-4571-afa6-bd96e092f6ac",
@@ -851,7 +851,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        2928,
+        3136,
         -432
       ],
       "id": "9993bfc6-4af4-431d-bf81-ea605f2bafd7",
@@ -1054,7 +1054,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        3824,
+        4032,
         -448
       ],
       "id": "332b4587-8db2-4fca-8e3f-a165a511b362",
@@ -1095,7 +1095,7 @@
       "type": "n8n-nodes-base.filter",
       "typeVersion": 2.3,
       "position": [
-        -384,
+        -176,
         -112
       ],
       "id": "c02e0fbe-9f12-4fa2-b9b2-1c4a0f53df7c",
@@ -1108,7 +1108,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        2336,
+        2544,
         -800
       ],
       "id": "ca847d68-09d4-4f09-821b-eba0ca2d7c09",
@@ -1136,7 +1136,7 @@
       "type": "@n8n/n8n-nodes-langchain.googleGemini",
       "typeVersion": 1.2,
       "position": [
-        1920,
+        2128,
         -784
       ],
       "id": "ecf112ba-a8a7-4264-a063-c3928ba8dc60",
@@ -1317,7 +1317,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        2528,
+        2736,
         -800
       ],
       "id": "4d40cacb-6455-4d65-9956-20a86596bd66",
@@ -1336,7 +1336,7 @@
       "type": "n8n-nodes-base.merge",
       "typeVersion": 3.2,
       "position": [
-        4080,
+        4288,
         -592
       ],
       "id": "d5e024f6-a997-4d48-8303-c4b63f0894c1",
@@ -1349,7 +1349,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        4768,
+        4976,
         -608
       ],
       "id": "a5a59283-35d5-4837-a041-7a19d4297dfb",
@@ -1533,7 +1533,7 @@
       "type": "n8n-nodes-base.airtable",
       "typeVersion": 2.2,
       "position": [
-        4992,
+        5200,
         -608
       ],
       "id": "a29cde67-cfdd-403b-b575-b7a970b1a043",
@@ -1544,17 +1544,6 @@
           "name": "Airtable Access Token"
         }
       }
-    },
-    {
-      "parameters": {},
-      "type": "n8n-nodes-base.merge",
-      "typeVersion": 3.2,
-      "position": [
-        -864,
-        -64
-      ],
-      "id": "5f23a220-c311-4792-81d9-9449a4ba9e42",
-      "name": "Merge les données d'entrée"
     },
     {
       "parameters": {
@@ -1578,7 +1567,7 @@
       "type": "@n8n/n8n-nodes-langchain.googleGemini",
       "typeVersion": 1.2,
       "position": [
-        4320,
+        4528,
         -592
       ],
       "id": "0debfa0f-eca7-4e84-a8f3-d578fc194818",
@@ -1590,6 +1579,79 @@
         }
       },
       "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -864,
+        -64
+      ],
+      "id": "5f23a220-c311-4792-81d9-9449a4ba9e42",
+      "name": "Merge les données d'entrée"
+    },
+    {
+      "parameters": {
+        "jsCode": "// ============================================================\n// PILOTFORMA — DASHBOARD PROSPECTS\n// ============================================================\n\nconst items = $input.all();\n\n// ------------------------------------------------------------\n// 1. RÉCUPÉRATION DES PROSPECTS AIRTABLE\n// ------------------------------------------------------------\n\nconst prospects = items\n  .map(item => item.json)\n  .filter(record => record?.fields?.Nom)\n  .map(record => {\n\n    const fields = record.fields;\n\n    let explicationIA = {};\n\n    if (fields[\"Explication IA\"]) {\n      try {\n        explicationIA =\n          typeof fields[\"Explication IA\"] === \"string\"\n            ? JSON.parse(fields[\"Explication IA\"])\n            : fields[\"Explication IA\"];\n      } catch (e) {\n        explicationIA = {};\n      }\n    }\n\n    const scores = explicationIA?.scores || {};\n\n    const scoreGlobal = Number(\n      fields[\"Score IA\"] ??\n      scores.score_global ??\n      0\n    );\n\n    return {\n      id: record.id || \"\",\n\n      nom: fields[\"Nom\"] || \"Prospect sans nom\",\n\n      siret: fields[\"Siret\"] || \"\",\n\n      siren: fields[\"Siren\"] || \"\",\n\n      email: fields[\"Email\"] || \"\",\n\n      telephone: fields[\"Téléphone\"] || \"\",\n\n      adresse: fields[\"Adresse\"] || \"\",\n\n      score: scoreGlobal,\n\n      synthese: fields[\"Synthèse IA\"] || \"\",\n\n      mailProspection: fields[\"Mail prospection\"] || \"\",\n\n      scores: {\n        taille_cfa: Number(scores.taille_cfa || 0),\n\n        formateurs_sous_traitants:\n          Number(scores.formateurs_sous_traitants || 0),\n\n        compatibilite_technique:\n          Number(scores.compatibilite_technique || 0),\n\n        potentiel_economique:\n          Number(scores.potentiel_economique || 0),\n\n        priorite_commerciale:\n          Number(scores.priorite_commerciale || 0)\n      },\n\n      raisonnement:\n        explicationIA?.raisonnement || \"\"\n    };\n  });\n\n\n// ------------------------------------------------------------\n// 2. FONCTIONS UTILITAIRES\n// ------------------------------------------------------------\n\nfunction escapeHtml(value) {\n\n  return String(value ?? \"\")\n    .replace(/&/g, \"&amp;\")\n    .replace(/</g, \"&lt;\")\n    .replace(/>/g, \"&gt;\")\n    .replace(/\"/g, \"&quot;\")\n    .replace(/'/g, \"&#039;\");\n}\n\n\nfunction scoreClass(score) {\n\n  const n = Number(score) || 0;\n\n  if (n >= 7) return \"score-high\";\n\n  if (n >= 5) return \"score-medium\";\n\n  return \"score-low\";\n}\n\n\nfunction scoreLabel(score) {\n\n  const n = Number(score) || 0;\n\n  if (n >= 7) return \"Score élevé\";\n\n  if (n >= 5) return \"Score intermédiaire\";\n\n  return \"Score faible\";\n}\n\n\nfunction formatScore(score) {\n\n  const n = Number(score) || 0;\n\n  return Number.isInteger(n)\n    ? n\n    : n.toFixed(1);\n}\n\n\nfunction formatPhone(phone) {\n\n  const value =\n    String(phone || \"\")\n      .replace(/\\D/g, \"\");\n\n  if (value.length === 10) {\n\n    return value.replace(\n      /(\\d{2})(\\d{2})(\\d{2})(\\d{2})(\\d{2})/,\n      \"$1 $2 $3 $4 $5\"\n    );\n\n  }\n\n  return phone || \"\";\n}\n\n\n// ------------------------------------------------------------\n// 3. KPI\n// ------------------------------------------------------------\n\nconst totalProspects = prospects.length;\n\nconst scores = prospects\n  .map(p => Number(p.score))\n  .filter(score => !isNaN(score));\n\nconst scoreMoyen = scores.length\n  ? scores.reduce(\n      (sum, score) => sum + score,\n      0\n    ) / scores.length\n  : 0;\n\nconst prospectsScore7Plus =\n  prospects.filter(\n    p => Number(p.score) >= 7\n  ).length;\n\nconst prospectsAvecEmail =\n  prospects.filter(\n    p => p.email\n  ).length;\n\n\n// ------------------------------------------------------------\n// 4. BARRES DE SCORE\n// ------------------------------------------------------------\n\nfunction scoreBar(label, value) {\n\n  const score = Math.max(\n    0,\n    Math.min(\n      10,\n      Number(value) || 0\n    )\n  );\n\n  return `\n\n    <div class=\"metric\">\n\n      <div class=\"metric-top\">\n\n        <span>\n          ${escapeHtml(label)}\n        </span>\n\n        <strong>\n          ${formatScore(score)}/10\n        </strong>\n\n      </div>\n\n      <div class=\"progress\">\n\n        <div\n          class=\"progress-bar\"\n          style=\"width:${score * 10}%\"\n        ></div>\n\n      </div>\n\n    </div>\n\n  `;\n}\n\n\n// ------------------------------------------------------------\n// 5. CARTES PROSPECTS\n// ------------------------------------------------------------\n\nconst prospectCards =\n  prospects.map((p, index) => {\n\n    const score =\n      Number(p.score) || 0;\n\n    const cls =\n      scoreClass(score);\n\n    return `\n\n      <article\n        class=\"prospect-card\"\n        data-name=\"${escapeHtml(p.nom).toLowerCase()}\"\n        data-siret=\"${escapeHtml(p.siret).toLowerCase()}\"\n        data-email=\"${escapeHtml(p.email).toLowerCase()}\"\n        data-score=\"${score}\"\n      >\n\n        <!-- HEADER -->\n\n        <div class=\"card-header\">\n\n          <div>\n\n            <div class=\"prospect-number\">\n\n              PROSPECT\n              ${String(index + 1).padStart(2, \"0\")}\n\n            </div>\n\n            <h2>\n              ${escapeHtml(p.nom)}\n            </h2>\n\n            ${\n              p.siret\n                ? `\n                  <div class=\"siret\">\n                    SIRET :\n                    ${escapeHtml(p.siret)}\n                  </div>\n                `\n                : \"\"\n            }\n\n          </div>\n\n\n          <div\n            class=\"score-box ${cls}\"\n          >\n\n            <div class=\"score-number\">\n\n              ${formatScore(score)}\n\n              <span>\n                /10\n              </span>\n\n            </div>\n\n            <div class=\"score-label\">\n\n              ${scoreLabel(score)}\n\n            </div>\n\n          </div>\n\n        </div>\n\n\n        <!-- INFORMATIONS -->\n\n        <div class=\"info-grid\">\n\n          ${\n            p.email\n              ? `\n                <div class=\"info-item\">\n\n                  <div class=\"info-label\">\n                    EMAIL\n                  </div>\n\n                  <a\n                    href=\"mailto:${escapeHtml(p.email)}\"\n                  >\n                    ${escapeHtml(p.email)}\n                  </a>\n\n                </div>\n              `\n              : \"\"\n          }\n\n\n          ${\n            p.telephone\n              ? `\n                <div class=\"info-item\">\n\n                  <div class=\"info-label\">\n                    TÉLÉPHONE\n                  </div>\n\n                  <a\n                    href=\"tel:${escapeHtml(p.telephone)}\"\n                  >\n                    ${escapeHtml(\n                      formatPhone(p.telephone)\n                    )}\n                  </a>\n\n                </div>\n              `\n              : \"\"\n          }\n\n\n          ${\n            p.siren\n              ? `\n                <div class=\"info-item\">\n\n                  <div class=\"info-label\">\n                    SIREN\n                  </div>\n\n                  <span>\n                    ${escapeHtml(p.siren)}\n                  </span>\n\n                </div>\n              `\n              : \"\"\n          }\n\n\n          ${\n            p.adresse\n              ? `\n                <div class=\"info-item\">\n\n                  <div class=\"info-label\">\n                    ADRESSE\n                  </div>\n\n                  <span>\n                    ${escapeHtml(p.adresse)}\n                  </span>\n\n                </div>\n              `\n              : \"\"\n          }\n\n        </div>\n\n\n        <!-- SYNTHÈSE IA -->\n\n        ${\n          p.synthese\n            ? `\n\n              <section class=\"section\">\n\n                <div class=\"section-title\">\n\n                  <span class=\"section-icon\">\n                    ✦\n                  </span>\n\n                  Synthèse IA\n\n                </div>\n\n                <div class=\"synthese\">\n\n                  ${escapeHtml(p.synthese)}\n\n                </div>\n\n              </section>\n\n            `\n            : \"\"\n        }\n\n\n        <!-- SCORES -->\n\n        <section class=\"section\">\n\n          <div class=\"section-title\">\n\n            <span class=\"section-icon\">\n              ◈\n            </span>\n\n            Analyse du potentiel\n\n          </div>\n\n\n          <div class=\"score-grid\">\n\n            ${scoreBar(\n              \"Taille du CFA\",\n              p.scores.taille_cfa\n            )}\n\n            ${scoreBar(\n              \"Formateurs / sous-traitants\",\n              p.scores.formateurs_sous_traitants\n            )}\n\n            ${scoreBar(\n              \"Compatibilité technique\",\n              p.scores.compatibilite_technique\n            )}\n\n            ${scoreBar(\n              \"Potentiel économique\",\n              p.scores.potentiel_economique\n            )}\n\n            ${scoreBar(\n              \"Priorité commerciale\",\n              p.scores.priorite_commerciale\n            )}\n\n          </div>\n\n        </section>\n\n\n        <!-- RAISONNEMENT IA -->\n\n        ${\n          p.raisonnement\n            ? `\n\n              <section class=\"section\">\n\n                <div class=\"section-title\">\n\n                  <span class=\"section-icon\">\n                    AI\n                  </span>\n\n                  Raisonnement IA\n\n                </div>\n\n                <div class=\"reasoning\">\n\n                  ${escapeHtml(p.raisonnement)}\n\n                </div>\n\n              </section>\n\n            `\n            : \"\"\n        }\n\n\n        <!-- ACTIONS -->\n\n        <div class=\"card-actions\">\n\n          ${\n            p.email\n              ? `\n\n                <a\n                  class=\"btn btn-primary\"\n                  href=\"mailto:${escapeHtml(p.email)}\"\n                >\n                  ✉ Contacter\n                </a>\n\n              `\n              : \"\"\n          }\n\n\n          ${\n            p.telephone\n              ? `\n\n                <a\n                  class=\"btn btn-secondary\"\n                  href=\"tel:${escapeHtml(p.telephone)}\"\n                >\n                  ☎ Appeler\n                </a>\n\n              `\n              : \"\"\n          }\n\n        </div>\n\n      </article>\n\n    `;\n\n  });\n\n\n// ------------------------------------------------------------\n// 6. HTML\n// ------------------------------------------------------------\n\nconst html = `\n\n<!DOCTYPE html>\n\n<html lang=\"fr\">\n\n<head>\n\n<meta charset=\"UTF-8\">\n\n<meta\n  name=\"viewport\"\n  content=\"width=device-width, initial-scale=1.0\"\n>\n\n<title>\n  Pilotforma — Dashboard Prospects\n</title>\n\n\n<style>\n\n/* ==========================================================\n   GLOBAL\n   ========================================================== */\n\n* {\n  box-sizing: border-box;\n}\n\nbody {\n\n  margin: 0;\n\n  background: #f5f7fb;\n\n  color: #172033;\n\n  font-family:\n    Inter,\n    -apple-system,\n    BlinkMacSystemFont,\n    \"Segoe UI\",\n    Arial,\n    sans-serif;\n}\n\n\n/* ==========================================================\n   HEADER\n   ========================================================== */\n\n.header {\n\n  background: #ffffff;\n\n  border-bottom:\n    1px solid #e5e9f0;\n\n  padding:\n    22px 40px;\n\n  position: sticky;\n\n  top: 0;\n\n  z-index: 20;\n}\n\n.header-inner {\n\n  max-width: 1400px;\n\n  margin: auto;\n\n  display: flex;\n\n  align-items: center;\n\n  justify-content:\n    space-between;\n}\n\n.logo {\n\n  font-size: 24px;\n\n  font-weight: 800;\n\n  letter-spacing: -.7px;\n}\n\n.logo span {\n\n  font-weight: 400;\n\n  color: #697386;\n}\n\n.subtitle {\n\n  margin-top: 4px;\n\n  color: #7a8496;\n\n  font-size: 13px;\n}\n\n\n/* ==========================================================\n   CONTAINER\n   ========================================================== */\n\n.container {\n\n  max-width: 1400px;\n\n  margin: auto;\n\n  padding:\n    35px 30px 70px;\n}\n\n\n/* ==========================================================\n   KPI\n   ========================================================== */\n\n.kpis {\n\n  display: grid;\n\n  grid-template-columns:\n    repeat(4, minmax(0, 1fr));\n\n  gap: 18px;\n\n  margin-bottom: 28px;\n}\n\n.kpi {\n\n  background: #ffffff;\n\n  border:\n    1px solid #e5e9f0;\n\n  border-radius: 14px;\n\n  padding: 22px;\n}\n\n.kpi-label {\n\n  color: #7a8496;\n\n  font-size: 12px;\n\n  font-weight: 700;\n\n  text-transform: uppercase;\n\n  letter-spacing: .7px;\n}\n\n.kpi-value {\n\n  font-size: 32px;\n\n  font-weight: 800;\n\n  margin-top: 7px;\n\n  letter-spacing: -1px;\n}\n\n.kpi-description {\n\n  color: #8a93a3;\n\n  font-size: 12px;\n\n  margin-top: 4px;\n}\n\n\n/* ==========================================================\n   TOOLBAR\n   ========================================================== */\n\n.toolbar {\n\n  display: flex;\n\n  justify-content:\n    space-between;\n\n  align-items: center;\n\n  gap: 20px;\n\n  margin-bottom: 22px;\n}\n\n.search {\n\n  flex: 1;\n\n  max-width: 500px;\n\n  position: relative;\n}\n\n.search input {\n\n  width: 100%;\n\n  border:\n    1px solid #dce1ea;\n\n  border-radius: 10px;\n\n  padding:\n    13px 16px 13px 42px;\n\n  font-size: 14px;\n\n  outline: none;\n\n  background: #ffffff;\n}\n\n.search input:focus {\n\n  border-color: #9ba8bd;\n}\n\n.search-icon {\n\n  position: absolute;\n\n  left: 15px;\n\n  top: 12px;\n\n  color: #8791a2;\n}\n\n.toolbar-actions {\n\n  display: flex;\n\n  align-items: center;\n\n  gap: 14px;\n}\n\n.results-count {\n\n  color: #7a8496;\n\n  font-size: 13px;\n\n  white-space: nowrap;\n}\n\n\n/* ==========================================================\n   BOUTON TRI\n   ========================================================== */\n\n.sort-button {\n\n  border:\n    1px solid #dce1ea;\n\n  background: #ffffff;\n\n  color: #30394a;\n\n  border-radius: 9px;\n\n  padding:\n    11px 15px;\n\n  font-size: 12px;\n\n  font-weight: 700;\n\n  cursor: pointer;\n\n  transition:\n    all .15s ease;\n\n  white-space: nowrap;\n}\n\n.sort-button:hover {\n\n  background: #f5f7fa;\n\n  border-color: #c8ced9;\n}\n\n.sort-button.active {\n\n  background: #172033;\n\n  color: #ffffff;\n\n  border-color: #172033;\n}\n\n\n/* ==========================================================\n   PROSPECTS\n   ========================================================== */\n\n.prospects {\n\n  display: grid;\n\n  grid-template-columns:\n    repeat(2, minmax(0, 1fr));\n\n  gap: 22px;\n}\n\n\n/* ==========================================================\n   CARTE\n   ========================================================== */\n\n.prospect-card {\n\n  background: #ffffff;\n\n  border:\n    1px solid #e4e8ef;\n\n  border-radius: 16px;\n\n  padding: 25px;\n\n  box-shadow:\n    0 3px 12px\n    rgba(20, 30, 50, .04);\n\n  transition:\n    transform .15s ease,\n    box-shadow .15s ease;\n}\n\n.prospect-card:hover {\n\n  transform:\n    translateY(-2px);\n\n  box-shadow:\n    0 8px 25px\n    rgba(20, 30, 50, .08);\n}\n\n\n/* ==========================================================\n   CARD HEADER\n   ========================================================== */\n\n.card-header {\n\n  display: flex;\n\n  justify-content:\n    space-between;\n\n  align-items:\n    flex-start;\n\n  gap: 20px;\n\n  margin-bottom: 22px;\n}\n\n.prospect-number {\n\n  color: #8b95a7;\n\n  font-size: 10px;\n\n  font-weight: 800;\n\n  letter-spacing: 1px;\n\n  margin-bottom: 7px;\n}\n\nh2 {\n\n  margin: 0;\n\n  font-size: 21px;\n\n  letter-spacing: -.4px;\n}\n\n.siret {\n\n  color: #8a93a3;\n\n  font-size: 12px;\n\n  margin-top: 6px;\n}\n\n\n/* ==========================================================\n   SCORE GLOBAL\n   ========================================================== */\n\n.score-box {\n\n  min-width: 100px;\n\n  padding: 12px;\n\n  border-radius: 12px;\n\n  text-align: center;\n}\n\n.score-number {\n\n  font-size: 27px;\n\n  font-weight: 800;\n}\n\n.score-number span {\n\n  font-size: 12px;\n\n  font-weight: 500;\n}\n\n.score-label {\n\n  font-size: 10px;\n\n  margin-top: 3px;\n}\n\n.score-high {\n\n  background: #ecfdf3;\n\n  color: #15803d;\n}\n\n.score-medium {\n\n  background: #fff7ed;\n\n  color: #c2410c;\n}\n\n.score-low {\n\n  background: #fef2f2;\n\n  color: #dc2626;\n}\n\n\n/* ==========================================================\n   INFOS\n   ========================================================== */\n\n.info-grid {\n\n  display: grid;\n\n  grid-template-columns:\n    repeat(2, minmax(0, 1fr));\n\n  gap: 12px;\n\n  padding-bottom: 20px;\n\n  border-bottom:\n    1px solid #edf0f4;\n}\n\n.info-item {\n\n  min-width: 0;\n}\n\n.info-label {\n\n  font-size: 9px;\n\n  font-weight: 800;\n\n  color: #9aa3b2;\n\n  letter-spacing: .8px;\n\n  margin-bottom: 4px;\n}\n\n.info-item span,\n.info-item a {\n\n  font-size: 13px;\n\n  color: #30394a;\n\n  text-decoration: none;\n\n  word-break: break-word;\n}\n\n.info-item a:hover {\n\n  text-decoration: underline;\n}\n\n\n/* ==========================================================\n   SECTIONS\n   ========================================================== */\n\n.section {\n\n  margin-top: 22px;\n}\n\n.section-title {\n\n  display: flex;\n\n  align-items: center;\n\n  gap: 8px;\n\n  font-size: 12px;\n\n  font-weight: 800;\n\n  text-transform: uppercase;\n\n  letter-spacing: .6px;\n\n  margin-bottom: 12px;\n}\n\n.section-icon {\n\n  color: #667085;\n\n  font-size: 12px;\n}\n\n.synthese {\n\n  background: #f7f8fa;\n\n  border-radius: 10px;\n\n  padding: 15px;\n\n  font-size: 13px;\n\n  line-height: 1.65;\n\n  color: #4b5565;\n}\n\n\n/* ==========================================================\n   SCORES DÉTAILLÉS\n   ========================================================== */\n\n.score-grid {\n\n  display: grid;\n\n  gap: 12px;\n}\n\n.metric-top {\n\n  display: flex;\n\n  justify-content:\n    space-between;\n\n  gap: 15px;\n\n  font-size: 12px;\n\n  margin-bottom: 5px;\n}\n\n.metric-top span {\n\n  color: #687386;\n}\n\n.metric-top strong {\n\n  color: #273144;\n}\n\n.progress {\n\n  height: 6px;\n\n  background: #edf0f4;\n\n  border-radius: 10px;\n\n  overflow: hidden;\n}\n\n.progress-bar {\n\n  height: 100%;\n\n  background: #273144;\n\n  border-radius: 10px;\n\n  transition:\n    width .3s ease;\n}\n\n\n/* ==========================================================\n   RAISONNEMENT\n   ========================================================== */\n\n.reasoning {\n\n  background: #fafafa;\n\n  border-left:\n    3px solid #d5dae3;\n\n  padding:\n    14px 16px;\n\n  color: #5d6778;\n\n  font-size: 12px;\n\n  line-height: 1.65;\n}\n\n\n/* ==========================================================\n   ACTIONS\n   ========================================================== */\n\n.card-actions {\n\n  display: flex;\n\n  gap: 10px;\n\n  margin-top: 22px;\n}\n\n.btn {\n\n  display: inline-flex;\n\n  align-items: center;\n\n  justify-content: center;\n\n  padding:\n    10px 16px;\n\n  border-radius: 8px;\n\n  font-size: 12px;\n\n  font-weight: 700;\n\n  text-decoration: none;\n}\n\n.btn-primary {\n\n  background: #172033;\n\n  color: #ffffff;\n}\n\n.btn-secondary {\n\n  background: #f1f3f6;\n\n  color: #394355;\n}\n\n\n/* ==========================================================\n   VIDE\n   ========================================================== */\n\n.empty {\n\n  grid-column: 1 / -1;\n\n  text-align: center;\n\n  padding: 60px 20px;\n\n  background: #ffffff;\n\n  border:\n    1px solid #e5e9f0;\n\n  border-radius: 15px;\n\n  color: #8a93a3;\n}\n\n\n/* ==========================================================\n   FOOTER\n   ========================================================== */\n\n.footer {\n\n  max-width: 1400px;\n\n  margin:\n    20px auto 0;\n\n  padding:\n    20px 30px 40px;\n\n  color: #9aa3b2;\n\n  font-size: 11px;\n\n  text-align: center;\n}\n\n\n/* ==========================================================\n   RESPONSIVE\n   ========================================================== */\n\n@media (max-width: 1000px) {\n\n  .prospects {\n\n    grid-template-columns: 1fr;\n\n  }\n\n  .kpis {\n\n    grid-template-columns:\n      repeat(2, minmax(0, 1fr));\n\n  }\n\n}\n\n\n@media (max-width: 650px) {\n\n  .header {\n\n    padding:\n      18px 20px;\n\n  }\n\n  .container {\n\n    padding:\n      25px 15px 50px;\n\n  }\n\n  .kpis {\n\n    grid-template-columns: 1fr;\n\n  }\n\n  .toolbar {\n\n    flex-direction: column;\n\n    align-items: stretch;\n\n  }\n\n  .search {\n\n    max-width: none;\n\n  }\n\n  .toolbar-actions {\n\n    width: 100%;\n\n    justify-content:\n      space-between;\n\n  }\n\n  .sort-button {\n\n    flex: 1;\n\n  }\n\n  .prospect-card {\n\n    padding: 20px;\n\n  }\n\n  .card-header {\n\n    flex-direction: column;\n\n  }\n\n  .score-box {\n\n    align-self:\n      flex-start;\n\n  }\n\n  .info-grid {\n\n    grid-template-columns: 1fr;\n\n  }\n\n}\n\n</style>\n\n</head>\n\n\n<body>\n\n\n<!-- ========================================================\n     HEADER\n     ======================================================== -->\n\n<header class=\"header\">\n\n  <div class=\"header-inner\">\n\n    <div>\n\n      <div class=\"logo\">\n\n        Pilotforma\n        <span>/ Prospects</span>\n\n      </div>\n\n      <div class=\"subtitle\">\n\n        Analyse intelligente des opportunités commerciales\n\n      </div>\n\n    </div>\n\n  </div>\n\n</header>\n\n\n<!-- ========================================================\n     MAIN\n     ======================================================== -->\n\n<main class=\"container\">\n\n\n  <!-- KPI -->\n\n  <section class=\"kpis\">\n\n\n    <div class=\"kpi\">\n\n      <div class=\"kpi-label\">\n        Prospects\n      </div>\n\n      <div class=\"kpi-value\">\n        ${totalProspects}\n      </div>\n\n      <div class=\"kpi-description\">\n        prospects analysés\n      </div>\n\n    </div>\n\n\n    <div class=\"kpi\">\n\n      <div class=\"kpi-label\">\n        Score moyen\n      </div>\n\n      <div class=\"kpi-value\">\n\n        ${scoreMoyen.toFixed(1)}\n\n        <span\n          style=\"\n            font-size:16px;\n            color:#8a93a3;\n          \"\n        >\n          /10\n        </span>\n\n      </div>\n\n      <div class=\"kpi-description\">\n        moyenne des scores IA\n      </div>\n\n    </div>\n\n\n    <div class=\"kpi\">\n\n      <div class=\"kpi-label\">\n        Score ≥ 7\n      </div>\n\n      <div class=\"kpi-value\">\n        ${prospectsScore7Plus}\n      </div>\n\n      <div class=\"kpi-description\">\n        prospects avec score ≥ 7\n      </div>\n\n    </div>\n\n\n    <div class=\"kpi\">\n\n      <div class=\"kpi-label\">\n        Emails\n      </div>\n\n      <div class=\"kpi-value\">\n        ${prospectsAvecEmail}\n      </div>\n\n      <div class=\"kpi-description\">\n        contacts disponibles\n      </div>\n\n    </div>\n\n\n  </section>\n\n\n  <!-- TOOLBAR -->\n\n  <section class=\"toolbar\">\n\n\n    <div class=\"search\">\n\n      <span class=\"search-icon\">\n        🔎\n      </span>\n\n      <input\n        id=\"search\"\n        type=\"text\"\n        placeholder=\"Rechercher un CFA, SIRET ou email...\"\n        oninput=\"filterProspects()\"\n      >\n\n    </div>\n\n\n    <div class=\"toolbar-actions\">\n\n\n      <button\n        id=\"sortButton\"\n        class=\"sort-button\"\n        onclick=\"sortProspects()\"\n      >\n\n        ↓ Score décroissant\n\n      </button>\n\n\n      <div\n        id=\"resultsCount\"\n        class=\"results-count\"\n      >\n\n        ${totalProspects}\n        prospect${totalProspects > 1 ? \"s\" : \"\"}\n\n      </div>\n\n\n    </div>\n\n\n  </section>\n\n\n  <!-- PROSPECTS -->\n\n  <section\n    class=\"prospects\"\n    id=\"prospects\"\n  >\n\n    ${\n      prospectCards.length\n        ? prospectCards.join(\"\")\n        : `\n          <div class=\"empty\">\n\n            Aucun prospect trouvé.\n\n          </div>\n        `\n    }\n\n  </section>\n\n\n</main>\n\n\n<footer class=\"footer\">\n\n  Pilotforma — Dashboard de prospection IA\n\n</footer>\n\n\n<script>\n\n/* ==========================================================\n   VARIABLES\n   ========================================================== */\n\nlet sortDescending = true;\n\n\n/* ==========================================================\n   RECHERCHE\n   ========================================================== */\n\nfunction filterProspects() {\n\n  const search =\n    document\n      .getElementById(\"search\")\n      .value\n      .toLowerCase()\n      .trim();\n\n\n  const cards =\n    document.querySelectorAll(\n      \".prospect-card\"\n    );\n\n\n  let visible = 0;\n\n\n  cards.forEach(card => {\n\n    const text = (\n\n      card.dataset.name +\n      \" \" +\n      card.dataset.siret +\n      \" \" +\n      card.dataset.email\n\n    ).toLowerCase();\n\n\n    const match =\n      !search ||\n      text.includes(search);\n\n\n    card.style.display =\n      match ? \"\" : \"none\";\n\n\n    if (match) {\n\n      visible++;\n\n    }\n\n  });\n\n\n  document\n    .getElementById(\"resultsCount\")\n    .textContent =\n      visible +\n      \" prospect\" +\n      (visible > 1 ? \"s\" : \"\");\n\n}\n\n\n/* ==========================================================\n   TRI PAR SCORE\n   ========================================================== */\n\nfunction sortProspects() {\n\n  const container =\n    document.getElementById(\n      \"prospects\"\n    );\n\n\n  const cards =\n    Array.from(\n      container.querySelectorAll(\n        \".prospect-card\"\n      )\n    );\n\n\n  cards.sort((a, b) => {\n\n    const scoreA =\n      Number(\n        a.dataset.score || 0\n      );\n\n\n    const scoreB =\n      Number(\n        b.dataset.score || 0\n      );\n\n\n    return sortDescending\n\n      ? scoreB - scoreA\n\n      : scoreA - scoreB;\n\n  });\n\n\n  cards.forEach(card => {\n\n    container.appendChild(card);\n\n  });\n\n\n  sortDescending =\n    !sortDescending;\n\n\n  const button =\n    document.getElementById(\n      \"sortButton\"\n    );\n\n\n  if (sortDescending) {\n\n    button.innerHTML =\n      \"↓ Score décroissant\";\n\n  } else {\n\n    button.innerHTML =\n      \"↑ Score croissant\";\n\n  }\n\n\n  button.classList.add(\n    \"active\"\n  );\n\n\n  /*\n   * On conserve la recherche actuelle\n   */\n\n  filterProspects();\n\n}\n\n</script>\n\n\n</body>\n\n</html>\n`;\n\n\n// ============================================================\n// 7. SORTIE N8N\n// ============================================================\n\nreturn [\n\n  {\n\n    json: {\n\n      nombre_prospects:\n        totalProspects,\n\n      score_moyen:\n        Number(\n          scoreMoyen.toFixed(2)\n        ),\n\n      prospects_score_7_plus:\n        prospectsScore7Plus,\n\n      prospects_avec_email:\n        prospectsAvecEmail,\n\n      html_length:\n        html.length\n\n    },\n\n    binary: {\n\n      data: {\n\n        data:\n          Buffer\n            .from(html, \"utf8\")\n            .toString(\"base64\"),\n\n        mimeType:\n          \"text/html\",\n\n        fileName:\n          \"pilotforma-dashboard.html\"\n\n      }\n\n    }\n\n  }\n\n];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        48,
+        -288
+      ],
+      "id": "8485e960-37ee-4e40-bde4-86c071a4834d",
+      "name": "Création dashboard"
+    },
+    {
+      "parameters": {
+        "operation": "write",
+        "fileName": "/home/node/.n8n-files/pilotforma-dashboard.html",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [
+        256,
+        -288
+      ],
+      "id": "f3584ed1-469a-4c8e-bd89-176edd86836b",
+      "name": "Sauvegarde du dashboard"
+    },
+    {
+      "parameters": {
+        "operation": "search",
+        "base": {
+          "__rl": true,
+          "value": "appo3NU7tnjTMXXtB",
+          "mode": "list",
+          "cachedResultName": "Prospect",
+          "cachedResultUrl": "https://airtable.com/appo3NU7tnjTMXXtB"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblGE8SR8vUySEZ5T",
+          "mode": "list",
+          "cachedResultName": "Prospect",
+          "cachedResultUrl": "https://airtable.com/appo3NU7tnjTMXXtB/tblGE8SR8vUySEZ5T"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.2,
+      "position": [
+        -176,
+        -288
+      ],
+      "id": "dab66701-bee2-4015-85c6-ee7d3229d66c",
+      "name": "Récupère la base de donnée",
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "9ARxNRaoCBjHmONA",
+          "name": "Airtable Access Token"
+        }
+      }
     }
   ],
   "pinData": {},
@@ -1599,6 +1661,11 @@
         [
           {
             "node": "Filtre les succès",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Récupère la base de donnée",
             "type": "main",
             "index": 0
           }
@@ -2052,17 +2119,6 @@
         ]
       ]
     },
-    "Merge les données d'entrée": {
-      "main": [
-        [
-          {
-            "node": "Boucle par CFA",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Prépare le mail": {
       "main": [
         [
@@ -2080,6 +2136,39 @@
           }
         ]
       ]
+    },
+    "Merge les données d'entrée": {
+      "main": [
+        [
+          {
+            "node": "Boucle par CFA",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Création dashboard": {
+      "main": [
+        [
+          {
+            "node": "Sauvegarde du dashboard",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Récupère la base de donnée": {
+      "main": [
+        [
+          {
+            "node": "Création dashboard",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
@@ -2087,7 +2176,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "5bd5ea55-b1f0-4e03-b7f7-84b184b5127b",
+  "versionId": "9c6749f6-2bc9-442e-b9ec-6527a8560da6",
   "meta": {
     "instanceId": "bfd9f64033d2ae159f959def495c435b0da11674d671b5ad9844807ada26f5e3",
     "templateCredsSetupCompleted": true
