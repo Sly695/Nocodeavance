@@ -1,0 +1,1645 @@
+﻿Nom,Siret,Siren,Adresse,Email,Téléphone,Score IA,Synthèse IA,Explication IA,NetYParéo,EDSQUARE,MyApiSchool,Mail prospection
+ASSOCIATION OUVRIERE DES COMPAGNONS DU DEVOIR DU TOUR DE FRANCE,77566202600225,775662026,1 PLACE SAINT-GERVAIS 75004 PARIS,contact@compagnons-du-devoir.com,01 42 71 24 14,"7,8","Les Compagnons du Devoir constituent un réseau national d'envergure majeure avec un très fort potentiel de recours à des formateurs sous-traitants et un volume d'activité élevé. Bien que leur solution logicielle exacte ne soit pas connue, leur dimension en fait une cible commerciale hautement prioritaire pour Pilotforma.","{""scores"":{""taille_cfa"":9,""formateurs_sous_traitants"":9,""compatibilite_technique"":5,""potentiel_economique"":9,""priorite_commerciale"":8,""score_global"":7.8},""raisonnement"":""L'Association Ouvrière des Compagnons du Devoir du Tour de France est une institution nationale majeure avec une longue histoire, de multiples campus et une offre de formation technique très diversifiée dans de nombreux métiers, justifiant une note de 9 pour la taille du CFA. Son organisation multi-sites et la multiplicité des métiers enseignés impliquent nécessairement le recours à un réseau très étendu de formateurs experts, vacataires et professionnels sous-traitants (note de 9). Concernant la compatibilité technique, le logiciel spécifique utilisé par l'organisation n'est pas publiquement identifié dans les données fournies, ce qui conduit à une note neutre de 5 conformément aux règles pour les logiciels inconnus. Le potentiel économique est très élevé (9) en raison du volume massif d'apprentis, de formations et de flux financiers probables liés à la sous-traitance pédagogique. Enfin, la priorité commerciale est forte (8) car il s'agit d'une cible stratégique d'envergure nationale, même si la qualification technique précise reste à mener lors du premier contact.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      {
+  ""html"": ""<p>En tant qu'institution nationale s'appuyant sur de multiples campus et sur un réseau étendu de formateurs experts, l'Association Ouvrière des Compagnons du Devoir du Tour de France gère un volume important de vacations pédagogiques. La multiplicité des intervenants et des sites implique souvent une charge administrative lourde pour le suivi des facturations. Pilotforma simplifie cette gestion en permettant à vos formateurs de centraliser leurs factures sur une seule interface, tout en facilitant leur transmission vers vos outils administratifs.</p>""
+}
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>ASSOCIATION OUVRIERE DES COMPAGNONS DU DEVOIR DU TOUR DE FRANCE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+BTP CFA NOUVELLE AQUITAINE,78235535800089,782355358, AVENUE DU PORT DU ROY 33290 BLANQUEFORT,,,"7,3",,"{""scores"":{""taille_cfa"":8,""formateurs_sous_traitants"":8,""compatibilite_technique"":5,""potentiel_economique"":8,""priorite_commerciale"":8,""score_global"":7.3},""raisonnement"":""Le CFA BTP CFA NOUVELLE AQUITAINE est un acteur régional majeur de la formation dans le secteur du bâtiment (code NAF 85.32Y, établissement localisé à Blanquefort). Bien que l'effectif propre de l'établissement soit indiqué à 21 salariés pour 2023, il s'agit d'une antenne ou d'un site d'un réseau plus vaste (BTP CFA Nouvelle-Aquitaine) gérant un nombre important d'apprentis et de formations spécialisées et techniques dans le secteur du BTP. \n\n1. Taille du CFA (8/10) : Bien que les données SIRENE de l'établissement se limitent à une tranche de 21 salariés, l'appartenance au réseau BTP CFA et la nature de son offre multi-métiers dans le bâtiment indiquent une structure d'envergure régionale importante.\n\n2. Potentiel de formateurs sous-traitants (8/10) : Les CFA du secteur du BTP font très largement appel à des formateurs vacataires, professionnels en activité et intervenants externes pour couvrir la grande variété des métiers du bâtiment (maçonnerie, plomberie, électricité, etc.). Le potentiel est donc très élevé.\n\n3. Compatibilité technique (5.0) : La plateforme de gestion (NetYParéo, EDSQUARE ou MyApiSchool) n'est pas explicitement mentionnée dans les données fournies. Conformément aux consignes, l'absence de cette information ne constitue pas une incompatibilité, ce qui justifie une note neutre de 5.\n\n4. Potentiel économique (8.0) : Le volume d'activités, la multiplicité des formations techniques et le recours structurel à des prestataires externes impliquent un volume de facturation significatif, offrant un fort intérêt pour Pilotforma.\n\n5. Priorité commerciale (8.0) : C'est une bonne cible commerciale, car les réseaux BTP CFA gèrent un volume élevé de flux administratifs et de facturations de formateurs vacataires.\n\nCalcul du score global : (8.0 * 0.35) + (5.0 * 0.25) + (8.0 * 0.15) + (8.0 * 0.15) + (8.0 * 0.10) = 2.8 + 1.25 + 1.2 + 1.2 + 0.8 = 7.25, arrondi à 7.3 (forte priorité).""}",,,,
+BTP CFA NOUVELLE AQUITAINE,78235535800105,782355358,1 RUE DU 5E REGIMENT DE CHASSEURS 24000 PERIGUEUX,contact@btpcfa-na.fr,05 56 35 55 55,"7,0","BTP CFA Nouvelle-Aquitaine présente un fort potentiel pour Pilotforma grâce à son activité sectorielle diversifiée dans le BTP impliquant de nombreux intervenants externes. Bien que le logiciel de gestion exact ne soit pas connu, la taille et la structure de l'organisme en font une cible commerciale prioritaire et pertinente.","{""scores"":{""taille_cfa"":7,""formateurs_sous_traitants"":8,""compatibilite_technique"":5,""potentiel_economique"":7,""priorite_commerciale"":7,""score_global"":7},""raisonnement"":""BTP CFA Nouvelle-Aquitaine est un organisme de formation spécialisé dans le secteur du bâtiment et des travaux publics, un domaine qui requiert traditionnellement une grande diversité de compétences techniques et l'intervention de nombreux formateurs professionnels ou vacataires externes. La taille de la structure est estimée comme importante au vu de son positionnement régional et sectoriel, ce qui génère un fort potentiel de formateurs sous-traitants (noté 8/10). Concernant la compatibilité technique, le logiciel exact utilisé pour la gestion des plannings et de la facturation n'est pas explicitement mentionné dans les sources analysées, ce qui justifie une note neutre de 5/10 selon les règles de scoring pour les environnements inconnus. Le potentiel économique est jugé solide (7/10) en raison du volume de formations dispensées dans les métiers du BTP et de la complexité administrative inhérente à ce type de réseau de formation. Enfin, la priorité commerciale est établie à 7/10, faisant de ce CFA un bon prospect pour Pilotforma, l'utilisation de sous-traitants y étant hautement probable.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>En tant qu'acteur majeur de la formation dans le secteur du BTP en Nouvelle-Aquitaine, vous collaborez probablement avec un nombre important de formateurs vacataires et prestataires externes. Pour des structures de votre envergure, la gestion et la transmission des factures sur différents portails administratifs représentent souvent une charge chronophage. <strong>Pilotforma</strong> centralise ces démarches en permettant à vos intervenants de saisir leur facture une seule fois, simplifiant ainsi le traitement pour vos équipes.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>BTP CFA NOUVELLE AQUITAINE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION NOUVELLE AQUITAINE,13002792300270,130027923,25 BOULEVARD D'ARITXAGUE 64100 BAYONNE,contact@cma-nouvelleaquitaine.fr,05 56 99 9 99,"6,9","La CMA Formation Bayonne présente un profil solide de grand organisme consulaire offrant un fort potentiel de recours à des formateurs externes. Bien que le logiciel de gestion exact reste inconnu, l'activité diversifiée du CFA en fait un bon prospect pour Pilotforma. Sa structuration institutionnelle justifie une démarche commerciale prioritaire.","{""scores"":{""taille_cfa"":7,""formateurs_sous_traitants"":8,""compatibilite_technique"":5,""potentiel_economique"":7.5,""priorite_commerciale"":7,""score_global"":6.9},""raisonnement"":""Le CFA analysé est l'antenne CMA Formation Bayonne, rattachée à la Chambre de Métiers et de l'Artisanat de Région Nouvelle-Aquitaine, ce qui indique une structure solide adossée à un réseau institutionnel important justifiant une note de 7.0 pour la taille. Les CMA gèrent une grande diversité de formations professionnelles et artisanales (souvent du CAP au BTS), ce qui implique structurellement un recours significatif à des formateurs externes, vacataires et professionnels, justifiant un fort potentiel de sous-traitants noté à 8.0. La solution logicielle utilisée n'étant pas explicitement mentionnée dans les données fournies, la compatibilité technique est évaluée par défaut à 5.0 selon les règles d'inconnu, tout en restant plausible. Le potentiel économique est estimé à 7.5 en raison du volume d'activités inhérent à ce type d'organisme consulaire multi-formations. Enfin, la priorité commerciale globale s'établit à 7.0, faisant de cet établissement un bon prospect à qualifier pour l'automatisation des factures via Pilotforma.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>En tant qu'organisme consulaire proposant une offre diversifiée de formations artisanales, le Cma Formation Bayonne collabore probablement avec de nombreux intervenants extérieurs et formateurs vacataires. La gestion administrative et la collecte des factures de ces différents professionnels peuvent vite devenir chronophages. Pilotforma permet justement aux formateurs de simplifier la saisie de leurs factures pour les transmettre plus facilement aux équipes administratives de votre réseau.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION NOUVELLE AQUITAINE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+INSTITUT TECHNOL EUROPEEN METIERS MUSIQ,38013367800025,380133678,71 AVENUE OLIVIER MESSIAEN 72000 LE MANS,contact@itemm.fr,02 43 70 71 72,"5,9","L'ITEMM est un institut spécialisé présentant un bon potentiel de recours à des formateurs sous-traitants et une activité stable. Bien que sa solution logicielle reste inconnue, son profil de CFA technique en fait un prospect intéressant pour l'automatisation de facturation de ses intervenants externes. Son score global reflète un potentiel commercial solide mais nécessitant une qualification initiale.","{""scores"":{""taille_cfa"":6,""formateurs_sous_traitants"":7,""compatibilite_technique"":4,""potentiel_economique"":6,""priorite_commerciale"":6,""score_global"":5.9},""raisonnement"":""L'INSTITUT TECHNOL EUROPEEN METIERS MUSIQ (ITEMM), créé au début des années 90, possède un site web actif (itemm.fr) et une activité spécialisée dans les métiers de la musique (Naf 85.32Y, effectif d'établissement estimé autour d'une dizaine de salariés permanents), ce qui correspond à une structure moyenne ou spécialisée justifiant une note de 6 pour la taille. Concernant les formateurs sous-traitants (note de 7), un établissement proposant des formations techniques, artistiques et manuelles de niche fait très fréquemment appel à des intervenants professionnels extérieurs et des vacataires experts pour couvrir la diversité des instruments et des savoir-faire. Pour la compatibilité technique (note de 4), aucune plateforme spécifique (NetYParéo, EDSQUARE ou MyApiSchool) n'est explicitement mentionnée dans les données fournies, ce qui relève d'une absence d'information classique sans pour autant exclure leur utilisation. Le potentiel économique est évalué à 6 en raison de la nature spécialisée des formations qui génère un flux de vacataires régulier malgré une taille de structure modérée. Enfin, la priorité commerciale est fixée à 6, car l'établissement représente une cible intéressante pour Pilotforma grâce à son recours probable à des formateurs externes, même si l'absence d'information sur son logiciel de gestion invite à la prudence.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>Bonjour,</p><p>En échangeant avec des structures comme l'ITEMM, nous constatons souvent que la diversité de vos formations spécialisées implique le recours à de nombreux intervenants vacataires. La gestion administrative et la saisie de leurs factures peuvent rapidement devenir chronophages pour vos équipes. Pilotforma permet justement de fluidifier ces transmissions administratives et de simplifier le suivi avec vos formateurs externes, quelle que soit la plateforme que vous utilisez au quotidien.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>INSTITUT TECHNOL EUROPEEN METIERS MUSIQ</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+ISETA - ECA,77660306000018,776603060,859 ROUTE DE L'ECOLE D'AGRICULTURE 74330 POISY,contact@iseta-eca.fr,04 50 64 01 23,"5,4","ISETA - ECA présente un profil d'établissement agricole de taille moyenne avec un recours probable à des formateurs externes. En l'absence de données logistiques et financières précises, le potentiel est estimé de manière intermédiaire. C'est un prospect intéressant à qualifier pour Pilotforma, sous réserve d'identifier ses outils de gestion.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":6,""compatibilite_technique"":5,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":5.4},""raisonnement"":""L'ISETA - ECA est un établissement d'enseignement agricole à Poisy (74330) avec une tranche d'effectifs de 31 salariés enregistrée en 2023, ce qui suggère une structure de taille moyenne. Bien que le nombre exact d'apprentis et de formateurs externes ne soit pas explicitement documenté dans les sources de base, la diversité inhérente aux formations agricoles et professionnelles implique un recours plausible à des intervenants extérieurs et vacataires, justifiant une note de 6 pour les formateurs sous-traitants. La plateforme de gestion utilisée n'étant pas formellement identifiée dans les données d'entrée, une note prudente de 5 est attribuée pour la compatibilité technique, conformément aux consignes pour les profils pertinents au logiciel inconnu. Le potentiel économique et la priorité commerciale sont évalués à 5 en raison d'une activité significative attendue pour un tel établissement, sans pour autant disposer de données financières ou d'un volume de facturation précis.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      [
+  ""<p>Bonjour,</p><p>En échangeant avec des structures comme l'ISETA - ECA, qui dispensent des formations techniques et professionnelles variées, nous constatons souvent que la coordination avec de nombreux intervenants extérieurs représente une charge administrative lourde. Pilotforma a été conçu précisément pour cela, en permettant à vos formateurs indépendants de centraliser leurs factures pour simplifier leur transmission, quel que soit l'outil de gestion financière que vous utilisez au quotidien.</p>""
+]
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>ISETA - ECA</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION CENTRE-VAL DE LOIRE,13002798000080,130027980,5 RUE JOSEPH CUGNOT 37300 JOUE-LES-TOURS,contact@cma45.fr,02 38 68 03 68,"5,3","Ce CFA consulaire présente un profil intéressant avec un recours probable à des formateurs sous-traitants pour les spécialités artisanales. Bien que la taille exacte et le logiciel utilisé ne soient pas documentés, la structure offre un potentiel commercial standard pour Pilotforma. Une qualification directe est nécessaire pour confirmer l'utilisation d'une plateforme compatible.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":6,""compatibilite_technique"":5,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":5.3},""raisonnement"":""Le CFA CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION CENTRE-VAL DE LOIRE, identifié via son enseigne 'CAMPUS DES METIERS 37' situé à Joué-lès-Tours, présente une structure d'activité professionnelle régionale standard avec une petite équipe déclarée (tranche 22). En tant que structure consulaire de formation aux métiers, le recours à des formateurs vacataires ou sous-traitants pour des spécialités artisanales variées est une hypothèse très plausible, justifiant une note de 6 pour les formateurs sous-traitants. La taille du CFA et son potentiel économique sont évalués de manière neutre à 5, faute de données précises sur les volumes d'apprentis, compensée par l'ancrage institutionnel. La plateforme logicielle utilisée n'étant pas mentionnée explicitement dans les données, la compatibilité technique est positionnée par défaut à 5 conformément aux règles de notation pour les logiciels inconnus mais potentiellement compatibles. Enfin, la priorité commerciale est fixée à 5, représentant un potentiel intéressant à qualifier malgré les inconnues administratives.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      [
+  {
+    ""html"": ""<p>En échangeant régulièrement avec les Campus des Métiers, nous constatons que la coordination des nombreux intervenants extérieurs représente une charge administrative importante au quotidien. Pour les équipes pédagogiques et financières de la Chambre de Métiers et de l'Artisanat de Région Centre-Val de Loire, la gestion des factures de vacation et des transmissions aux différents portails de gestion peut rapidement devenir chronophage. C'est précisément pour fluidifier ces échanges entre vos formateurs et vos équipes administratives que nous avons conçu Pilotforma.</p>""
+  }
+]
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION CENTRE-VAL DE LOIRE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LYCEE DES METIERS DU BATIMENT,19230000200016,192300002, ROUTE D'AUBUSSON 23500 FELLETIN,contact@lmb-felletin.fr,05 55 66 41 32,"5,3","Le Lycée des Métiers du Bâtiment de Felletin présente un profil de taille moyenne orienté vers les métiers de la construction, offrant un potentiel intéressant mais à qualifier concernant le recours aux sous-traitants. L'absence de données sur le logiciel de gestion utilisé positionne la compatibilité technique sur une estimation neutre standard. C'est un prospect secondaire à prospecter pour valider ses volumes réels de facturation externe.","{""scores"":{""taille_cfa"":5,""formateurs_sous-traitants"":6,""compatibilite_technique"":5,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":5.3},""raisonnement"":""Le Lycée des Métiers du Bâtiment (LMB) à Felletin est un établissement d'enseignement et de formation professionnelle (code NAF 85.31Y) avec une tranche d'effectifs de 21 salariés recensés pour l'établissement, ce qui indique une structure de taille moyenne ou une unité administrative centrale. L'offre de formation spécialisée dans le secteur du bâtiment et des travaux publics implique logiquement le besoin d'intervenants extérieurs et de professionnels qualifiés, justifiant un potentiel plausible de formateurs sous-traitants. La plateforme de gestion spécifique utilisée n'est pas explicitement mentionnée dans les données fournies, ce qui conduit à attribuer une note neutre de compatibilité technique tout en restant dans un profil potentiellement compatible. Le potentiel économique est estimé comme moyen en raison de l'activité sectorielle spécifique et de l'envergure de l'établissement dans sa spécialité. La priorité commerciale est équilibrée, faisant de ce CFA un prospect intéressant à qualifier pour Pilotforma malgré l'absence de données financières ou logicielles précises.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>Au Lycée des Métiers du Bâtiment de Felletin, la diversité de vos formations techniques repose sans doute en partie sur l'intervention de formateurs et professionnels externes. Coordonner les facturations et la transmission des pièces administratives pour l'ensemble de ces intervenants représente souvent une charge importante pour vos équipes. Pilotforma centralise ces démarches pour simplifier le suivi de vos vacations et alléger la gestion administrative liée à vos formateurs extérieurs.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>LYCEE DES METIERS DU BATIMENT</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+ECOLE TECHNIQUE DU BOIS,38206764300017,382067643,560 RTE DU MARAIS 01110 PLATEAU D'HAUTEVILLE,contact@ecoletechniquedubois.com,01 44 71 35 35,"5,1","L'École Technique du Bois présente un profil de structure spécialisée et pérenne avec un recours probable à des intervenants extérieurs. En l'absence de logiciel explicitement identifié, le potentiel reste à qualifier mais offre une opportunité intéressante pour Pilotforma. La prospection est justifiée par la nature technique et sectorielle des formations dispensées.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":6,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5},""raisonnement"":""L'École Technique du Bois (ETB) est un établissement créé en 1991, ce qui témoigne d'une structure pérenne et ancrée dans son secteur d'activité spécialisé (code NAF 85.32Y). Bien que les effectifs exacts d'apprentis et le nombre précis de collaborateurs ne soient pas explicitement détaillés dans les données de base, son positionnement sur des formations spécifiques de la filière bois suggère une activité régulière et structurée, justifiant une note de taille moyenne (5/10). Concernant le potentiel de formateurs sous-traitants, les écoles techniques spécialisées font régulièrement appel à des intervenants professionnels extérieurs (experts du bois, de la menuiserie, de la gestion d'entreprise, etc.) pour couvrir la diversité des compétences requises, ce qui donne un potentiel plausible évalué à 6/10. La plateforme de gestion utilisée n'est pas mentionnée publiquement dans les données d'entrée, ce qui conduit à attribuer une note de 4/10 pour la compatibilité technique (conformément à la règle qui évite de pénaliser excessivement l'absence d'information tout en restant prudent). Le potentiel économique (5/10) et la priorité commerciale (5/10) découlent logiquement de cette position : la structure est suffisamment active pour justifier un intérêt, mais le manque de visibilité sur son volume réel de facturation et son logiciel invite à la qualifier prudemment.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      {
+  ""html"": ""<p>En tant qu'établissement spécialisé comme l'École Technique du Bois, vous faites sans doute appel à des professionnels extérieurs pour dispenser certains enseignements techniques. La gestion administrative de ces intervenants et le traitement de leurs factures peuvent rapidement devenir chronophages pour vos équipes, en particulier si vos vacataires doivent jongler avec différents portails de gestion. Pilotforma simplifie justement cette transmission en centralisant les factures de vos formateurs pour les acheminer directement vers vos outils de suivi.</p>""
+}
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>ECOLE TECHNIQUE DU BOIS</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+CFAI D AUVERGNE,39310452600057,393104526,28 RUE DU FOREZ 63300 THIERS,contact@pfa-auvergne.fr,04 73 19 60 00,"5,1","Le CFA I d'Auvergne présente un profil de structure moyenne potentiellement utilisatrice de formateurs vacataires. En l'absence d'information sur son logiciel de gestion, la compatibilité technique reste à creuser. Il s'agit d'un prospect intéressant à qualifier pour Pilotforma.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":6,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":5.1},""raisonnement"":""Le CFA I d'Auvergne (situé à Thiers) présente une activité de formation professionnelle et par apprentissage (code NAF 85.59B / 85.59G). Bien que les effectifs précis de l'établissement ne soient pas détaillés dans les données SIRENE (tranche 02 pour l'établissement en 2023, mais rattaché à une unité légale plus ancienne de 1993), l'activité laisse supposer une structure de taille moyenne. Pour le critère des formateurs sous-traitants, les organismes de formation de ce type font généralement appel à des intervenants extérieurs et vacataires pour couvrir la diversité des modules enseignés, justifiant une note de 6. Concernant la compatibilité technique, aucune solution spécifique (NetYParéo, EDSQUARE, MyApiSchool) n'est explicitement mentionnée sur le site officiel fourni (pole-formation-auvergne.com), ce qui conduit à une note prudente de 4, conformément aux consignes pour les logiciels inconnus. Le potentiel économique est estimé à 5 en raison d'une activité réelle mais non chiffrée précisément dans les données d'entrée. Enfin, la priorité commerciale est fixée à 5, représentant un prospect intéressant à qualifier pour Pilotforma, sans pour autant constituer une cible stratégique immédiate en l'absence de certitude sur l'outil de gestion.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>Bonjour,</p>
+
+<p>En échangeant avec des structures comme le CFAI d'Auvergne, nous constatons souvent que la coordination des différents intervenants extérieurs représente une charge administrative importante, notamment lors de la transmission des factures vers vos outils de gestion. Pilotforma a été conçu précisément pour simplifier cette étape : vos formateurs saisissent leur facture une seule fois, et celle-ci est directement acheminée vers vos plateformes de gestion, vous faisant gagner un temps précieux au quotidien.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>CFAI D AUVERGNE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LYCEE POLYVALENT DE KAWENI-LYCEE DES METIERS DU GOUT ET DES SAVEURS,20000446300028,200004463,  ZI DE KAWENI 97600 MAMOUDZOU,ce.9760136n@ac-mayotte.fr,0269611270,"5,1","Le GRETA - CFA de Mayotte présente un profil de structure moyenne potentiellement émetteur de besoins en sous-traitance pédagogique. Bien que la plateforme technique et les effectifs précis restent inconnus, l'activité de formation professionnelle justifie une démarche de qualification commerciale modérée.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":6,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":5.1},""raisonnement"":""Le LYCEE POLYVALENT DE KAWENI (GRETA - CFA DE Mayotte) possède une activité significative liée à sa nature de lycée professionnel et de structure du réseau GRETA, bien que les effectifs précis ne soient pas renseignés dans les données SIRENE (tranche NN). La note de 5 pour la taille repose sur la structure globale d'un lycée des métiers et d'un GRETA, qui gère habituellement plusieurs formations et un volume notable d'apprenants. Pour le potentiel de formateurs sous-traitants (6), les structures de type GRETA font régulièrement appel à des intervenants extérieurs et des formateurs vacataires pour couvrir des spécialités variées, ce qui correspond à la cible de Pilotforma. Concernant la compatibilité technique (4), aucune plateforme spécifique (NetYParéo, EDSQUARE, MyApiSchool) n'a pu être identifiée dans les données disponibles, ce qui conduit à une note neutre par défaut sans présumer d'une incompatibilité. Le potentiel économique (5) est estimé moyen, s'appuyant sur l'activité du réseau de formation à Mayotte qui génère des flux administratifs réguliers, malgré l'absence de données financières publiques. Enfin, la priorité commerciale (5) reflète un profil intéressant mais incertain en raison du manque de visibilité technique et d'effectifs précis, justifiant une qualification plus approfondie.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>Au Lycée Polyvalent de Kaweni et au sein de vos filières professionnelles, la coordination des interventions et la gestion administrative des factures de vos formateurs vacataires et prestataires externes représentent souvent un volume de travail conséquent. Pilotforma a été conçu précisément pour simplifier cette charge en centralisant la transmission des factures vers vos différentes plateformes de gestion, vous permettant ainsi de gagner un temps précieux au quotidien.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>LYCEE POLYVALENT DE KAWENI-LYCEE DES METIERS DU GOUT ET DES SAVEURS</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LYCEE POLYVALENT CHARLES GIDE - LYCEE DES METIERS D ART,19300047800019,193000478,1 PLACE DE VERDUN 30700 UZES,,,"5,0",,"{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":5,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":5},""raisonnement"":""Le LYCEE POLYVALENT CHARLES GIDE - LYCEE DES METIERS D ART (UAI / SIRET 19300047800019) situé à Uzès est un établissement public (code NAF 85.31Y) avec une tranche d'effectifs de 22 salariés enregistrée en 2023, ce qui indique une structure de taille moyenne. Concernant la taille du CFA, l'absence de données précises sur le nombre exact d'apprentis ou de formations conduit à une estimation prudente de 5/10, s'appuyant sur son statut de lycée des métiers d'art doté d'une activité significative. Pour le potentiel de formateurs sous-traitants, les lycées professionnels et CFA dans les métiers d'art font souvent appel à des intervenants professionnels extérieurs ou des vacataires pour des enseignements spécialisés, justifiant un score moyen de 5/10. La compatibilité technique est évaluée à 5/10 car la plateforme utilisée (NetYParéo, EDSQUARE ou MyApiSchool) n'est pas identifiée dans les sources disponibles, mais le profil de l'établissement le rend compatible avec l'usage de logiciels de gestion de CFA. Le potentiel économique est estimé à 5/10 en raison d'une activité structurée mais sans visibilité sur un volume massif de facturation externe. Enfin, la priorité commerciale est fixée à 5/10, représentant un prospect intéressant à qualifier pour Pilotforma, notamment pour l'automatisation de la gestion des factures des éventuels intervenants extérieurs, malgré les incertitudes sur les outils logiciels en place. Le score global calculé selon la pondération est de 5.0/10.""}",,,,
+CTRE EUROPEEN RECHER FORMA ARTS DU VERRE,38282059500017,382820595, RUE DE LA LIBERTE 54112 VANNES-LE-CHATEL,cerfav@cerfav.fr,03 83 25 16 64,"5,0","Le CERFAV présente un profil intéressant de structure spécialisée dans les métiers d'art, laissant supposer un recours régulier à des formateurs externes. Bien que sa taille soit modeste et son logiciel de gestion inconnu, l'absence de données bloquantes en fait un prospect potentiel à qualifier pour Pilotforma.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":6,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":5},""raisonnement"":""Le Centre Européen de Recherches et de Formation Arts du Verre (CERFAV) est un établissement spécialisé de taille modeste (tranche d'effectifs de 12 salariés en 2023) mais positionné sur une niche technique pointue (art du verre) fondée en 1991, ce qui suggère une offre de formation structurée. Concernant le potentiel de formateurs sous-traitants, les métiers d'art et les techniques verrières font traditionnellement appel à des maîtres verriers et des intervenants professionnels extérieurs pour dispenser des expertises spécifiques, justifiant une note estimée à 6.0 malgré l'absence de listes publiques de vacataires. Pour la compatibilité technique, le logiciel de gestion utilisé n'est pas mentionné dans les données fournies ; par conséquent, conformément aux règles, une note de 4.0 est attribuée (profil compatible par défaut, sans incompatibilité démontrée mais sans certitude sur l'utilisation de NetYParéo, EDSQUARE ou MyApiSchool). Le potentiel économique est estimé à 5.0, reflétant une activité spécialisée susceptible de générer un volume de facturation récurrent pour des intervenants, bien que la structure reste de taille moyenne. La priorité commerciale est fixée à 5.0, constituant un prospect intéressant à qualifier pour vérifier ses outils de gestion et ses besoins en distribution de factures. Le calcul du score global pondéré est le suivant : (6.0 × 0.35) + (4.0 × 0.25) + (5.0 × 0.15) + (5.0 × 0.15) + (5.0 × 0.10) = 2.1 + 1.0 + 0.75 + 0.75 + 0.5 = 5.1, arrondi à 5.0.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>En tant qu'organisme spécialisé comme le CERFAV, vous collaborez sans doute ponctuellement avec des intervenants extérieurs et des maîtres verriers pour dispenser vos modules de formation. La gestion administrative de ces vacataires, entre saisie des factures et transmission vers vos outils de gestion, représente souvent une charge de travail chronophage. Pilotforma simplifie justement cette démarche en permettant à vos formateurs de centraliser leurs factures en un seul endroit, vous faisant gagner un temps précieux au quotidien.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>CTRE EUROPEEN RECHER FORMA ARTS DU VERRE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+ASSOCIATION REGIONALE DE FORMATION PROFESSIONNELLE DES INDUSTRIES DU BOIS,30587307700039,305873077,24 RUE HENRI BARBUSSE 40110 MORCENX-LA-NOUVELLE,contact@cfaib.fr,02 38 69 77 10,"5,0","Le CFAIB est un organisme spécialisé dans les industries du bois présentant un potentiel intéressant mais modéré pour Pilotforma. L'absence de données logicielles publiques et la taille de la structure incitent à une approche prudente, tout en maintenant une opportunité de prospection ciblée liée au recours potentiel à des formateurs techniques externes.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":6,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":5},""raisonnement"":""L'Association Régionale de Formation Professionnelle des Industries du Bois (CFAIB) présente une activité ciblée dans le secteur du bois, avec des effectifs réduits au niveau de l'établissement mais une offre sectorielle spécifique. Concernant le potentiel de formateurs sous-traitants, les structures de formation technique et professionnelle de niche font souvent appel à des intervenants extérieurs ou des professionnels du secteur pour dispenser des modules spécifiques, ce qui justifie un score de 6. La compatibilité technique est estimée à 4 en l'absence de mention explicite d'un logiciel comme NetYParéo ou EDSQUARE sur leur site web, ce qui correspond au profil par défaut pour un logiciel inconnu mais plausible. Le potentiel économique est évalué à 5, reflétant une structure d'activité stable mais de taille modeste. La priorité commerciale s'établit à 5, s'agissant d'un prospect de taille intermédiaire dont le profil mérite une qualification plus approfondie pour identifier ses volumes réels de facturation externe.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      {
+  ""email_block"": ""<p>En tant qu'établissement spécialisé dans la formation aux métiers du bois, vous collaborez probablement avec des professionnels et formateurs externes aux plannings variés. La gestion administrative de ces intervenants et la transmission de leurs factures vers vos outils de gestion peuvent rapidement devenir chronophages. Pilotforma simplifie justement cette démarche en centralisant la saisie des factures pour les formateurs qui interviennent dans plusieurs structures, vous faisant ainsi gagner un temps précieux au quotidien.</p>""
+}
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>ASSOCIATION REGIONALE DE FORMATION PROFESSIONNELLE DES INDUSTRIES DU BOIS</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LYCEE PROFESSIONNEL LE CORBUSIER,19590216800044,195902168,80 RUE DES PIATS 59200 TOURCOING,ce.0930143v@ac-creteil.fr,01 48 43 14 36,"4,8",Le LYCEE PROFESSIONNEL LE CORBUSIER présente un profil d'établissement professionnel standard avec une activité plausible mais dont les outils logiciels et le volume exact de sous-traitants restent inconnus. Son profil justifie une qualification ultérieure pour déterminer son adéquation réelle avec les solutions de Pilotforma.,"{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.8},""raisonnement"":""Le LYCEE PROFESSIONNEL LE CORBUSIER est un établissement d'enseignement professionnel fondé en 1965 et basé à Tourcoing, affichant une tranche d'effectifs de 21 salariés selon les données INSEE. Concernant la taille du CFA, bien que les effectifs précis d'apprentis ne soient pas explicitement mentionnés, le statut d'établissement d'enseignement secondaire et professionnel suggère une activité significative, justifiant une note de 5. Pour le potentiel de formateurs sous-traitants, les lycées professionnels font traditionnellement appel à des intervenants extérieurs ou des vacataires pour des modules spécifiques, mais l'absence de données précises sur l'externalisation amène à une estimation prudente de 5. Pour la compatibilité technique, aucune plateforme de gestion spécifique (NetYParéo, EDSQUARE, MyApiSchool) n'a pu être identifiée dans les sources disponibles, ce qui conduit à attribuer la note neutre de 4 conformément aux consignes pour les logiciels inconnus. Le potentiel économique est estimé à 5 en raison de la structure physique et de l'activité d'enseignement, impliquant un volume régulier de gestion administrative bien que non chiffré. Enfin, la priorité commerciale est évaluée à 5, représentant un prospect secondaire intéressant à qualifier mais nécessitant d'identifier au préalable ses outils logiciels et ses besoins réels en matière de distribution de factures.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>En échangeant avec des établissements comme le Lycée Professionnel Le Corbusier, nous constatons souvent que la gestion administrative des intervenants externes et vacataires demande un temps précieux. Entre le suivi des factures et la saisie sur vos outils de gestion, les démarches se multiplient rapidement. Pilotforma permet à vos formateurs de transmettre leur facture en un instant, tout en simplifiant la centralisation vers vos différentes plateformes. C’est un gain de temps notable pour votre équipe administrative au quotidien.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>LYCEE PROFESSIONNEL LE CORBUSIER</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+CENTRE FORMATION APPRENTIS HAUTE-CORSE,78300521800012,783005218, ROUTE DU VILLAGE 20600 FURIANI,contact@cfa2b.fr,0380735874,"4,8","Le CENTRE FORMATION APPRENTIS HAUTE-CORSE présente un profil d'établissement ancré de taille moyenne avec un potentiel standard de sous-traitance. Les outils logiciels utilisés n'étant pas identifiés publiquement, la compatibilité technique reste à qualifier lors d'une démarche commerciale. Il s'agit d'un prospect intéressant dont le potentiel réel doit être validé par un échange direct.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.8},""raisonnement"":""Le CENTRE FORMATION APPRENTIS HAUTE-CORSE est un établissement ancien (créé en 1983) implanté à Furiani, disposant d'une tranche d'effectifs de 21 salariés pour son établissement, ce qui indique une structure de taille moyenne. Concernant le potentiel de formateurs sous-traitants, l'activité de formation en alternance et la diversité potentielle des diplômes laissent supposer un recours habituel à des intervenants externes et vacataires, évalué de manière neutre à 5 vu l'absence de détails précis sur le panel de formateurs. Pour la compatibilité technique, le site officiel (cfa2b.fr) ne met pas en avant explicitement de solution logicielle compatible (NetYParéo, EDSQUARE ou MyApiSchool) ; conformément aux règles, l'inconnu n'étant pas une incompatibilité, une note de 4 est attribuée. Le potentiel économique est estimé à 5 en raison de l'activité pérenne de l'organisme et de son ancrage territorial. Enfin, la priorité commerciale s'établit à 5, représentant un prospect secondaire ou un potentiel intéressant à qualifier, nécessitant une prise de contact pour vérifier l'adéquation des outils et le volume réel de facturation des intervenants.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      {
+  ""bloc_email"": ""<p>En tant qu'établissement engagé dans la formation à Furiani depuis de nombreuses années, le CENTRE FORMATION APPRENTIS HAUTE-CORSE collabore très certainement avec de nombreux intervenants extérieurs. La gestion administrative et la validation des factures de vos formateurs vacataires peuvent rapidement devenir chronophages au quotidien. Pilotforma permet justement de centraliser ces transmissions et simplifie la saisie pour vos équipes comme pour vos intervenants.</p>""
+}
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>CENTRE FORMATION APPRENTIS HAUTE-CORSE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION PROVENCE-ALPES-COTE D'AZUR,13002087800117,130020878,68 ALLEE DES FORGES 83500 LA SEYNE-SUR-MER,contact@cmar-paca.fr,09 72 72 72 07,"4,8","Ce CFA consulaire de taille moyenne présente un profil d'activité pertinent pour l'alternance et l'artisanat, suggérant un recours plausible à des formateurs externes. Son outil de gestion n'étant pas identifié dans les données, une approche commerciale prudente est recommandée pour qualifier précisément ses besoins. Le potentiel global reste modéré et nécessite un premier échange pour valider la compatibilité technique et les volumes de facturation.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.8},""raisonnement"":""Le CFA de la Chambre de Métiers et de l'Artisanat de Région Provence-Alpes-Côte d'Azur, représenté ici par son antenne à La Seyne-sur-Mer, présente un profil de structure moyenne ancrée dans un réseau consulaire régional. La taille de l'établissement est estimée à une tranche d'effectifs d'environ 21 salariés selon les données SIRENE 2023, ce qui indique une activité notable mais localisée. Concernant le potentiel de formateurs sous-traitants, l'activité de formation professionnelle et par apprentissage dans les métiers de l'artisanat requiert traditionnellement le recours à des intervenants extérieurs et professionnels, bien qu'aucun chiffre précis ne soit documenté dans les sources. La plateforme logicielle utilisée n'étant pas explicitement mentionnée dans les données d'entrée, une note prudente de 4 est attribuée pour la compatibilité technique, conformément aux règles pour les logiciels inconnus. Le potentiel économique est jugé moyen en raison de la nature institutionnelle et structurée de la CMA, impliquant un flux régulier d'activités pédagogiques et administratives. Enfin, la priorité commerciale est évaluée à un niveau neutre/intermédiaire (5/10), car le prospect représente une cible potentiellement intéressante mais nécessite une qualification approfondie pour identifier ses outils de gestion et ses volumes réels de sous-traitance.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>En tant qu'acteur majeur de la formation professionnelle et artisanale en région PACA, la Chambre de Métiers et de l'Artisanat s'appuie sans doute régulièrement sur des intervenants et formateurs externes pour enrichir ses programmes. Coordonner les facturations de ces différents vacataires peut vite devenir chronophage, surtout lorsque les procédures administratives se multiplient. C'est précisément pour fluidifier ces échanges avec les plateformes de gestion que nous avons conçu Pilotforma, afin de simplifier la transmission des factures de vos formateurs sous-traitants.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION PROVENCE-ALPES-COTE D'AZUR</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LYCEE POLYVALENT JOSEPH VALLOT,19340028000023,193400280, RUE DOCTEUR HENRI MAS 34700 LODEVE,,,"4,8",,"{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.75},""raisonnement"":""Le Lycée Polyvalent Joseph Vallot à Lodève est un établissement public (code NAF 85.31Y) avec une tranche d'effectifs de l'établissement estimée à 22 salariés en 2023, ce qui indique une structure de taille moyenne pour un établissement d'enseignement secondaire et professionnel. En l'absence de données détaillées sur le nombre exact d'apprentis ou de formations, on peut estimer qu'il propose un volume d'activité significatif typique d'un lycée polyvalent, ce qui justifie une note de 5/10 pour la taille. Concernant les formateurs sous-traitants, les lycées professionnels font généralement appel à des vacataires ou des intervenants professionnels extérieurs pour certaines formations spécialisées, mais le manque de données précises conduit à une estimation prudente de 5/10. La plateforme de gestion utilisée n'est pas explicitement identifiée dans les données d'entrée, ce qui justifie une note de 4/10 en compatibilité technique, conformément aux consignes qui évitent de pénaliser excessivement l'absence d'information tout en restant prudent. Le potentiel économique est évalué à 5/10 en raison de l'activité stable de l'établissement public et du volume potentiel de facturation des intervenants. Enfin, la priorité commerciale est fixée à 5/10, représentant un prospect intéressant à qualifier mais secondaire en raison du manque de données sur son organisation numérique. Le score global calculé selon la pondération est de 4.8.""}",,,,
+GPE SCOLAIRE NOTRE DAME DE LA PROVIDENCE,78376528200026,783765282, RUE DES GLYCINES 59310 ORCHIES,contact@ndpo.fr,01 84 80 32 30,"4,8",Le GPE Slaire Notre Dame de la Providence est un établissement établi de taille moyenne présentant un profil classique pour l'intervention de formateurs. L'absence d'identification d'un logiciel compatible et le manque de données précises sur les sous-traitants positionnent ce prospect sur un niveau de priorité secondaire mais intéressant à qualifier.,"{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.75},""raisonnement"":""Le CFA GPE SCOLAIRE NOTRE DAME DE LA PROVIDENCE (SIREN 783765282), créé en 1984 et basé à Orchies, possède une tranche d'effectifs établissement de 22 salariés, ce qui indique une structure de taille moyenne. Concernant le potentiel de formateurs sous-traitants, l'activité de formation (Code NAF 85.32Y) suggère un recours classique à des intervenants extérieurs, bien qu'aucun détail précis ne soit fourni sur le volume exact de vacataires. Pour la compatibilité technique, aucune solution spécifique (NetYParéo, EDSQUARE ou MyApiSchool) n'a pu être identifiée sur la base des données fournies, ce qui conduit à une note neutre de 4 conformément aux consignes pour les logiciels inconnus. Le potentiel économique est estimé comme moyen en raison de l'ancienneté et de la structure établie de l'établissement. Enfin, la priorité commerciale reste modérée, s'agissant d'un prospect à qualifier plus précisément sur ses outils et ses besoins en gestion de facturation externe.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      [
+  {
+    ""html"": ""<p>En échangeant avec des établissements comme le GPE Scolaire Notre Dame de la Providence, nous constatons souvent que la gestion administrative des formateurs externes représente une charge importante, en particulier lors de la transmission des factures vers vos différents outils de gestion. Pilotforma permet à vos intervenants de saisir leur facture une seule fois pour simplifier vos validations et centraliser vos envois, qu'il s'agisse de NetYParéo, EDSQUARE ou MyApiSchool.</p>""
+  }
+]
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>GPE SCOLAIRE NOTRE DAME DE LA PROVIDENCE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LES 13 VENTS  ECOLE INTERNATIONALE DES METIERS ET DES COMPETENCES LIMOUSIN,79964373900011,799643739,51 BOULEVARD DE LA LUNADE 19000 TULLE,,,"4,7","Ce CFA implanté à Tulle présente une structure active depuis 2013 avec un profil potentiellement compatible mais dont les outils logiciels et le volume exact de sous-traitants restent à confirmer. Il s'agit d'un prospect secondaire intéressant pour Pilotforma, nécessitant une qualification approfondie de ses outils de gestion.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.7},""raisonnement"":""Le CFA 'LES 13 VENTS ECOLE INTERNATIONALE DES METIERS ET DES COMPETENCES LIMOUSIN', basé à Tulle, dispose d'une existence établie depuis 2013 et d'une tranche d'effectifs de l'établissement évaluée à 12 salariés, ce qui indique une structure de petite à moyenne taille (score taille : 5). Concernant le potentiel de formateurs sous-traitants, les données ne détaillent pas explicitement le recours à des vacataires, mais la nature de l'offre de formation internationale et multi-métiers suggère un recours plausible à des intervenants externes (score : 5). Pour la compatibilité technique, aucune plateforme spécifique parmi NetYParéo, EDSQUARE ou MyApiSchool n'a pu être formellement identifiée sur le site web officiel, ce qui conduit à une note prudente par défaut sans pour autant exclure une compatibilité (score : 4). Le potentiel économique est estimé comme moyen en raison de l'activité de formation spécialisée (score : 5). Enfin, la priorité commerciale reste à qualifier en l'absence de données volumétriques précises sur les factures, positionnant ce prospect comme une cible secondaire intéressante (score : 5).""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>En tant qu'école internationale des métiers, vous coordonnez probablement plusieurs intervenants et professionnels pour dispenser vos formations. La gestion administrative et la validation des factures de ces formateurs extérieurs peuvent vite devenir chronophages au quotidien, surtout lorsque les processus diffèrent selon les intervenants.</p><p>C’est pour répondre à cette complexité que nous avons conçu Pilotforma, une solution qui simplifie la transmission et le suivi des factures pour les CFA.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>LES 13 VENTS  ECOLE INTERNATIONALE DES METIERS ET DES COMPETENCES LIMOUSIN</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LYCEE PROFESSIONNEL JEAN ROSTAND,19160049300016,191600493,12 RUE LOUISE LERIGET 16000 ANGOULEME,ce.0601579d@ac-amiens.fr,0344111313,"4,7","Le Lycée Professionnel Jean Rostand présente un profil d'établissement public d'enseignement professionnel d'envergure moyenne à Angoulême. En l'absence de données précises sur ses outils logiciels et ses volumes de sous-traitance, il constitue un prospect secondaire standard pour Pilotforma. Son potentiel global reste modéré mais mérite une qualification approfondie.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.7},""raisonnement"":""Le Lycée Professionnel Jean Rostand (SIRET 19160049300016) est un établissement public (code NAF 85.32Y, tranche d'effectifs de 21 salariés en 2023) ancré à Angoulême et rattaché à une cité scolaire. Concernant la taille du CFA, la tranche d'effectifs salariés indique une structure de taille intermédiaire, ce qui justifie une note de 5. Pour le potentiel de formateurs sous-traitants, s'agissant d'un lycée professionnel public dispensant un enseignement secondaire et technique varié, le recours à des intervenants extérieurs ou vacataires reste plausible bien que non explicitement chiffré, d'où une note de 5. La compatibilité technique évalue la probabilité d'utilisation d'une solution compatible (NetYParéo, EDSQUARE, MyApiSchool) ; aucune information spécifique n'étant disponible sur leur logiciel de gestion, on applique une note par défaut de 4. Le potentiel économique est estimé à 5 en raison de l'activité d'enseignement régulier propre à un établissement public de cette taille. Enfin, la priorité commerciale est établie à 5, représentant un prospect secondaire intéressant à qualifier pour Pilotforma mais dont les spécificités de gestion publique et l'absence de données logicielles précises incitent à la prudence.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>Bonjour, en tant qu'établissement proposant une diversité de formations professionnelles, le Lycée Professionnel Jean Rostand collabore probablement avec des intervenants extérieurs et des vacataires. La gestion administrative de ces factures et leur transmission vers vos outils de suivi peuvent parfois représenter une charge chronophage pour vos équipes. Pilotforma centralise ces démarches en permettant à vos formateurs de saisir leur facture une seule fois, simplifiant ainsi vos échanges avec des plateformes comme NetYParéo ou EDSQUARE.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>LYCEE PROFESSIONNEL JEAN ROSTAND</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LYCEE PROFESSIONNEL FERDINAND FILLOD - LYCEE DES METIERS DES ARTS DU METAL,19390914000017,193909140,1 RUE LAMARTINE 39160 SAINT-AMOUR,,,"4,6",,"{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.6},""raisonnement"":""Le LYCEE PROFESSIONNEL FERDINAND FILLOD - LYCEE DES METIERS DES ARTS DU METAL est un établissement public (code NAF 85.32Y, enseignement secondaire professionnel) localisé à Saint-Amour (39160). La tranche d'effectifs de l'établissement est de 12 (donnée 2023), ce qui indique une structure de taille moyenne. Concernant la taille du CFA, l'absence de données précises sur le nombre exact d'apprentis ou de campus amène à une estimation intermédiaire de 5/10, s'appuyant sur son activité reconnue dans les métiers spécifiques de l'art du métal. Pour le potentiel de formateurs sous-traitants, les formations techniques et spécialisées (arts du métal) nécessitent souvent des intervenants professionnels ou des vacataires, justifiant un score de 5/10. La compatibilité technique est évaluée à 4/10 car aucune plateforme spécifique (NetYParéo, EDSQUARE, MyApiSchool) n'a pu être identifiée publiquement sur son site, ce qui correspond au profil par défaut pour un logiciel inconnu sans pour autant démontrer une incompatibilité. Le potentiel économique est estimé à 5/10 en raison de la nature technique des formations et d'un volume d'activité plausible pour un lycée des métiers. Enfin, la priorité commerciale est fixée à 5/10 : le profil est intéressant à qualifier pour Pilotforma, bien que les lycées publics gèrent souvent leurs factures et intervenants via des circuits administratifs publics stricts (Chorus Pro) plutôt que via des portails CFA privés standards. Le score global calculé selon la pondération est de 4.6/10, ce qui positionne ce CFA comme un prospect secondaire à qualifier avec prudence.""}",,,,
+LYCEE PROFESSIONNEL LES SAVARIERES,19440537900018,194405379,5 AVENUE DE GLINDE 44230 SAINT-SEBASTIEN-SUR-LOIRE,ce.0721495n@ac-nantes.fr,02 43 77 15 20,"4,6","Le Lycée Professionnel Les Savarières présente un profil d'établissement d'enseignement actif avec une offre de formation standard, mais un manque de données publiques sur ses outils logiciels et son volume de sous-traitants. Son profil général en fait un prospect secondaire intéressant à qualifier pour Pilotforma, avec une compatibilité technique actuellement indéterminée.","{""scores"":{""taille_cfa"":5,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":5,""priorite_commerciale"":5,""score_global"":4.6},""raisonnement"":""Le Lycée Professionnel Les Savarières (SIREN 194405379) est un établissement d'enseignement secondaire et professionnel créé en 1983, affichant une tranche d'effectifs de 21 salariés selon les données de l'établissement. Bien que la structure dispose d'une offre de formation propre aux lycées professionnels et potentiellement à l'apprentissage (code NAF 85.32Y), l'absence de données précises sur le nombre exact d'apprentis ou de formateurs externes conduit à une estimation prudente mais réaliste, justifiant une note de 5 pour la taille et le potentiel de sous-traitance. Concernant la compatibilité technique, aucune plateforme spécifique (NetYParéo, EDSQUARE, MyApiSchool) n'a pu être identifiée sur leur site officiel ou via les sources disponibles ; conformément aux règles, l'inconnu n'étant pas une incompatibilité, une note de 4 est attribuée par défaut. Le potentiel économique et la priorité commerciale sont évalués à 5, reflétant une structure d'enseignement active mais dont le volume précis de facturation externe reste à qualifier lors d'une démarche de prospection.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      [
+  {
+    ""bloc_email"": ""<p>Bonjour, en échangeant régulièrement avec des lycées professionnels comme le Lycée Professionnel Les Savarières, nous constatons que la gestion des factures des intervenants extérieurs peut rapidement devenir complexe. Si vous collaborez avec des formateurs vacataires, la saisie et la transmission de leurs pièces comptables vers vos outils de gestion demandent un temps précieux. Pilotforma centralise ces démarches pour simplifier le suivi administratif des équipes pédagogiques et financières.</p>""
+  }
+]
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>LYCEE PROFESSIONNEL LES SAVARIERES</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+APPRENTISSAGE INDUSTRIE AMEUBLEMENT,78449047600032,784490476,200 BOULEVARD VOLTAIRE 75011 PARIS,contact@labonnegraine.org,01 43 73 45 42,"4,4","Le CFA Apprentissage Industrie Ameublement est une petite structure spécialisée basée à Paris présentant un profil de prospect secondaire. Bien que le recours à des formateurs externes soit plausible, l'absence de données sur son logiciel de gestion et sa taille modeste limitent son attrait immédiat pour Pilotforma. Il s'agit d'un potentiel intéressant à qualifier ultérieurement.","{""scores"":{""taille_cfa"":4,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":4,""priorite_commerciale"":4,""score_global"":4.4},""raisonnement"":""Le CFA APPRENTISSAGE INDUSTRIE AMEUBLEMENT, basé à Paris (200 boulevard Voltaire) et identifié par le site labonnegraine.org, dispose d'une tranche d'effectifs de 12 salariés selon les données de 2023, ce qui indique une petite structure de type organisme de formation spécialisé. Concernant le potentiel de formateurs sous-traitants, l'activité de formation professionnelle spécialisée (Code NAF 85.59H) implique généralement le recours à des intervenants extérieurs ou professionnels, mais la petite taille apparente de la structure limite ce volume, justifiant une note de 5. La compatibilité technique est évaluée à 4 car aucune plateforme spécifique (NetYParéo, EDSQUARE, MyApiSchool) n'a pu être identifiée dans les données fournies, ce qui relève d'un logiciel inconnu sans pour autant attester d'une incompatibilité. Le potentiel économique est estimé à 4 en raison d'une structure modeste générant un volume de facturation probablement restreint. Enfin, la priorité commerciale est fixée à 4, constituant un prospect secondaire pertinent à qualifier mais sans urgence stratégique majeure.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      {""bloc_email"": ""<p>Bonjour, en échangeant avec des structures comme la vôtre dans le secteur de l'ameublement, nous constatons souvent que la gestion administrative des factures de formateurs vacataires peut rapidement devenir chronophage. Pour simplifier le traitement de vos pièces comptables et fluidifier les échanges avec vos intervenants externes, Pilotforma centralise l'ensemble des transmissions en un seul point, quelle que soit la plateforme que vous utilisez au quotidien.</p>""}
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>APPRENTISSAGE INDUSTRIE AMEUBLEMENT</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+MAISON FAMILIALE RURALE D EDUCATION ET D  ORIENTATION DE SAINT GILLES CROIX DE VIE,78646184800016,786461848,51 ROUTE DE LA ROCHE 85800 SAINT-GILLES-CROIX-DE-VIE,cfa.st-gilles@mfr.asso.fr,02 51 55 51 45,"4,4",,"{""scores"":{""taille_cfa"":4,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":4,""priorite_commerciale"":4,""score_global"":4.4},""raisonnement"":""Analyse du CFA Maison Familiale Rurale (MFR) de Saint-Gilles-Croix-de-Vie (SIREN 786461848). 1. Taille du CFA (4/10) : L'établissement possède une tranche d'effectifs salariés établie à 21 (donnée 2023), ce qui indique une structure de taille modeste. L'activité de formation est avérée (code NAF 85.32Y), mais l'absence de données précises sur le nombre d'apprentis ou de campus multiples limite la note à une petite/moyenne structure locale. 2. Potentiel de formateurs sous-traitants (5/10) : En tant que MFR, le modèle pédagogique repose souvent sur une alternance et peut ponctuellement faire appel à des intervenants extérieurs ou des formateurs professionnels pour des modules spécifiques, mais le volume global reste modéré pour une structure de cette envergure. 3. Compatibilité technique (4/10) : Aucune plateforme spécifique (NetYParéo, EDSQUARE, MyApiSchool) n'a pu être identifiée dans les données d'entrée ou le site web fourni. Conformément aux consignes, l'inconnu n'étant pas une incompatibilité, une note neutre de 4 est attribuée. 4. Potentiel économique (4/10) : Lié à la taille de la structure (effectif salarié de 21), le volume potentiel de factures émises par des formateurs externes devrait être limité par rapport à un grand CFA multi-sites. 5. Priorité commerciale (4/10) : Prospect secondaire. Bien que le secteur de l'alternance et de la formation professionnelle corresponde à la cible de Pilotforma, la petite taille de l'établissement et l'absence de visibilité sur ses outils de gestion en font une cible moins prioritaire que les grands réseaux. Score global calculé à 4.4/10, ce qui positionne le CFA comme un prospect secondaire.""}",,,,
+LYCEE POLYVALENT DE LA CERAMIQUE HENRY MOISANT - LYCEE DES METIERS ARTS-DESIGN-CERAMIQUE,19210032900015,192100329, RUE DU LYCEE 21110 LONGCHAMP,,,"4,3","Le Lycée de la Céramique Henry Moisant est un CFA de taille modeste spécialisé dans les métiers d'art et du design. Son profil de niche spécialisée offre un potentiel plausible d'intervenants externes, mais l'absence de données logicielles et une structure de petite taille en font un prospect secondaire pour Pilotforma.","{""scores"":{""taille_cfa"":4,""formateurs_sous_traitants"":5,""compatibilite_technique"":4,""potentiel_economique"":4,""priorite_commerciale"":4,""score_global"":4.3},""raisonnement"":""Le Lycée Polyvalent de la Céramique Henry Moisant (CFA) à Longchamp est une structure spécialisée dans les métiers d'art, du design et de la céramique. Avec une tranche d'effectifs de l'établissement estimée à 12 salariés en 2023 et une ancienneté remontant à 1983, il s'agit d'une structure de taille modeste mais dotée d'une identité sectorielle forte. Concernant le potentiel de formateurs sous-traitants, les formations artistiques et artisanales spécialisées font souvent appel à des intervenants professionnels extérieurs pour des modules techniques précis, ce qui justifie un potentiel moyen (5/10) malgré l'absence de chiffres précis sur les vacataires. La compatibilité technique est évaluée à 4/10 car aucune information n'est disponible sur le logiciel de gestion ou la plateforme administrative (NetYParéo, EDSQUARE ou MyApiSchool) utilisée par l'établissement, ce qui correspond au profil standard par défaut sans indice d'incompatibilité. Le potentiel économique est estimé à 4/10 en raison de la taille restreinte de la structure, limitant le volume global de factures mensuelles par rapport à de grands réseaux multi-sites. Enfin, la priorité commerciale est établie à 4/10 (prospect secondaire) : la niche artistique de la céramique offre un profil intéressant pour Pilotforma, mais le volume d'activité restreint de l'établissement en fait une cible moins prioritaire que de grands CFA généralistes.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      {
+  ""html"": ""<p>En tant qu'établissement spécialisé dans les métiers d'art et la céramique, vous collaborez sans doute régulièrement avec des intervenants extérieurs et des artisans vacataires. La gestion administrative de ces vacations et la transmission des factures vers vos différents outils de gestion peuvent rapidement devenir chronophages. Pilotforma permet à vos formateurs de saisir leur facture une seule fois, simplifiant ainsi grandement le suivi et la validation pour votre équipe.</p>""
+}
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>LYCEE POLYVALENT DE LA CERAMIQUE HENRY MOISANT - LYCEE DES METIERS ARTS-DESIGN-CERAMIQUE</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+ETABLISSEMENT REGIONAL D'ENSEIGNEMENT ADAPTE IGNACE PLEYEL,19594541500048,195945415,31 AVENUE PIERRE MAUROY 59120 LOOS,ce.0595832u@ac-lille.fr,03 20 17 07 20,"4,0","L'ETABLISSEMENT REGIONAL D'ENSEIGNEMENT ADAPTE IGNACE PLEYEL présente un profil public et adapté dont le modèle repose sur des enseignants statutaires, limitant le recours aux formateurs sous-traitants. L'absence d'identification des outils de gestion et la petite taille de l'établissement confirment un faible intérêt pour la solution Pilotforma. Il s'agit d'un prospect secondaire peu prioritaire.","{""scores"":{""taille_cfa"":4,""formateurs_sous_traitants"":4,""compatibilite_technique"":4,""potentiel_economique"":4,""priorite_commerciale"":4,""score_global"":4},""raisonnement"":""L'établissement analysé est l'ETABLISSEMENT REGIONAL D'ENSEIGNEMENT ADAPTE IGNACE PLEYEL, un EREA situé à Loos (SIRET 19594541500048). En tant qu'Établissement Régional d'Enseignement Adapté, sa structure relève principalement de l'Éducation Nationale pour un public spécifique en situation de handicap ou de difficulté scolaire, fonctionnant essentiellement avec des enseignants statutaires (fonctionnaires) plutôt qu'avec des formateurs indépendants ou vacataires en sous-traitance, ce qui limite fortement le potentiel pour Pilotforma. La tranche d'effectifs de l'établissement est de 21 salariés (en 2023), ce qui indique une structure de petite taille. La plateforme de gestion utilisée n'est pas identifiée publiquement, ce qui conduit à une note neutre de compatibilité technique par défaut. Le potentiel économique et la priorité commerciale sont jugés faibles en raison de la nature publique et adaptée de l'établissement, peu encline à l'externalisation massive de la formation professionnelle par apprentissage via des prestataires indépendants.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>Bonjour,</p><p>En échangeant avec des structures comme l'Établissement Régional d'Enseignement Adapté Ignace Pleyel, nous constatons souvent que la coordination administrative et la gestion des interventions de formateurs vacataires ou extérieurs peuvent vite devenir chronophages au quotidien.</p><p>C'est précisément pour alléger cette charge de gestion et simplifier le suivi des facturations que nous avons conçu Pilotforma, une solution qui centralise et automatise les transmissions administratives.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>ETABLISSEMENT REGIONAL D'ENSEIGNEMENT ADAPTE IGNACE PLEYEL</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+LYCEE PROFESSIONNEL FRANCOIS MITTERRAND,19580552800013,195805528, RUE PIERRE MENDES FRANCE 58120 CHATEAU-CHINON (VILLE),0580042g@ac-dijon.fr,0386602410,"3,8",Le Lycée Professionnel François Mitterrand est une structure publique de taille modeste qui s'appuie principalement sur un corps enseignant statutaire. L'absence d'outils compatibles identifiés et le faible recours probable à des formateurs indépendants limitent grandement l'intérêt commercial pour Pilotforma. Il s'agit d'un prospect à faible priorité.,"{""scores"":{""taille_cfa"":4,""formateurs_sous_traitants"":4,""compatibilite_technique"":3,""potentiel_economique"":4,""priorite_commerciale"":4,""score_global"":3.8},""raisonnement"":""Le Lycée Professionnel François Mitterrand à Château-Chinon (SIRET 19580552800013) est un établissement public local d'enseignement disposant d'une tranche d'effectifs de 21 salariés recensée en 2023, ce qui indique une structure de petite à moyenne taille. Concernant le potentiel de formateurs sous-traitants, les lycées professionnels publics s'appuient historiquement sur un corps enseignant statutaire (professeurs certifiés ou de lycée professionnel), limitant fortement le recours à des formateurs indépendants ou vacataires externes comparé aux CFA privés. La compatibilité technique est difficile à établir car aucune plateforme compatible (telle que NetYParéo, EDSQUARE ou MyApiSchool) n'est identifiée pour cet établissement public qui relève vraisemblablement des outils de l'Éducation Nationale. Le potentiel économique est estimé comme faible à modéré en raison du statut public de l'établissement et de son volume d'activité restreint. Par conséquent, la priorité commerciale pour Pilotforma est faible, la cible ne correspondant pas au profil type des grands CFA privés ou consulaires multi-sites fortement utilisateurs de sous-traitance indépendante.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      <p>En tant qu'établissement proposant des formations professionnelles, vous collaborez probablement avec des intervenants extérieurs et des vacataires. Entre les différentes pièces justificatives à transmettre et les outils administratifs à tenir à jour, la gestion de ces intervenants peut vite devenir chronophage. Pilotforma centralise la facturation de vos formateurs indépendants et simplifie sa transmission vers vos plateformes de gestion pour vous faire gagner un temps précieux au quotidien.</p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>LYCEE PROFESSIONNEL FRANCOIS MITTERRAND</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+CAP APPRENTIS,94180469200015,941804692,16 AVENUE JEAN JAURES 94600 CHOISY-LE-ROI,contact@capapprentis.fr,0972392476,"3,4","CAP APPRENTIS est un CFA créé très récemment en février 2025 dont l'activité, la taille et les outils logiciels restent largement inconnus. Son profil actuel présente un potentiel limité et incertain pour Pilotforma, justifiant une prospection secondaire en attendant son développement.","{""scores"":{""taille_cfa"":3,""formateurs_sous_traitants"":4,""compatibilite_technique"":3,""potentiel_economique"":3,""priorite_commerciale"":3,""score_global"":3.4},""raisonnement"":""Le CFA CAP APPRENTIS est une structure très récente créée fin février 2025, ce qui limite considérablement le recul sur sa taille, son volume d'apprentis et son activité réelle (code NAF 85.59G, établissement siège sans caractère employeur apparent dans les données de base). Concernant le potentiel de formateurs sous-traitants, l'absence d'informations précises sur son catalogue de formations ou son organisation pédagogique ne permet pas de tabler sur un volume élevé de vacataires, même si la structure d'un CFA implique généralement le recours à des intervenants. Pour la compatibilité technique, le logiciel utilisé n'est pas identifié à ce stade (aucune mention de NetYParéo, EDSQUARE ou MyApiSchool sur leur site https://capapprentis.fr/), ce qui attribue une note prudente liée à l'absence d'indices exploitables. Le potentiel économique reste faible à ce stade en raison de la jeunesse de la structure et du manque de données financières ou d'indicateurs de croissance. Enfin, la priorité commerciale est jugée faible pour l'instant : bien que le prospect puisse se développer à l'avenir, sa création très récente incite à prioriser des structures plus matures et solidement installées.""}",,,,"
+<!DOCTYPE html>
+<html lang=""fr"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>Pilotforma</title>
+</head>
+
+<body style=""margin:0; padding:0; background-color:#f6f7f9; font-family:Arial, Helvetica, sans-serif; color:#1f2937;"">
+
+  <div style=""max-width:650px; margin:0 auto; padding:40px 20px;"">
+
+    <div style=""background:#ffffff; border-radius:10px; padding:40px;"">
+
+      <p style=""margin:0 0 24px 0; font-size:16px;"">
+        Bonjour,
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je me permets de vous contacter au sujet de la gestion administrative
+        de vos formateurs et intervenants externes.
+      </p>
+
+      [
+  {
+    ""html"": ""<p>Bonjour, en tant qu'organisme de formation récent comme le vôtre, la gestion administrative avec vos formateurs externes peut rapidement devenir chronophage. Pilotforma simplifie la transmission et le suivi de vos factures pour vous permettre de vous concentrer pleinement sur le développement de vos formations et l'accompagnement de vos apprentis.</p>""
+  }
+]
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        <strong>Pilotforma</strong> permet aux formateurs indépendants de saisir
+        leur facture une seule fois et de la transmettre automatiquement aux
+        différentes plateformes de leurs CFA clients, notamment NetYParéo,
+        EDSQUARE et MyApiSchool.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        L'objectif est simple : éviter les ressaisies et simplifier les échanges
+        administratifs entre les formateurs et les CFA.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Je serais curieux de savoir comment vous gérez aujourd'hui ce sujet chez
+        <strong>CAP APPRENTIS</strong>.
+      </p>
+
+      <p style=""font-size:16px; line-height:1.6;"">
+        Seriez-vous disponible pour un échange rapide de 10 minutes ?
+      </p>
+
+      <p style=""margin-top:32px; font-size:16px; line-height:1.6;"">
+        Bien cordialement,<br><br>
+        <strong>Prénom NOM</strong><br>
+        Pilotforma<br>
+        contact@pilotforma.fr<br>
+        06 XX XX XX XX
+      </p>
+
+    </div>
+
+    <p style=""text-align:center; color:#9ca3af; font-size:12px; margin-top:20px;"">
+      Pilotforma — Simplifiez la gestion administrative des formateurs indépendants.
+    </p>
+
+  </div>
+
+</body>
+</html>
+"
+CENTRE DE FORMATION APPRENTISSAGE ET PERFECTIONNEMENT,53436313000020,534363130,55 RUE DE NEGRENEYS 31200 TOULOUSE,,,,,,,,,
+ETABLISSEMENT PUBLIC LOCAL D'ENSEIGNEMENT ET DE FORMATION PROFESSIONNELLE AGRICOLES DU LOIR ET CHER,19410018600015,194100186, RUE DE LA VALLEE DU LOIR 41100 AREINES,,,,,,,,,
+MAISON FAMILIALE HORTICOLE,78596993200017,785969932,312 BOULEVARD DES DOCTEURS MENAGER 44270 MACHECOUL-SAINT-MEME,,,,,,,,,
+CHAMBRE COMMERCE ET INDUSTRIE GRENOBLE,18383001700236,183830017,10 RUE AIME PUPIN 38100 GRENOBLE,,,,,,,,,
+LYCEE PROFESSIONNEL PIERRE VERNOTTE,19390024800017,193900248,6 ROUTE DE SAINT-LAURENT 39260 MOIRANS-EN-MONTAGNE,,,,,,,,,
+"LYCEE POLYVALENT DENIS DIDEROT - LYCEE DES METIERS DES ARTS APPLIQUES, DU GENIE CIVIL ET DES ENERGIES",19130050800030,191300508,23 BOULEVARD LAVERAN 13013 MARSEILLE,,,,,,,,,
+SOC ENSEIGNEMENT PROFESS RHONE,77990483800066,779904838,46 RUE PROFESSEUR ROCHAIX 69003 LYON,,,,,,,,,
+CHAMBRE DE METIERS D'ALSACE,18670223900028,186702239, RUE DES FUSILIERS MARINS 67114 ESCHAU,,,,,,,,,
+CAP APPRENTISSAGE ADAPTE EN AUVERGNE,51303734100023,513037341,1 AVENUE DES COTTAGES 63000 CLERMONT-FERRAND,,,,,,,,,
+ASS GESTION INSTITUT FORMATION PROF 43,31233053300026,312330533,220 RUE DES CAMELIAS 43370 BAINS,,,,,,,,,
+LYCEE PROFESSIONNEL JEAN JAURES,19230003600014,192300036,38 RUE JEAN JAURES 23200 AUBUSSON,,,,,,,,,
+CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION OCCITANIE,13002793100356,130027931,112 ROUTE DES TEMPLIERS 81990 CUNAC,,,,,,,,,
+GIP FORMATION CONTINUE ET INSERTION PROF,18751265200020,187512652,12 BOULEVARD D'INDOCHINE 75019 PARIS,,,,,,,,,
+CHAMBRE DE METIERS ET DE L'ARTISANAT DE REGION DES PAYS DE LA LOIRE,13002068800045,130020688, RUE LOUIS ARMAND 44980 SAINTE-LUCE-SUR-LOIRE,,,,,,,,,
+CHAMBRE DE COMMERCE D INDUSTRIE DE MAINE LOIRE,13000460900074,130004609, SQ BALZAC 49400 SAUMUR,,,,,,,,,
+LYCEE POLYVALENT JEAN PERRIN,19130053200014,191300532,74 RUE VERDILLON 13010 MARSEILLE,,,,,,,,,
+ASS FORMAT PROFESS PERMANENTE,77921920300022,779219203,14 RUE DU CHATEAU DES VERGNES 63100 CLERMONT-FERRAND,,,,,,,,,
+FEDERATION ROUBAISIENNE DE L ENSEIGNEMENT SECONDAIRE CATHOLIQUE,80443252400010,804432524,21 RUE PELLART 59100 ROUBAIX,,,,,,,,,
+ASSOCIATION OUVRIERE DES COMPAGNONS DU DEVOIR DU TOUR DE FRANCE,77566202601090,775662026,1 RUE THEROIGNE DE MERICOURT 17000 LA ROCHELLE,,,,,,,,,
+ASSOCIATION OUVRIERE DES COMPAGNONS DU DEVOIR DU TOUR DE FRANCE,77566202600837,775662026, ALLEE DES SPORTS 24650 CHANCELADE,,,,,,,,,
+LYCEE POLYVALENT PAUL-EMILE VICTOR - LYCEE DES METIERS DU SOCIAL ET DE L'INDUSTRIE 4.0,19390001600018,193900016,625 AVENUE DE GOTTMADINGEN 39300 CHAMPAGNOLE,,,,,,,,,
+CENTRE FORMAT BOURSE TRAVAIL,78281271300017,782812713,15 RUE DES CONVALESCENTS 13001 MARSEILLE,,,,,,,,,
+GIP FORMATION CONTINUE ET INSERTION PROF,18873703500025,188737035,13 RUE FRANCOIS CHENIEUX 87000 LIMOGES,,,,,,,,,
+BTP CFA NOUVELLE AQUITAINE,78235535800097,782355358,5 RUE DU 19 MARS 1962 40110 MORCENX-LA-NOUVELLE,,,,,,,,,
+LYCEE PROFESSIONNEL MARTIN NADAUD-LYCEE DES METIERS DE L'ECO-CONSTRUCTION ET DE L'ENERGETIQUE,19870004900010,198700049,30 AVENUE DE LA LIBERATION 87300 BELLAC,,,,,,,,,
