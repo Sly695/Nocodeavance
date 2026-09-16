@@ -1652,6 +1652,19 @@
           "name": "Airtable Access Token"
         }
       }
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -368,
+        -288
+      ],
+      "id": "6c5912e1-9b90-4bec-9dd4-13765a6c723c",
+      "name": "Code"
     }
   ],
   "pinData": {},
@@ -1665,7 +1678,7 @@
             "index": 0
           },
           {
-            "node": "Récupère la base de donnée",
+            "node": "Code",
             "type": "main",
             "index": 0
           }
@@ -2169,6 +2182,17 @@
           }
         ]
       ]
+    },
+    "Code": {
+      "main": [
+        [
+          {
+            "node": "Récupère la base de donnée",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "active": false,
@@ -2176,7 +2200,7 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "9c6749f6-2bc9-442e-b9ec-6527a8560da6",
+  "versionId": "284f1323-f7af-4b72-8d7b-adabcaf46862",
   "meta": {
     "instanceId": "bfd9f64033d2ae159f959def495c435b0da11674d671b5ad9844807ada26f5e3",
     "templateCredsSetupCompleted": true
